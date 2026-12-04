@@ -43,7 +43,7 @@ import {
   type SlotKey,
   type SlotWishes,
 } from "./types";
-import { GLUTEN_NOTE, mentions, neverAgainFailures, normalise, repeatFailures, validatePlan, varietyFailures } from "./validate";
+import { GLUTEN_NOTE, mentions, needsGlutenNote, neverAgainFailures, normalise, repeatFailures, validatePlan, varietyFailures } from "./validate";
 
 /** A box on the reverse side of the card. It is left out when someone eating the meal dislikes one of `not`. */
 interface Option {
@@ -202,7 +202,7 @@ export function cleanProposals(reply: unknown, plan: Plan, slots: readonly SlotK
     const meals: Meals = { ...plan.meals };
     for (const slot of slots) meals[slot] = dish;
     const failures = [
-      ...validatePlan(meals, scope, []).filter((failure) => slots.some((slot) => failure.includes(`${slot} (`))),
+      ...validatePlan(meals, scope, [], needsGlutenNote(ctx.rules)).filter((failure) => slots.some((slot) => failure.includes(`${slot} (`))),
       ...varietyFailures(meals, concerns),
       ...neverAgainFailures(meals, banned, concerns),
       ...repeatFailures(meals, tooRecent, concerns),

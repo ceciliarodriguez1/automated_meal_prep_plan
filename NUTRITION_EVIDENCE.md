@@ -38,7 +38,7 @@ Guidelines give a healthy rate of about 0.5 kg in a week, from 500 to 600 kcal l
 | About half the plate is vegetables or salad, a quarter is protein, a quarter is starchy carbohydrate | Balanced-plate models. Diets that follow them have about 20% lower mortality (observational) | [19][30] |
 | The carbohydrate always stays. No food group goes | Low-fat and low-carbohydrate diets give the same weight loss at 12 months. Very low and very high carbohydrate intakes both have higher mortality (observational). NICE advises against unbalanced, restrictive diets | [3][13][14][15][20] |
 | Carbohydrates are wholegrain or high in fibre | More fibre: 15 to 30% lower mortality and heart disease, and lower body weight in trials | [9] |
-| Foods that are gluten-free by nature and high in fibre, not refined gluten-free substitutes | Gluten-free diets are frequently low in fibre and in some minerals. Coeliac guidance is a high-fibre diet | [21] |
+| When a rule asks for gluten-free food: foods that are gluten-free by nature and high in fibre, not refined gluten-free substitutes | Gluten-free diets are frequently low in fibre and in some minerals. Coeliac guidance is a high-fibre diet | [21] |
 | Fish two times a week (one oily), beans and lentils regularly, little red meat, processed meat rarely | The UK Eatwell Guide. Foods linked to long-term weight gain and loss (observational) | [11][19] |
 | Dishes of normal size. No skipped meals, liquid days or very-low-calorie meals. The same structure each day | Very-low-calorie diets lose no more in the long term and have risks such as gallstones. Guidelines keep them to medical settings. People who keep weight off eat consistently | [1][2][3][29][31] |
 

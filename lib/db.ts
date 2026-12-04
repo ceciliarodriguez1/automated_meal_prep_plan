@@ -4,47 +4,6 @@ import path from "node:path";
 import type { Dislike, DislikeKind, Favourite, Person, Plan, PlanRow, Rule } from "./types";
 
 // ---------------------------------------------------------------------------
-// Seed data (spec section 3). Only inserted when the tables are empty.
-// ---------------------------------------------------------------------------
-
-export const SEED_PEOPLE: Array<Omit<Person, "id"> & { id: number }> = [
-  { id: 1, name: "Person1", eats_lunch: 0, eats_dinner_default: 1 },
-  { id: 2, name: "Person2", eats_lunch: 1, eats_dinner_default: 1 },
-  { id: 3, name: "Person3", eats_lunch: 1, eats_dinner_default: 1 },
-];
-
-const BATCH_RULE =
-  "Batch rule: cook once, eat twice. Each dish is cooked once and eaten at two meals of the same kind (two lunches or two dinners) on the next two days that someone is home. The pairs are not tied to particular days: if nobody is home for a meal, that meal is skipped and the pair moves on to the next day. A meal left over at the end of the week gets its own dish.";
-const DISLIKES_RULE =
-  "Never use any ingredient or dish on anyone's dislikes list. A dislike does not apply if that person is not eating that meal if the rest of the people don't have that dislike in their list.";
-const RECIPES_RULE =
-  "Prefer recipes from the household recipe list, but use imagination: roughly 50–60% from the list, 40–50% new ideas that fit the same style.";
-const GREASY_RULE =
-  "Nothing greasy: no deep-fried food. Heavy cream-, butter- or cheese-based sauces can be added but not too many. Prefer baking, grilling, steaming, poaching, slow cooking or frying with a little oil, and get flavour from herbs, spices, citrus, garlic, tomato, stock and yoghurt. Sauces can also be used, but not too often.";
-const SOUP_RULE = "Soups should only be added for dinner, not lunches.";
-
-export const SEED_RULES: string[] = [
-  'Person2 is celiac. Every meal must be gluten-free except pasta and bread dishes, where the plan notes: "1 portion gluten-free, 2 portions regular." If the meal is pasta/bread-based, this note must appear in the meal line.',
-  "Every meal must contain vegetables + protein + a carbohydrate.",
-  "Lunches are for the people who eat lunch at home (default: 2 people). Dinners are for everyone home that evening (default: 3).",
-  "Only Monday to Friday. No weekends.",
-  BATCH_RULE,
-  DISLIKES_RULE,
-  RECIPES_RULE,
-];
-
-/**
- * Added in migration 2 (health, balance and effort goals). Inserted once, for
- * new and existing databases alike; after that they are ordinary editable rules.
- */
-export const HEALTH_RULES: string[] = [
-  "Balanced plate: build every meal as roughly half vegetables or salad, a quarter lean protein and a quarter carbohydrate. Name the main vegetables in the meal line. Our past meals were too light on vegetables and too heavy on carbohydrate, so correct this in every dish.",
-  "Weight loss / maintenance: follow well-established nutrition evidence. Favour filling, low-energy-density food (plenty of vegetables, salads, broth-based soups, legumes), lean protein at every meal (chicken, turkey, fish, prawns, eggs, tofu, beans, lean mince), and high-fibre or wholegrain carbohydrates in modest portions (potatoes in their skins, brown rice, quinoa, legumes). Use minimally processed ingredients. Keep added sugar, sugary or sticky sauces, refined carbohydrates and ultra-processed foods to a minimum.",
-  GREASY_RULE,
-  "Easy but tasty: weeknight cooking with about 30 minutes of hands-on time or less (traybakes, one-pan dishes, bowls, slow cooker, big salads, soups), using ordinary supermarket ingredients. It must still be something we look forward to eating.",
-];
-
-// ---------------------------------------------------------------------------
 // Connection + migrations
 // ---------------------------------------------------------------------------
 
@@ -97,25 +56,10 @@ const SCHEMA_V1 = `
 /** Each entry runs once, in order; PRAGMA user_version records how many have run. */
 const MIGRATIONS: Array<(db: Database.Database) => void> = [
   (db) => db.exec(SCHEMA_V1),
-  (db) => {
-    // Make sure the original rules exist first, so these are added after them.
-    seed(db);
-    const exists = db.prepare("SELECT 1 FROM rules WHERE text = ?");
-    const insert = db.prepare("INSERT INTO rules (text, active) VALUES (?, 1)");
-    for (const text of HEALTH_RULES) if (!exists.get(text)) insert.run(text);
-  },
-  (db) => {
-    // Rule edits requested on 2026-11-13. Existing databases still hold the
-    // old wording, so replace it (matched by how each rule starts); new
-    // databases were seeded with the new wording and are left as they are.
-    const replace = db.prepare("UPDATE rules SET text = ? WHERE text LIKE ? AND text <> ?");
-    replace.run(DISLIKES_RULE, "Never use any ingredient or dish on anyone's dislikes list.%", DISLIKES_RULE);
-    replace.run(RECIPES_RULE, "Prefer recipes from the household recipe list%", RECIPES_RULE);
-    replace.run(GREASY_RULE, "Nothing greasy:%", GREASY_RULE);
-    if (!db.prepare("SELECT 1 FROM rules WHERE text = ?").get(SOUP_RULE)) {
-      db.prepare("INSERT INTO rules (text, active) VALUES (?, 1)").run(SOUP_RULE);
-    }
-  },
+  // Steps 2 and 3 added and reworded rules of the first household. A new database starts with
+  // no people and no rules, so these steps do nothing now. They stay, to keep the numbers of the later steps.
+  () => {},
+  () => {},
   (db) => {
     // Plans can now be rejected. SQLite cannot change a CHECK constraint in
     // place, so the table is rebuilt with the wider list of statuses. Foreign
@@ -151,14 +95,8 @@ const MIGRATIONS: Array<(db: Database.Database) => void> = [
       );
     `);
   },
-  (db) => {
-    // The batch rule no longer names fixed days (Mon+Tue, Wed+Thu): pairs follow who is home.
-    db.prepare("UPDATE rules SET text = ? WHERE text LIKE ? AND text <> ?").run(
-      BATCH_RULE,
-      "Batch rule: cook once, eat twice.%",
-      BATCH_RULE,
-    );
-  },
+  // Step 6 reworded one rule of the first household. See steps 2 and 3.
+  () => {},
   (db) => {
     // Star ratings, one per dish. The key is the dish name with capitals and spacing evened out.
     db.exec(`
@@ -202,29 +140,6 @@ function migrate(db: Database.Database) {
   }
 }
 
-/** Insert the household facts on first run. Safe to call repeatedly. */
-export function seed(db: Database.Database): { people: number; rules: number } {
-  const count = (table: string) =>
-    (db.prepare(`SELECT COUNT(*) AS n FROM ${table}`).get() as { n: number }).n;
-  const inserted = { people: 0, rules: 0 };
-
-  db.transaction(() => {
-    if (count("people") === 0) {
-      const stmt = db.prepare(
-        "INSERT INTO people (id, name, eats_lunch, eats_dinner_default) VALUES (?, ?, ?, ?)",
-      );
-      for (const p of SEED_PEOPLE) stmt.run(p.id, p.name, p.eats_lunch, p.eats_dinner_default);
-      inserted.people = SEED_PEOPLE.length;
-    }
-    if (count("rules") === 0) {
-      const stmt = db.prepare("INSERT INTO rules (text, active) VALUES (?, 1)");
-      for (const text of SEED_RULES) stmt.run(text);
-      inserted.rules = SEED_RULES.length;
-    }
-  })();
-  return inserted;
-}
-
 // Keep one connection across Next.js hot reloads in dev.
 const globalForDb = globalThis as unknown as { __mealDb?: Database.Database };
 
@@ -248,9 +163,16 @@ export function getDb(): Database.Database {
   db.pragma("synchronous = FULL");
   migrate(db);
   db.pragma("foreign_keys = ON");
-  seed(db);
+  // A new database is empty: the people and the rules are added on the Household and Rules pages.
+  fillForTests?.(db);
   globalForDb.__mealDb = db;
   return db;
+}
+
+/** Test helper: what to put in each new database (an example household). */
+let fillForTests: ((db: Database.Database) => void) | null = null;
+export function fillDbForTests(fill: (db: Database.Database) => void) {
+  fillForTests = fill;
 }
 
 /** Test helper: drop the cached connection so the next getDb() starts fresh. */
@@ -422,7 +344,7 @@ export function rejectedPlansForWeek(weekStart: string): Plan[] {
   return rows.map(toPlan);
 }
 
-/** The person typing feedback. Defaults to person 3 (spec section 6.3). */
+/** The person typing feedback: USER_PERSON_ID, or person 3. With no such person, a dislike with no name is for the household. */
 export function userPersonId(): number {
   const fromEnv = Number(process.env.USER_PERSON_ID);
   return Number.isInteger(fromEnv) && fromEnv > 0 ? fromEnv : 3;

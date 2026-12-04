@@ -8,7 +8,7 @@
 <p align="center">
   <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-black">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-blue">
-  <img alt="216 tests" src="https://img.shields.io/badge/tests-216%20passing-brightgreen">
+  <img alt="218 tests" src="https://img.shields.io/badge/tests-218%20passing-brightgreen">
   <img alt="No API key" src="https://img.shields.io/badge/API%20key-not%20needed-brightgreen">
   <img alt="Runs on your computer" src="https://img.shields.io/badge/hosting-none-informational">
 </p>
@@ -120,6 +120,10 @@ For more safety on a public Wi-Fi:
 
 - Set the firewall of your computer to on.
 - Stop the app with `Ctrl+C` when you do not use it.
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE). You can use and change the app for purposes that are not commercial. You cannot sell it or use it in a business.
 
 ## More information
 

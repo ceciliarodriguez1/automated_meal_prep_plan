@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { OTHER, settleLayout, categoryOf, defaultLayout, groupRules, guessCategory, parseLayout } from "@/lib/rule-categories";
 
 const rules = [
-  { id: 1, text: "Person2 is celiac. Every meal must be gluten-free except pasta and bread dishes." },
+  { id: 1, text: "One person is celiac. Every meal must be gluten-free except pasta and bread dishes." },
   { id: 2, text: "Every meal must contain vegetables + protein + a carbohydrate." },
   { id: 3, text: "Lunches are for the people who eat lunch at home (default: 2 people)." },
   { id: 4, text: "Only Monday to Friday. No weekends." },

@@ -58,3 +58,6 @@ next-env.d.ts
 # the household's own data: its rules and the meals of past weeks
 /rules.txt
 /previous_meals_examples/
+
+# the household's own recipe collection. The app makes an empty folder on the first run
+/recipes/

@@ -79,7 +79,12 @@ export function slotsMentioning(meals: Meals, items: string[]): SlotKey[] {
 /** Dislikes to check: one list for every slot, or a separate list per slot. */
 export type DislikeScope = DislikeForCheck[] | Partial<Record<SlotKey, DislikeForCheck[]>>;
 
-export function validatePlan(meals: unknown, dislikes: DislikeScope = [], pairs: readonly SlotPair[] = []): string[] {
+/** True when a rule of the household that is on asks for gluten-free food. Only then is the gluten note asked for. */
+export function needsGlutenNote(rules: ReadonlyArray<{ text: string; active?: number | boolean }>): boolean {
+  return rules.some((rule) => rule.active !== 0 && rule.active !== false && /c(o)?eliac|gluten/i.test(rule.text));
+}
+
+export function validatePlan(meals: unknown, dislikes: DislikeScope = [], pairs: readonly SlotPair[] = [], gluten = true): string[] {
   const dislikesFor = (slot: SlotKey): DislikeForCheck[] =>
     Array.isArray(dislikes) ? dislikes : (dislikes[slot] ?? []);
   const failures: string[] = [];
@@ -134,7 +139,7 @@ export function validatePlan(meals: unknown, dislikes: DislikeScope = [], pairs:
     // 4. Gluten note.
     const lower = value.toLowerCase();
     const keyword = GLUTEN_KEYWORDS.find((word) => lower.includes(word));
-    if (keyword && !lower.includes("gluten-free")) {
+    if (gluten && keyword && !lower.includes("gluten-free")) {
       failures.push(
         `Gluten note: ${slot} ("${value}") mentions "${keyword}" so it must include the note ${GLUTEN_NOTE}.`,
       );

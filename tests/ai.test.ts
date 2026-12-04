@@ -1,9 +1,9 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-// In-memory database, seeded with the household facts.
+// In-memory database, filled with an example household (tests/example-household.ts).
 process.env.MEALPLANNER_DB_PATH = ":memory:";
 // Never read or write the real history folder from tests.
 process.env.MEAL_HISTORY_DIR = fs.mkdtempSync(path.join(os.tmpdir(), "meal-history-"));
@@ -32,7 +32,11 @@ vi.mock("@/lib/claude-code", () => ({ ClaudeCodeError: class extends Error {}, r
 
 import { dishesTooRecent, dislikesBySlot, describeDislikesBySlot, planPairs } from "@/lib/ai";
 import { MODEL, aiBackend, regeneratePlan, buildGenerateMessage, buildSystemPrompt, expandPairs, loadContext, parseJsonReply } from "@/lib/ai";
-import { acceptPlan, addDislike, getDb, getPlan, listDislikes, resetDbForTests } from "@/lib/db";
+import { acceptPlan, addDislike, fillDbForTests, getDb, getPlan, listDislikes, resetDbForTests } from "@/lib/db";
+import { EXAMPLE_RULES, exampleHousehold } from "./example-household";
+
+fillDbForTests(exampleHousehold);
+
 import { AI_HISTORY_FILE, MANUAL_HISTORY_FILE, UNIQUE_RECIPES_FILE } from "@/lib/history";
 import { createRow, deleteRow, everyonePhoto, listRows, setEveryonePhoto, updateRow } from "@/lib/household";
 import { addFavourite } from "@/lib/db";
@@ -43,7 +47,7 @@ import { DEFAULT_MIX, EXERCISE_LEVELS, GOALS, SLOT_KEYS, adjustMix, effectiveGoa
 import { describeWeekGoal } from "@/lib/nutrition";
 import { parseAttendance } from "@/lib/service";
 import type { Attendance, Meals, Recipe } from "@/lib/types";
-import { neverAgainFailures, sharedIngredients, validatePlan, varietyFailures } from "@/lib/validate";
+import { needsGlutenNote, neverAgainFailures, sharedIngredients, validatePlan, varietyFailures } from "@/lib/validate";
 import { drawShortlist, starWeight, starsOf } from "@/lib/rotation";
 import { dishFit, similarDishes } from "@/lib/similar";
 import { ingredientOfLine, knownDishes, knownIngredients } from "@/lib/dishes";
@@ -823,7 +827,7 @@ describe("find a recipe", () => {
     expect(result.recipes[1].recipe).toBe("1. Fry the onion.");
     expect(call(0).messages[0].content).toContain("smth warm with chikpeas");
     expect(call(0).system).toContain("unless the request itself asks for one of them: aubergine.");
-    expect(call(0).system).toContain("Gluten: Person2 is celiac");
+    expect(call(0).system).toContain("Gluten: One person eats gluten-free");
     expect(listRecipes()).toEqual([]);
     expect(getPlan(1)).toBeNull();
   });
@@ -2052,11 +2056,47 @@ describe("pairs follow who is home, not fixed days", () => {
     expect(fs.readFileSync(historyFile(UNIQUE_RECIPES_FILE), "utf8")).not.toContain("—");
   });
 
-  it("rewords the batch rule so it no longer names days", () => {
-    getDb();
-    const rule = listRules().find((r) => r.text.startsWith("Batch rule"))!;
-    expect(rule.text).toContain("not tied to particular days");
-    expect(rule.text).not.toContain("Monday");
+});
+
+describe("a household with no people and no rules", () => {
+  const nobody: Attendance = { mon: [], tue: [], wed: [], thu: [], fri: [] };
+  const empty = () => {
+    fillDbForTests(() => {});
+    resetDbForTests();
+  };
+  afterEach(() => fillDbForTests(exampleHousehold));
+
+  it("starts with an empty database", () => {
+    empty();
+    expect(listPeople()).toEqual([]);
+    expect(listRules()).toEqual([]);
+    expect(listDislikes()).toEqual([]);
+  });
+
+  it("still makes a full plan: each meal is for the household, in the usual pairs", async () => {
+    empty();
+    // With no rule about gluten, a pasta dish needs no note.
+    const meals = { ...base, fri_lunch: "Spaghetti with tomato sauce, courgette and peas" };
+    reply({ meals });
+    const result = await createPlan("2026-11-16", nobody);
+    expect(create).toHaveBeenCalledTimes(1);
+    expect(result.failures).toEqual([]);
+    expect(getPlan(result.plan.id)?.meals).toEqual(meals);
+    expect(call(0).system).toContain("(none listed: every meal is for the household)");
+    expect(call(0).system).toContain("## Rules\n(none yet)");
+    expect(call(0).system).not.toContain("1 portion gluten-free");
+    expect(call(0).messages[0].content).toContain("Monday dinner: the household");
+    expect(call(0).messages[0].content).toContain("mon_lunch == tue_lunch");
+  });
+
+  it("asks for the gluten note only when a rule that is on asks for gluten-free food", () => {
+    const dish = { ...base, fri_lunch: "Spaghetti with tomato sauce, courgette and peas" };
+    expect(validatePlan(dish, [], [], false)).toEqual([]);
+    expect(validatePlan(dish, [], [], true).join(" ")).toContain("Gluten note");
+    expect(needsGlutenNote([{ text: "One person is coeliac.", active: 1 }])).toBe(true);
+    expect(needsGlutenNote([{ text: "One person is coeliac.", active: 0 }])).toBe(false);
+    expect(needsGlutenNote([{ text: "Soups are for dinner only.", active: 1 }])).toBe(false);
+    expect(needsGlutenNote([])).toBe(false);
   });
 });
 
@@ -2090,19 +2130,10 @@ describe("Claude Code backend (no API key)", () => {
 });
 
 describe("health rules and meal history", () => {
-  it("seeds the original rules followed by the balance, weight, grease and effort rules", () => {
+  it("starts each test with the example household", () => {
     getDb();
-    const rules = listRules().map((r) => r.text);
-    expect(rules).toHaveLength(12);
-    expect(rules[5]).toContain("A dislike does not apply if that person is not eating that meal");
-    expect(rules[6]).toContain("roughly 50–60% from the list");
-    expect(rules[9]).toContain("Heavy cream-, butter- or cheese-based sauces can be added but not too many");
-    expect(rules[11]).toBe("Soups should only be added for dinner, not lunches.");
-    expect(rules[0]).toContain("Person2 is celiac");
-    expect(rules[7]).toContain("Balanced plate");
-    expect(rules[8]).toContain("Weight loss / maintenance");
-    expect(rules[9]).toContain("Nothing greasy");
-    expect(rules[10]).toContain("Easy but tasty");
+    expect(listPeople().map((p) => p.name)).toEqual(["Person1", "Person2", "Person3"]);
+    expect(listRules().map((r) => r.text)).toEqual(EXAMPLE_RULES);
   });
 
   it("puts past meals in the system prompt, between the recipe list and the dislikes", () => {

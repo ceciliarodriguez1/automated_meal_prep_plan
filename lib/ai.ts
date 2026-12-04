@@ -45,6 +45,7 @@ import {
   type SourceMix,
 } from "./types";
 import { mentions,
+  needsGlutenNote,
   GLUTEN_KEYWORDS,
   GLUTEN_NOTE,
   componentWarnings,
@@ -158,8 +159,10 @@ export function planPairs(ctx: HouseholdContext, attendance: Attendance): { pair
   const single: SlotKey[] = [];
   for (const meal of ["lunch", "dinner"] as const) {
     const slots = DAYS.map((day) => `${day}_${meal}` as SlotKey);
-    const active = slots.filter((slot) => own[slot].length > 0);
-    empty.push(...slots.filter((slot) => own[slot].length === 0));
+    // With no people on the Household page, each meal is for the household as a whole.
+    const eaten = (slot: SlotKey) => ctx.people.length === 0 || own[slot].length > 0;
+    const active = slots.filter(eaten);
+    empty.push(...slots.filter((slot) => !eaten(slot)));
     for (let i = 0; i < active.length; i += 2) {
       if (i + 1 < active.length) pairs.push([active[i], active[i + 1]]);
       else single.push(active[i]);
@@ -344,7 +347,8 @@ export function buildSystemPrompt(ctx: HouseholdContext, options: { listRecipes?
     )
     .join("\n");
 
-  const rules = ctx.rules.map((r, i) => `${i + 1}. ${r.text}`).join("\n");
+  const rules = ctx.rules.length === 0 ? "(none yet)" : ctx.rules.map((r, i) => `${i + 1}. ${r.text}`).join("\n");
+  const gluten = needsGlutenNote(ctx.rules);
   const ratings = ctx.ratings ?? {};
   const banned = neverAgain(ratings);
 
@@ -446,7 +450,7 @@ ${banned.length === 0 ? "(none yet)" : banned.map((key) => `- ${key}`).join("\n"
   return `You are the meal planner for one household. You output plans only.
 
 ## People
-${people}
+${people || "(none listed: every meal is for the household)"}
 
 ## Rules
 ${rules}
@@ -467,9 +471,8 @@ Each dish is cooked once and eaten at two meals of the same kind. The pairs are 
 Different dishes in the same week must not share most of their ingredients, or the week feels like the same meal again and again. Two dishes may share one main ingredient (chicken twice, rice twice), but not the same protein with the same vegetables, or the same vegetables with the same carbohydrate. Across the week, vary the protein, the vegetables, the carbohydrate and the way of cooking. This applies across lunches and dinners together. Two meals that share one dish (cook once, eat twice) are one dish and are not affected.
 
 ## Meal text
-Each slot value is one short line: the dish, its two or three main vegetables, and the carbohydrate (e.g. "Lemon and caper chicken with roasted broccoli, green beans and new potatoes"). Keep it to about 15 words (not counting the gluten note). Do not list every ingredient, dressings or portion sizes.
-If a dish is pasta- or bread-based, or its text contains any of these words: ${GLUTEN_KEYWORDS.join(", ")}, append this note to the same line, exactly: ${GLUTEN_NOTE}
-Do not put day names, labels or line breaks inside a slot value.
+Each slot value is one short line: the dish, its two or three main vegetables, and the carbohydrate (e.g. "Lemon and caper chicken with roasted broccoli, green beans and new potatoes"). Keep it to about 15 words${gluten ? " (not counting the gluten note)" : ""}. Do not list every ingredient, dressings or portion sizes.
+${gluten ? `If a dish is pasta- or bread-based, or its text contains any of these words: ${GLUTEN_KEYWORDS.join(", ")}, append this note to the same line, exactly: ${GLUTEN_NOTE}\n` : ""}Do not put day names, labels or line breaks inside a slot value.
 
 ## Output contract
 Respond with JSON only. No prose, no markdown fences. Exactly this shape:
@@ -650,8 +653,9 @@ async function requestPlan(
     const slot = failure.match(/^Gluten note: (\w+) \(/)?.[1];
     return slot !== undefined && isSlotKey(slot) && !concerns(slot);
   };
+  const gluten = needsGlutenNote(listRules(true));
   const check = (candidate: unknown) => [
-    ...validatePlan(candidate, dislikes, pairs).filter((failure) => !keptGlutenNote(failure)),
+    ...validatePlan(candidate, dislikes, pairs, gluten).filter((failure) => !keptGlutenNote(failure)),
     ...varietyFailures(candidate, concerns),
     ...neverAgainFailures(candidate, banned, concerns),
     ...repeatFailures(candidate, tooRecent, concerns),
@@ -789,7 +793,9 @@ export function buildGenerateMessage(
   const sameEveryDay = lunchByDay.every((names) => names.join("|") === lunchByDay[0].join("|"));
   const describeLunch = (names: string[]) =>
     names.length > 0 ? `${joinNames(names)} (${count(names.length)})` : "nobody is home";
-  const lunches = sameEveryDay
+  const lunches = everyoneCount === 0
+    ? "Lunches (every day): the household. No people are listed."
+    : sameEveryDay
     ? `Lunches (every day): ${describeLunch(lunchByDay[0])}`
     : `Lunch attendance:\n${DAYS.map((day, i) =>
         lunchByDay[i].length > 0
@@ -799,6 +805,7 @@ export function buildGenerateMessage(
 
   const dinners = DAYS.map((day) => {
     const names = ctx.people.filter((p) => attendance[day]?.includes(p.id)).map((p) => p.name);
+    if (everyoneCount === 0) return `${DAY_NAMES[day]} dinner: the household`;
     if (names.length === 0) {
       return `${DAY_NAMES[day]} dinner: nobody is home, no meal`;
     }

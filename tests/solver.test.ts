@@ -27,7 +27,11 @@ vi.mock("@anthropic-ai/sdk", () => {
   return { default: Anthropic };
 });
 
-import { resetDbForTests } from "@/lib/db";
+import { fillDbForTests, resetDbForTests } from "@/lib/db";
+import { exampleHousehold } from "./example-household";
+
+fillDbForTests(exampleHousehold);
+
 import { buildEstimateMessage, cleanEstimates, useRecipeValues } from "@/lib/estimate";
 import { createRow } from "@/lib/household";
 import { formatMinutes, totalMinutes } from "@/lib/types";

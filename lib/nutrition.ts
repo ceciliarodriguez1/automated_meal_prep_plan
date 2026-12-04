@@ -18,7 +18,7 @@ import { effectiveGoal, type Exercise, type WeightGoal } from "./types";
 /** Holds at every setting: the balanced plate and the "never extreme" guard-rails. */
 const ALWAYS = `Whatever is chosen below, every plan is balanced and never extreme:
 - Every lunch and dinner has vegetables or salad (about half the plate), a protein food (about a quarter) and a starchy carbohydrate (about a quarter). Never leave the carbohydrate out and never remove a whole food group.
-- Carbohydrates are wholegrain or high in fibre by default. Because one person in the household is coeliac, build on foods that are naturally gluten-free and high in fibre (brown rice, potatoes in their skins, beans, lentils, chickpeas, quinoa, vegetables) rather than refined gluten-free substitutes.
+- Carbohydrates are wholegrain or high in fibre by default. If a rule asks for gluten-free food, build on foods that are naturally gluten-free and high in fibre (brown rice, potatoes in their skins, beans, lentils, chickpeas, quinoa, vegetables) rather than refined gluten-free substitutes.
 - Across the week: fish in at least two dishes, one of them an oily fish; beans, lentils or chickpeas in at least two dishes; few red-meat dishes; processed meat rarely.
 - Dishes are of normal size and satisfying. No skipped meals, no liquid-only, "detox", fasting or very-low-calorie meals, and the same meal structure every day.
 - The dislikes and the household rules always come first. If a point here would break one of them (for example a disliked fish), keep the rule and meet the point another way.`;

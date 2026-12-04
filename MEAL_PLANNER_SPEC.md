@@ -45,23 +45,23 @@ Version 1 has no shopping list, no nutrition numbers, no weekends and no login.
 
 ## Household
 
-A seed script adds three people and seven rules on the first run. You can change them in the app.
+The app starts with no people and no rules. You add them in the app.
 
-| id | Name | Lunch at home | Dinner at home |
-|:-:|:--|:--|:--|
-| 1 | Person1 | no | yes |
-| 2 | Person2 | yes | yes |
-| 3 | Person3 | yes | yes |
+| Item | Content |
+|:--|:--|
+| Person | A name, lunch at home or not, dinner at home or not |
+| Rule | A sentence that each plan must obey, for example "Soups are for dinner only" |
+| Dislike | A food or a dish that a person never eats |
 
-| # | Rule |
-|:-:|:--|
-| 1 | Person2 is celiac. Each meal is gluten-free. A pasta or bread dish has the note "1 portion gluten-free, 2 portions regular" |
-| 2 | Each meal has vegetables, protein and a carbohydrate |
-| 3 | A lunch is for the people who eat lunch at home. A dinner is for the people who are home that evening |
-| 4 | Monday to Friday only |
-| 5 | The batch rule: cook one time, eat two times. Monday and Tuesday share a dish. Wednesday and Thursday share a dish. Friday has its own dish |
-| 6 | Never use an ingredient or a dish from a dislikes list |
-| 7 | Use the household recipes for about two thirds of the meals. The other meals are new ideas in the same style |
+The app has three rules of its own:
+
+- Each meal has vegetables, protein and a carbohydrate.
+- The plan is for Monday to Friday only.
+- The batch rule: cook one time, eat two times. Two lunches share a dish, and two dinners share a dish.
+
+If a rule asks for gluten-free food, a pasta or bread dish gets the note "1 portion gluten-free, 2 portions regular".
+
+With no people, each meal is for the household.
 
 ## Data
 
@@ -139,7 +139,7 @@ The code is in `lib/validate.ts`. It runs after each answer from Claude.
 | 1 | The plan has exactly ten meals, and no meal is empty |
 | 2 | The paired meals have the same text |
 | 3 | No meal contains a disliked item |
-| 4 | A pasta or bread dish has the gluten note |
+| 4 | A pasta or bread dish has the gluten note, if a rule asks for gluten-free food |
 | 5 | A meal with no vegetables, protein or carbohydrate gets a warning |
 
 ## Tests
@@ -150,7 +150,7 @@ Do these tests by hand.
 |:-:|:--|:--|
 | 1 | Generate a plan | The plan has ten meals. The paired meals are the same |
 | 2 | Send "I don't like Tuesday and Wednesday's dinner" | The dinners of Monday to Thursday change. The other meals do not change |
-| 3 | Send "Person2 doesn't like aubergine" | The app saves the dislike. Aubergine is not in the next plans |
-| 4 | Send "No more mushrooms" | The dislike goes to the user. The Household page shows it |
+| 3 | Send "Sam doesn't like aubergine", where Sam is a person in the app | The app saves the dislike. Aubergine is not in the next plans |
+| 4 | Send "No more mushrooms" | The app saves the dislike. The Household page shows it |
 | 5 | Remove one person from Wednesday dinner | The request to Claude says so. The plan obeys the batch rule |
 | 6 | Start the app again | The dislikes, the recipes and the plans are still there |

@@ -760,7 +760,8 @@ export default function PlanPage() {
       {/* ------------------------------------------------ Who is home this week (always visible) */}
       <section className={`${card} space-y-5`}>
         <h2 className={sectionTitle}>Who is home?</h2>
-        {attendanceGrid}
+        {/* With no people on the Household page, each meal is for the household: there is nothing to tick. */}
+        {people.length > 0 && attendanceGrid}
         <div className="space-y-3 border-t border-separator pt-5">
           {/* The solver switch sits at the right of the heading. */}
           {/* 8px more under this row, so the switch does not crowd the "New meals" line: 20px in all. */}
