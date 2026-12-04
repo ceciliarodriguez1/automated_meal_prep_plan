@@ -441,8 +441,19 @@ dialog::backdrop {
     backdrop-filter: none;
   }
 }
-/* While a sheet is open the page behind it does not scroll. */
+/* While a sheet is open the page behind it does not scroll. The sheet marks the page itself
+   (useLockPageScroll in components/ui.tsx); the :has() rule covers a dialog that does not. */
+html[data-sheet="open"],
 html:has(dialog:modal) {
   overflow: hidden;
+  overscroll-behavior: none;
   scrollbar-gutter: stable;
+}
+html[data-sheet="open"] body {
+  overflow: hidden;
+}
+/* A scroll that reaches the end of a sheet stops there. It does not go on to the page. */
+dialog,
+dialog * {
+  overscroll-behavior: contain;
 }

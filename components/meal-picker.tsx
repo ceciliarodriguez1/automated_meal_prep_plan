@@ -8,7 +8,7 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { api } from "@/lib/client";
 import { slotLabel, type FeedbackResult, type PickerOptions, type SlotKey } from "@/lib/types";
-import { Check, ErrorBox, btn, caption, eyebrow, helpText, subTitle } from "@/components/ui";
+import { Check, ErrorBox, btn, caption, eyebrow, helpText, subTitle, useLockPageScroll } from "@/components/ui";
 import { pickFace, pickNo, pickYes } from "@/components/styles";
 
 /** How far the card must be dragged sideways for the swipe to count. */
@@ -50,6 +50,7 @@ export function MealPicker({ planId, slot, onChosen, onClose }: {
   const done = useRef(false);
 
   const post = useCallback(<T,>(body: object) => api<T>(`/api/plans/${planId}/pick`, "POST", { slot, ...body }), [planId, slot]);
+  useLockPageScroll();
 
   useEffect(() => {
     dialog.current?.showModal();

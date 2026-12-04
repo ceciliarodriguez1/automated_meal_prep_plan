@@ -10,7 +10,7 @@ import { useRatings } from "@/components/ratings";
 import type { ImportResult, ImportedRecipe } from "@/lib/import-recipe";
 import { KIND_WORDS, linkKind } from "@/lib/link-kind";
 import { colourOf, tagColours, tagOutline } from "@/lib/tag-colour";
-import { Badge, Check, DishStars, ErrorBox, type Ratings, Stars, Working, btn, btnQuiet, btnReject, btnTinted, caption, card, cardButton, eyebrow, helpText, input, pageTitle, sectionTitle, subTitle, tag, textLink } from "@/components/ui";
+import { Badge, Check, DishStars, ErrorBox, type Ratings, Stars, Working, btn, btnQuiet, btnReject, btnTinted, caption, card, cardButton, eyebrow, helpText, input, pageTitle, sectionTitle, subTitle, tag, textLink, useLockPageScroll } from "@/components/ui";
 
 // Every box of the form holds text, also the numbers: an empty box means "not known".
 const TIME_FIELDS = [
@@ -312,6 +312,7 @@ function RecipeFields({ value, onChange, idPrefix, tags = true }: { value: Field
  */
 function NewRecipeSheet({ onClose, children }: { onClose: () => void; children: React.ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  useLockPageScroll();
   useEffect(() => {
     if (!dialog.current?.open) dialog.current?.showModal();
   }, []);
@@ -918,6 +919,7 @@ function RecipeEditor({ recipe, ratings, other, categories, onSave, onActive, on
   const destinationName = destination === null ? "Recipes" : (destination ?? "");
   const canSave = (changed || moving) && !saving && !!draft.name.trim() && !(place === NEW && !typed);
 
+  useLockPageScroll();
   useEffect(() => {
     if (!dialog.current?.open) dialog.current?.showModal();
     const arrow = cameBy === "previous" ? previousButton.current : cameBy === "next" ? nextButton.current : null;

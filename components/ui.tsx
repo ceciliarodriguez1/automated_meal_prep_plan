@@ -477,3 +477,35 @@ export function Check({ checked, onChange, label, disabled = false, children }: 
     </label>
   );
 }
+
+/** How many sheets are open. The page is let go when the last one closes. */
+let sheetsOpen = 0;
+
+/**
+ * While a sheet is open, the page behind it does not scroll: not with the wheel, a trackpad, a
+ * finger, the keys or the scroll bar. The sheet itself still scrolls. Call it in each sheet.
+ */
+export function useLockPageScroll() {
+  useEffect(() => {
+    const html = document.documentElement;
+    // A scroll goes on only when it is over a part of the sheet that can itself scroll.
+    // A scroll over the dimmed page, or over a part of the sheet with nothing to scroll, goes nowhere.
+    const stop = (event: Event) => {
+      let part = event.target instanceof Element ? event.target : null;
+      const sheet = part?.closest("dialog") ?? null;
+      for (; sheet && part && sheet.contains(part); part = part.parentElement) {
+        const overflow = getComputedStyle(part).overflowY;
+        if ((overflow === "auto" || overflow === "scroll") && part.scrollHeight > part.clientHeight) return;
+      }
+      if (event.cancelable) event.preventDefault();
+    };
+    if (sheetsOpen++ === 0) html.dataset.sheet = "open";
+    document.addEventListener("wheel", stop, { passive: false });
+    document.addEventListener("touchmove", stop, { passive: false });
+    return () => {
+      document.removeEventListener("wheel", stop);
+      document.removeEventListener("touchmove", stop);
+      if (--sheetsOpen === 0) delete html.dataset.sheet;
+    };
+  }, []);
+}

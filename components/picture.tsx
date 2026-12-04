@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import { api } from "@/lib/client";
-import { Monogram, btn, btnInline, btnQuiet, caption } from "@/components/ui";
+import { Monogram, btn, btnInline, btnQuiet, caption, useLockPageScroll } from "@/components/ui";
 
 /** How the image is placed in the circle: zoom 1 just fills it; x and y are the point of the image at its centre (0 to 1). */
 type Crop = { zoom: number; x: number; y: number };
@@ -197,6 +197,7 @@ function Editor({ owner, name, first, onClose, onSaved }: {
     }
   }
 
+  useLockPageScroll();
   useEffect(() => {
     dialog.current?.showModal();
     let gone = false;
