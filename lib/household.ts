@@ -108,6 +108,7 @@ export function createRow(table: TableName, body: Row) {
       nutrition: body.nutrition,
       ingredients: body.ingredients,
       recipe: body.recipe,
+      plate: body.plate,
     });
     return;
   }
@@ -141,6 +142,8 @@ export function updateRow(table: TableName, id: number, body: Row) {
       ingredients: body.ingredients,
       recipe: body.recipe,
       active: body.active === undefined ? undefined : flag(body.active) === 1,
+      // A list sets the parts of the plate by hand; null goes back to what is worked out.
+      plate: body.plate,
     });
     return;
   }

@@ -542,8 +542,9 @@ def labelled(x, y, w, label, h=26, value=None, bold=False):
         b.append(t(x + 10, y + 23, value, 12.5 if bold else 11.5, 600 if bold else 400))
 
 
-def recipe_groups(x, y, w, values=None, tags=True):
-    """The groups of a recipe: About, Ingredients, Recipe, Nutrition. Returns the y below them."""
+def recipe_groups(x, y, w, values=None, tags=True, plate=None):
+    """The groups of a recipe: About, Ingredients, Recipe, Nutrition. Returns the y below them.
+    `plate` is the ticked parts of the plate, for an opened lunch or dinner recipe."""
     v = values or {}
     half = (w - 10) / 2
     quarter = (w - 30) / 4
@@ -551,8 +552,15 @@ def recipe_groups(x, y, w, values=None, tags=True):
     labelled(x, y + 20, half if tags else w, "Recipe name", value=v.get("name"), bold=True)
     if tags:
         labelled(x + half + 10, y + 20, half, "Tags", value=v.get("tags"))
-    for i, label in enumerate(["Servings", "Preparation time (minutes)", "Cooking time (minutes)", "Total time (minutes)"]):
+    for i, label in enumerate(["Servings", "Preparation (min)", "Cooking (min)", "Total (min)"]):
         labelled(x + i * (quarter + 10), y + 70, quarter, label, value=v.get(label))
+    if plate is not None:
+        b.append(t(x, y + 122, "Plate", 10, 600, INK2))
+        for i, part in enumerate(["Protein", "Vegetables", "Starch"]):
+            px = x + i * 110
+            b.extend(checkbox(px, y + 130, part in plate))
+            b.append(t(px + 20, y + 141, part, 11.5))
+        y += 42
     y += 118
     left = (w - 16) * 0.4
     b.extend([line(x, y, x + w, y), t(x, y + 24, "Ingredients", 13.5, 600), t(x + left + 16, y + 24, "Recipe", 13.5, 600)])
@@ -588,43 +596,46 @@ doc("ref-new-recipe.svg", H, "The New recipe sheet",
     "Then come the groups About, Ingredients, Recipe, Nutrition and Rating. The buttons Close and Add recipe are at the bottom right.", b)
 
 # ---------------------------------------------------------------- An opened recipe, several recipes, the menu
-H = 778
+S = 42  # The height of the Plate row.
+H = 778 + S
 b = [box(0.75, 0.75, W - 1.5, H - 1.5, SCRIM, rx=12)]
-b += [card(40, 20, 680, 528), t(64, 50, "Lunch and dinner", 10.5, 600, INK2), t(64, 80, "Chicken, rice and broccoli", 25, 600, serif=True),
+b += [card(40, 20, 680, 528 + S), t(64, 50, "Lunch and dinner", 10.5, 600, INK2), t(64, 80, "Chicken, rice and broccoli", 25, 600, serif=True),
       t(696, 52, "3 of 24", 10.5, 400, INK2, "end"), line(40, 110, 720, 110)]
 b += stars(64, 88, 4)
 y = recipe_groups(64, 138, 632, {
-    "name": "Chicken, rice and broccoli", "tags": "chicken, quick", "Servings": "4", "Preparation time (minutes)": "10",
-    "Cooking time (minutes)": "20", "Total time (minutes)": "30", "Energy (kcal)": "520", "Fat (g)": "14", "Protein (g)": "38",
-    "ingredients": ["500 g chicken thighs", "300 g rice"], "recipe": ["1. Cook the rice.", "2. Fry the chicken for 10 minutes."]})
-b.append(line(40, 496, 720, 496))
-b += checkbox(64, 515, True)
-b.append(t(84, 526, "Active (the planner may use it)", 11.5))
-xr = buttons_right(b, 696, 509, [("Close", "quiet"), ("Move to ▾", "quiet"), ("Delete", "reject"), ("Save", "primary")])
+    "name": "Chicken, rice and broccoli", "tags": "chicken, quick", "Servings": "4", "Preparation (min)": "10",
+    "Cooking (min)": "20", "Total (min)": "30", "Energy (kcal)": "520", "Fat (g)": "14", "Protein (g)": "38",
+    "ingredients": ["500 g chicken thighs", "300 g rice"], "recipe": ["1. Cook the rice.", "2. Fry the chicken for 10 minutes."]},
+    plate=["Protein", "Vegetables", "Starch"])
+b.append(line(40, 496 + S, 720, 496 + S))
+b += checkbox(64, 515 + S, True)
+b.append(t(84, 526 + S, "Active (the planner may use it)", 11.5))
+xr = buttons_right(b, 696, 509 + S, [("Close", "quiet"), ("Move to ▾", "quiet"), ("Delete", "reject"), ("Save", "primary")])
 for i, sign in enumerate(("‹", "›")):
     cx = xr - 38 + i * 26
-    b += [f'<circle cx="{cx}" cy="522" r="12" fill="{FILL}"/>', t(cx, 527, sign, 15, 600, INK, "middle")]
-b += note(672, 36, 1) + note(64, 508, 2) + note(xr - 62, 522, 3) + note(506, 504, 4) + note(604, 504, 5) + note(696, 504, 6)
+    b += [f'<circle cx="{cx}" cy="{522 + S}" r="12" fill="{FILL}"/>', t(cx, 527 + S, sign, 15, 600, INK, "middle")]
+b += (note(672, 36, 1) + note(104, 256, 2) + note(64, 508 + S, 3) + note(xr - 62, 522 + S, 4) + note(506, 504 + S, 5) + note(604, 504 + S, 6)
+      + note(696, 504 + S, 7))
 # The bar for several recipes.
-D = 260
+D = 260 + S
 b += [t(40, 322 + D, "SEVERAL RECIPES", 10.5, 700, WHITE), card(40, 332 + D, 452, 54, LINE, 1), t(60, 364 + D, "3 selected", 12, 600), link(128, 364 + D, "Select all")]
 buttons_right(b, 474, 346 + D, [("Move to ▾", "quiet"), ("Delete", "reject"), ("Done", "quiet")])
-b += note(40, 346 + D, 7)
+b += note(40, 346 + D, 8)
 b += [box(40, 410 + D, 150, 84, TINT, ACCENT, rx=14, sw=2), t(56, 436 + D, "Beef chilli", 13.5, 600, serif=True),
       f'<circle cx="170" cy="{430 + D}" r="9" fill="{ACCENT}"/>', f'<path d="M165.5,{430 + D} l3,3 l5.5,-6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>']
 b += stars(56, 446 + D, 5)
 b += [t(56, 480 + D, "Serves 6 · 1 h 10 min", 10.5, 400, INK2),
       box(204, 410 + D, 288, 84, "none", WHITE, rx=14, sw=1.2, dash=True), t(220, 436 + D, "“Fish tacos” is now under Snacks.", 11.5, 400, WHITE),
       t(220, 452 + D, "The planner no longer uses it.", 11.5, 400, WHITE), t(220, 478 + D, "Undo", 11.5, 600, WHITE, deco="underline"), t(262, 478 + D, "Hide", 11.5, 600, WHITE, deco="underline")]
-b += note(204, 424 + D, 8)
+b += note(204, 424 + D, 9)
 # The menu of a right click.
 b += [t(540, 322 + D, "RIGHT CLICK ON A CARD", 10.5, 700, WHITE), box(540, 332 + D, 180, 162, WHITE, LINE, rx=8, sw=1),
       t(554, 354 + D, "Open", 11.5), t(554, 376 + D, "Select", 11.5), line(540, 386 + D, 720, 386 + D), t(554, 403 + D, "Move to", 10.5, 600, INK2),
       t(554, 422 + D, "Desserts", 11.5), t(554, 442 + D, "Snacks", 11.5), line(540, 454 + D, 720, 454 + D), t(554, 476 + D, "Delete…", 11.5, 400, RED)]
-b += note(720, 346 + D, 9)
+b += note(720, 346 + D, 10)
 doc("ref-recipe-actions.svg", H, "An opened recipe, the bar for several recipes and the menu of a card",
     "An opened recipe is a sheet on the dimmed page. It has the name, the stars, the place of the recipe in the list and the groups About, "
-    "Ingredients, Recipe and Nutrition. The row at the bottom has the tick Active, two arrows and the buttons Close, Move to, Delete and Save. "
+    "Ingredients, Recipe and Nutrition. The group About ends with the label Plate and three tick boxes: Protein, Vegetables and Starch. The row at the bottom has the tick Active, two arrows and the buttons Close, Move to, Delete and Save. "
     "A bar for selected recipes has Select all, Move to, Delete and Done. A right click on a card opens a menu with Open, Select, the places to move to and Delete.", b)
 
 # ---------------------------------------------------------------- The Recipes menu of the header

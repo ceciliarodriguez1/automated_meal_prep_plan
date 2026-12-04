@@ -225,6 +225,27 @@ describe("a recipe with its own nutrition values", () => {
     expect(result.plan.attendance.nutrition!.dishes.filter((dish) => dish.labelled)).toHaveLength(1);
   });
 
+  it("uses both ingredient lists, and the nutrition values added up, for a meal that joins two recipes", async () => {
+    createRow("recipes", { name: "Tarragon Chicken", serves: 3, ingredients: "3 chicken breasts\n1 tbsp dried tarragon", nutrition: { kcal: 650, fat_g: 12 } });
+    createRow("recipes", { name: "Saffron Potatoes", serves: 3, ingredients: "600 g potatoes\n1 pinch saffron", nutrition: { kcal: 450, fat_g: 6 } });
+    const joined = "Tarragon Chicken with Saffron Potatoes and green beans";
+    reply({ meals: { ...base, fri_dinner: joined } });
+    // The model's figures would make every dish sit on the target; the two recipes together say 1,100 kcal.
+    reply({ dishes: PORTIONS.map((portions, i) => estimate(i + 1, portions, mealTarget("maintain", "moderate").kcal)) });
+    const result = await createPlan("2026-11-16", { ...everyone, solver: true });
+    expect(create).toHaveBeenCalledTimes(2);
+    const asked = sent(1).messages[0].content;
+    expect(asked).toContain(`Dish 6: ${joined}\nPortions: 3`);
+    expect(asked).toContain(`Ingredient list from the household's recipe "Tarragon Chicken", already scaled to 3 portions:\n3 chicken breasts`);
+    expect(asked).toContain(`Ingredient list from the household's recipe "Saffron Potatoes", already scaled to 3 portions:\n600 g potatoes`);
+    expect(sent(1).system).toContain("If the dish comes with two or more such lists");
+    const dish = result.plan.attendance.nutrition!.dishes.find((one) => one.text === joined)!;
+    expect(dish.recipe).toBe(true);
+    expect(dish.labelled).toBe(true);
+    // From 1,100 kcal a portion the solver has to cut the amount; from the model's figures it would not.
+    expect(dish.ingredients[0].grams).toBeLessThan(dish.ingredients[0].base);
+  });
+
   it("writes times for people", () => {
     expect([formatMinutes(45), formatMinutes(60), formatMinutes(80)]).toEqual(["45 min", "1 h", "1 h 20 min"]);
     expect(totalMinutes({ prep_minutes: 10, cook_minutes: 25, total_minutes: null })).toBe(35);

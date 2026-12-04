@@ -16,6 +16,7 @@ import { SORT_PROMPT, buildSortMessage, cleanSorted, describeKitchen, kitchenUse
 import { listRatings } from "./ratings";
 import { ratingKey } from "./rating-key";
 import { addDays } from "./weeks";
+import { plateFailures, plateKnown, plateLabel, plateOf } from "./plate";
 import { listAccompaniments, listMealRecipes } from "./recipes";
 import { NEVER_AGAIN_STARS, drawShortlist, neverAgain, starsOf, type RatingMap } from "./rotation";
 import {
@@ -332,6 +333,12 @@ How to use it:
   return parts.join("\n\n");
 }
 
+/**
+ * What the planner is told about the "plate:" note beside each recipe of the list (see lib/plate.ts):
+ * a recipe that is only part of a meal is kept and joined with what it lacks, never skipped.
+ */
+export const PLATE_INSTRUCTION = `Each recipe has a note "plate:", which says which parts of the plate the recipe covers by itself: protein, vegetables, starch. "plate: complete" covers all three; a recipe with no note counts as complete. A recipe that is not complete is still welcome: never skip it for that reason. Complete the plate instead: join it with a second recipe from this list that covers the missing part, or add plain sides for the missing part (for example steamed green beans and rice). When you join two recipes in one meal, write both names in the meal line exactly as written here, the main one first, joined by "with" (for example "<first recipe name> with <second recipe name>").`;
+
 /** Spec 6.1: the seven parts, in order (plus the past-meals reference after the recipe list). */
 /**
  * `listRecipes: false` leaves the household's recipe names out. They are most of the prompt
@@ -361,7 +368,7 @@ export function buildSystemPrompt(ctx: HouseholdContext, options: { listRecipes?
           .filter((r) => (ratings[ratingKey(r.name)] ?? NEVER_AGAIN_STARS + 1) > NEVER_AGAIN_STARS)
           .map((r) => {
             const rated = ratings[ratingKey(r.name)];
-            const extras = [r.tags ? `tags: ${r.tags}` : "", r.serves ? `serves ${r.serves}` : "", rated ? `${rated} of 5 stars` : ""]
+            const extras = [r.tags ? `tags: ${r.tags}` : "", r.serves ? `serves ${r.serves}` : "", plateKnown(r) ? `plate: ${plateLabel(plateOf(r))}` : "", rated ? `${rated} of 5 stars` : ""]
               .filter(Boolean)
               .join("; ");
             return `- ${r.name}${extras ? ` (${extras})` : ""}`;
@@ -457,7 +464,7 @@ ${rules}
 
 ## Household recipe list
 Choose from this list by its tags. When you use one of these recipes, start the meal line with its name exactly as written here, so the app can show the full recipe.
-${recipes}
+${options.listRecipes === false || ctx.recipes.length === 0 ? "" : `${PLATE_INSTRUCTION}\n`}${recipes}
 ${accompanimentsSection}${dressingsSection}${favouritesSection}${historySection}${ratingsSection}
 ## Dislikes
 These are forbidden. Never include them as an ingredient, component, or dish, in any form.
@@ -646,6 +653,8 @@ async function requestPlan(
   tooRecent: readonly string[] = [],
   // Ingredients to use up that must each be in a meal: a short "use up" list (see mustUseAll).
   mustUse: readonly string[] = [],
+  // The household's recipes: a meal made from ones that do not cover the plate must name what completes it.
+  plateRecipes: readonly Recipe[] = [],
 ): Promise<PlanAttempt> {
   // The gluten note is asked of the meals the planner is writing. A meal that is being kept may have
   // been written by hand without it, and that is the household's business, not a fault in the plan.
@@ -656,6 +665,7 @@ async function requestPlan(
   const gluten = needsGlutenNote(listRules(true));
   const check = (candidate: unknown) => [
     ...validatePlan(candidate, dislikes, pairs, gluten).filter((failure) => !keptGlutenNote(failure)),
+    ...plateFailures(candidate, plateRecipes, concerns),
     ...varietyFailures(candidate, concerns),
     ...neverAgainFailures(candidate, banned, concerns),
     ...repeatFailures(candidate, tooRecent, concerns),
@@ -883,7 +893,7 @@ export async function generatePlan(weekStart: string, attendance: Attendance, us
     return fixed;
   };
   const mustUse = mustUseAll(kitchen.length, dishCount(week)) ? kitchen.map((item) => item.name) : [];
-  const attempt = await requestPlan(system, user, dislikesBySlot(ctx, attendance, week.pairs), week.pairs, blankEmpty, () => true, neverAgain(ctx.ratings ?? {}), tooRecent, mustUse);
+  const attempt = await requestPlan(system, user, dislikesBySlot(ctx, attendance, week.pairs), week.pairs, blankEmpty, () => true, neverAgain(ctx.ratings ?? {}), tooRecent, mustUse, ctx.recipes);
   return { ...attempt, kitchen: kitchenUse(attempt.kitchenReport, attempt.meals, kitchen), previousSlots: previousSlots(attempt.previousReport, attempt.meals, ctx) };
 }
 
@@ -1215,6 +1225,6 @@ Return the JSON now.`;
   };
 
   // Meals that are not being changed cannot be fixed here, so variety is only checked for the new dishes.
-  const attempt = await requestPlan(system, user, bySlot, pairs, pinUnchanged, (slot) => change.includes(slot), neverAgain(ctx.ratings ?? {}), tooRecent);
+  const attempt = await requestPlan(system, user, bySlot, pairs, pinUnchanged, (slot) => change.includes(slot), neverAgain(ctx.ratings ?? {}), tooRecent, [], ctx.recipes);
   return { ...attempt, previousSlots: previousSlots(attempt.previousReport, attempt.meals, ctx, (slot) => change.includes(slot)) };
 }

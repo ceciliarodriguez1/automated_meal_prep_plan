@@ -31,7 +31,7 @@ vi.mock("@anthropic-ai/sdk", () => {
 vi.mock("@/lib/claude-code", () => ({ ClaudeCodeError: class extends Error {}, runClaudeCode }));
 
 import { dishesTooRecent, dislikesBySlot, describeDislikesBySlot, planPairs } from "@/lib/ai";
-import { MODEL, aiBackend, regeneratePlan, buildGenerateMessage, buildSystemPrompt, expandPairs, loadContext, parseJsonReply } from "@/lib/ai";
+import { MODEL, PLATE_INSTRUCTION, aiBackend, regeneratePlan, buildGenerateMessage, buildSystemPrompt, expandPairs, loadContext, parseJsonReply } from "@/lib/ai";
 import { acceptPlan, addDislike, fillDbForTests, getDb, getPlan, listDislikes, resetDbForTests } from "@/lib/db";
 import { EXAMPLE_RULES, exampleHousehold } from "./example-household";
 
@@ -1847,7 +1847,9 @@ describe("what is saved: dislikes by kind, favourites, recipes as files, unique 
     ]);
     // The planner sees active recipes only, by name and tags (not the full text).
     const prompt = buildSystemPrompt(loadContext());
-    expect(prompt).toContain("- Chicken Fajitas (tags: quick, mexican; serves 3)");
+    expect(prompt).toContain("- Chicken Fajitas (tags: quick, mexican; serves 3; plate: complete)");
+    // A recipe with nothing written in it gives nothing to judge from: no note.
+    expect(prompt).toContain("- Mum’s Veggie Soup\n");
     expect(prompt).not.toContain("Fry the chicken");
     updateRow("recipes", 1, { active: false });
     expect(buildSystemPrompt(loadContext())).not.toContain("- Chicken Fajitas");
@@ -2396,5 +2398,76 @@ describe("this week's wishes, the count of changes and the dish picker", () => {
     await change(plan.id, "Pork and apple traybake with cabbage and potatoes");
     expect(getPlan(plan.id)!.attendance.wishes).toBeDefined();
     expect(rejectAndRecord(plan.id).plan.attendance.wishes).toBeUndefined();
+  });
+});
+
+describe("household recipes that are only part of a meal", () => {
+  const CHICKEN = { name: "Tarragon Chicken", serves: 3, ingredients: "3 chicken breasts\n1 tbsp dried tarragon\n1 garlic clove" };
+  const PEPPERS = { name: "Roast Peppers and Courgette", serves: 3, ingredients: "3 red peppers\n2 courgettes\n1 tbsp olive oil" };
+
+  it("tells the planner which parts each recipe covers, and to complete a one-sided recipe and not skip it", () => {
+    getDb();
+    createRow("recipes", CHICKEN);
+    createRow("recipes", PEPPERS);
+    createRow("recipes", { name: "Mum's Paella", serves: 4, ingredients: "400 g chicken thighs\n300 g paella rice\n2 red peppers\n150 g peas" });
+    const prompt = buildSystemPrompt(loadContext());
+    expect(prompt).toContain("- Tarragon Chicken (serves 3; plate: protein, missing vegetables + starch)");
+    expect(prompt).toContain("- Roast Peppers and Courgette (serves 3; plate: vegetables, missing protein + starch)");
+    expect(prompt).toContain("- Mum's Paella (serves 4; plate: complete)");
+    expect(prompt).toContain(PLATE_INSTRUCTION);
+    expect(PLATE_INSTRUCTION).toContain("A recipe that is not complete is still welcome: never skip it for that reason.");
+    expect(PLATE_INSTRUCTION).toContain("join it with a second recipe from this list that covers the missing part, or add plain sides");
+    expect(PLATE_INSTRUCTION).toContain("write both names in the meal line exactly as written here");
+    // The parts set by hand are the ones the planner is told.
+    updateRow("recipes", 1, { plate: ["protein", "vegetables"] });
+    expect(buildSystemPrompt(loadContext())).toContain("- Tarragon Chicken (serves 3; plate: protein + vegetables, missing starch)");
+    // The dish picker asks without the recipe list, so it gets neither the notes nor the instruction.
+    const short = buildSystemPrompt(loadContext(), { listRecipes: false });
+    expect(short).not.toContain("plate:");
+    expect(short).not.toContain(PLATE_INSTRUCTION);
+  });
+
+  it("sends a one-sided recipe by itself back to the planner once, and accepts it completed", async () => {
+    getDb();
+    createRow("recipes", CHICKEN);
+    createRow("recipes", PEPPERS);
+    reply({ meals: { ...base, fri_dinner: "Tarragon Chicken" } });
+    reply({ meals: { ...base, fri_dinner: "Tarragon Chicken with Roast Peppers and Courgette and rice" } });
+    const result = await createPlan("2026-11-16", everyone);
+    expect(create).toHaveBeenCalledTimes(2);
+    expect(call(1).messages[0].content).toContain(
+      '- Plate: fri_dinner ("Tarragon Chicken") uses the household recipe "Tarragon Chicken", which has no vegetables or starch.',
+    );
+    expect(result.plan.meals.fri_dinner).toBe("Tarragon Chicken with Roast Peppers and Courgette and rice");
+    expect(result.failures).toEqual([]);
+    // Both recipes of the meal are shown with the plan.
+    const dish = planDishes(result.plan, listPeople(), listRecipes()).find((d) => d.text === result.plan.meals.fri_dinner)!;
+    expect(dish.recipes.map((r) => r.name)).toEqual(["Roast Peppers and Courgette", "Tarragon Chicken"]);
+  });
+
+  it("does not check a meal written by hand, or a meal that is kept", async () => {
+    getDb();
+    createRow("recipes", CHICKEN);
+    reply({ meals: base });
+    const { plan } = await createPlan("2026-11-16", everyone);
+    create.mockReset();
+    // Written by hand: saved as it is, with no call and no warning.
+    const edited = editMeal(plan.id, "fri_dinner", "Tarragon Chicken");
+    expect(edited.plan.meals.fri_dinner).toBe("Tarragon Chicken");
+    expect(edited.warnings).toEqual([]);
+    expect(create).not.toHaveBeenCalled();
+    // Another meal is changed: the chicken is kept, so nothing is said about it. One call, no retry.
+    reply({ meals: { ...edited.plan.meals, fri_lunch: "Baked cod with leeks and mash" } });
+    const changed = await regeneratePlan(edited.plan.meals, ["fri_lunch"], "", "", edited.plan.attendance);
+    expect(create).toHaveBeenCalledTimes(1);
+    expect(changed.failures).toEqual([]);
+    // The same line written by the planner is checked.
+    create.mockReset();
+    reply({ meals: { ...edited.plan.meals, fri_lunch: "Tarragon Chicken" } });
+    reply({ meals: { ...edited.plan.meals, fri_lunch: "Tarragon Chicken" } });
+    const lazy = await regeneratePlan(edited.plan.meals, ["fri_lunch"], "", "", edited.plan.attendance);
+    expect(create).toHaveBeenCalledTimes(2);
+    expect(lazy.failures.join(" ")).toContain("Plate: fri_lunch");
+    expect(lazy.failures.join(" ")).not.toContain("Plate: fri_dinner");
   });
 });

@@ -223,11 +223,13 @@ for i in range(5):
 b += [
     f'<path d="M40,97 C22,97 22,127 38,127" fill="none" stroke="{LINE}" stroke-width="1.6" marker-end="url(#a0)"/>',
     t(77, 222, "then the next dish", 11.5, 400, INK2, "middle"),
-    f'<path d="M110,97 H130 M130,62 V180" fill="none" stroke="{LINE}" stroke-width="1.6"/>',
+    f'<path d="M110,97 H130 M130,62 V200" fill="none" stroke="{LINE}" stroke-width="1.6"/>',
 ]
-for i, line in enumerate(["No food that an eater dislikes", "Not a dish with one star", "Not cooked in the last 2 weeks", "Cooked 1 time, eaten 2 times"]):
-    y = 76 + i * 33
+for i, line in enumerate(["No food that an eater dislikes", "Not a dish with one star", "Not cooked in the last 2 weeks", "Cooked 1 time, eaten 2 times",
+                          "Protein, vegetables and starch"]):
+    y = 72 + i * 27
     b += [tick(142, y - 5), t(164, y, line, 12.5)]
+b.append(t(164, 196, "if the meal uses your recipes", 11.5, 400, INK2))
 b += [box(395, 10, 355, 232, CANVAS, SEP), t(411, 36, "Each dish against each other dish", 14, 700)]
 for k, (name, words) in enumerate([("Dish A", ["chicken", "rice", "broccoli", "lemon"]), ("Dish B", ["chicken", "rice", "broccoli", "soy"])]):
     y = 52 + k * 66
@@ -245,6 +247,7 @@ b += [
 ]
 doc("plan-checks.svg", 760, 252, "The checks of a plan",
     "The code tests each dish, one at a time: no disliked food, not a one-star dish, not cooked in the last two weeks, cooked one time and eaten two times. "
+    "A meal that uses your recipes has protein, vegetables and starch. "
     "Then it compares each dish with each other dish. Two dishes that share three ingredients are too similar.", b)
 
 # ---------------------------------------------------------------- solver

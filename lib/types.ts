@@ -128,9 +128,9 @@ export interface SolvedDish {
   text: string;
   /** One portion per person per meal. */
   portions: number;
-  /** True when the ingredients came from the household's own recipe; false for a temporary list. */
+  /** True when the ingredients came from the household's own recipe (or recipes, for a dish that joins two); false for a temporary list. */
   recipe: boolean;
-  /** True when the energy (and the fat, if given) came from the nutrition values written in that recipe. */
+  /** True when the energy (and the fat, if given) came from the nutrition values written in that recipe (added up, for a dish that joins two). */
   labelled?: boolean;
   ingredients: SolvedIngredient[];
   /** Per portion, with the solver's amounts. */
@@ -331,7 +331,16 @@ export interface Recipe {
   /** The step-by-step method. Empty when not filled in. */
   recipe: string;
   active: number;
+  /**
+   * The parts of the plate this recipe covers, set by hand in the recipe file. Absent (or null) when
+   * not set: the parts are then worked out from the ingredients, the name and the tags (lib/plate.ts).
+   */
+  plate?: PlatePart[] | null;
 }
+
+/** The three parts of a plate. A recipe that covers all three is a complete meal. */
+export const PLATE_PARTS = ["protein", "vegetables", "starch"] as const;
+export type PlatePart = (typeof PLATE_PARTS)[number];
 
 export type DislikeKind = "ingredient" | "recipe";
 

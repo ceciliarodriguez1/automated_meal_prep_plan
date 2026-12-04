@@ -61,7 +61,7 @@ A number in a circle refers to the table below the picture. The people and the d
 | 6 | Stars | A rating from 1 to 5 |
 | 7 | Feedback boxes | **This week only** saves nothing. **Always avoid** saves a dislike |
 | 8 | **Change meals** | Changes only the selected meals |
-| 9 | Ingredients | Each dish that is one of your recipes |
+| 9 | Ingredients | Each recipe of yours that a meal uses |
 | 10 | Shopping list | One list for each week, in this browser |
 
 ### The dish picker
@@ -150,20 +150,21 @@ The third change of a meal opens this card.
 ### An opened recipe
 
 <p align="center">
-  <img src="ref-recipe-actions.svg" alt="An opened recipe is a sheet on the dimmed page with the name, the stars and the same groups as the New recipe sheet. The row at the bottom has the tick Active, two arrows and the buttons Close, Move to, Delete and Save. A bar for selected recipes has Select all, Move to, Delete and Done. A right click on a card opens a menu." width="720">
+  <img src="ref-recipe-actions.svg" alt="An opened recipe is a sheet on the dimmed page with the name, the stars and the same groups as the New recipe sheet. The group About also has the label Plate and three tick boxes: Protein, Vegetables and Starch. The row at the bottom has the tick Active, two arrows and the buttons Close, Move to, Delete and Save. A bar for selected recipes has Select all, Move to, Delete and Done. A right click on a card opens a menu." width="720">
 </p>
 
 | # | Control | Function |
 |:-:|:--|:--|
 | 1 | Position | The place of the recipe in the list |
-| 2 | **Active** | With no tick, the planner does not use the recipe |
-| 3 | ‹ › | The previous or the next recipe |
-| 4 | **Move to** | A category of Other recipes |
-| 5 | **Delete** | Deletes the recipe and its file |
-| 6 | **Save** | Saves and closes |
-| 7 | Selection bar | **Move to**, **Delete**, **Done** |
-| 8 | Message | Shows for 5 seconds, with **Undo** after a move |
-| 9 | Menu | A right click on a card |
+| 2 | **Plate** | The parts that the recipe has. The planner adds a part that is missing. Lunch and dinner recipes only |
+| 3 | **Active** | With no tick, the planner does not use the recipe |
+| 4 | ‹ › | The previous or the next recipe |
+| 5 | **Move to** | A category of Other recipes |
+| 6 | **Delete** | Deletes the recipe and its file |
+| 7 | **Save** | Saves and closes |
+| 8 | Selection bar | **Move to**, **Delete**, **Done** |
+| 9 | Message | Shows for 5 seconds, with **Undo** after a move |
+| 10 | Menu | A right click on a card |
 
 ## Other recipes
 

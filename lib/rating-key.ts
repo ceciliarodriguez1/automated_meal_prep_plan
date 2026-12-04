@@ -5,6 +5,7 @@
 // turn up in places that have no row: a meal in a plan, a recipe on the Find a
 // recipe page that has not been saved. Two spellings count as the same dish
 // when only capitals, accents, punctuation or spacing differ.
+import { recipesInMeal } from "./recipe-match";
 import { NO_MEAL, type Recipe } from "./types";
 
 /** Kept in step with GLUTEN_NOTE in lib/validate.ts: the note is not part of the dish's name. */
@@ -32,16 +33,12 @@ export function ratingName(name: string): string {
 /**
  * The name a meal line is rated under. A meal made from one of the household's
  * recipes ("Salmon orzo with green beans") is rated as that recipe ("Salmon Orzo"),
- * so the stars are the same on the Plan, History and Recipes pages. The longest
- * matching recipe name wins, as in lib/recipe-match.ts. Any other meal is rated
- * under its own line.
+ * so the stars are the same on the Plan, History and Recipes pages. A name inside
+ * a longer one that also fits does not count, as in lib/recipe-match.ts. Any other
+ * meal is rated under its own line: also a meal that joins two recipes, since its
+ * stars are for the two together and not for either one.
  */
 export function ratedAs(text: string, recipes: readonly Pick<Recipe, "name">[]): string {
-  const line = ` ${ratingKey(text)} `;
-  let best = "";
-  for (const recipe of recipes) {
-    const key = ratingKey(recipe.name);
-    if (key && line.includes(` ${key} `) && key.length > ratingKey(best).length) best = recipe.name;
-  }
-  return best || ratingName(text);
+  const used = recipesInMeal(text.replace(GLUTEN_NOTE, " "), recipes);
+  return used.length === 1 ? used[0].name : ratingName(text);
 }

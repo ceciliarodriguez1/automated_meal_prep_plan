@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" width="760" height="252" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
 <title id="t">The checks of a plan</title>
-<desc id="d">The code tests each dish, one at a time: no disliked food, not a one-star dish, not cooked in the last two weeks, cooked one time and eaten two times. Then it compares each dish with each other dish. Two dishes that share three ingredients are too similar.</desc>
+<desc id="d">The code tests each dish, one at a time: no disliked food, not a one-star dish, not cooked in the last two weeks, cooked one time and eaten two times. A meal that uses your recipes has protein, vegetables and starch. Then it compares each dish with each other dish. Two dishes that share three ingredients are too similar.</desc>
 <defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
 <rect width="760" height="252" fill="#ffffff"/>
 <rect x="10" y="10" width="355" height="232" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
@@ -17,15 +17,18 @@
 <text x="77" y="191" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">dish 5</text>
 <path d="M40,97 C22,97 22,127 38,127" fill="none" stroke="#517664" stroke-width="1.6" marker-end="url(#a0)"/>
 <text x="77" y="222" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">then the next dish</text>
-<path d="M110,97 H130 M130,62 V180" fill="none" stroke="#517664" stroke-width="1.6"/>
-<path d="M142,71 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="164" y="76" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">No food that an eater dislikes</text>
-<path d="M142,104 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="164" y="109" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not a dish with one star</text>
-<path d="M142,137 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="164" y="142" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not cooked in the last 2 weeks</text>
-<path d="M142,170 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="164" y="175" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Cooked 1 time, eaten 2 times</text>
+<path d="M110,97 H130 M130,62 V200" fill="none" stroke="#517664" stroke-width="1.6"/>
+<path d="M142,67 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="72" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">No food that an eater dislikes</text>
+<path d="M142,94 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="99" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not a dish with one star</text>
+<path d="M142,121 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="126" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not cooked in the last 2 weeks</text>
+<path d="M142,148 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="153" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Cooked 1 time, eaten 2 times</text>
+<path d="M142,175 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="180" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Protein, vegetables and starch</text>
+<text x="164" y="196" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start">if the meal uses your recipes</text>
 <rect x="395" y="10" width="355" height="232" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
 <text x="411" y="36" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Each dish against each other dish</text>
 <rect x="411" y="52" width="323" height="56" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>

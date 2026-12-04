@@ -5,7 +5,8 @@
 import Link from "next/link";
 import { Fragment, createContext, useContext, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { api } from "@/lib/client";
-import { NUTRITION_FIELDS, isAccompaniment, formatMinutes, totalMinutes, type NutritionKey, type Recipe } from "@/lib/types";
+import { computedPlate, samePlate } from "@/lib/plate";
+import { NUTRITION_FIELDS, PLATE_PARTS, isAccompaniment, formatMinutes, totalMinutes, type NutritionKey, type PlatePart, type Recipe } from "@/lib/types";
 import { useRatings } from "@/components/ratings";
 import type { ImportResult, ImportedRecipe } from "@/lib/import-recipe";
 import { KIND_WORDS, linkKind } from "@/lib/link-kind";
@@ -39,6 +40,8 @@ const label = "block space-y-1.5 text-body font-semibold text-ink";
 // The same, for the "New recipe" form: Caption size, closer to its box.
 const labelSmall = "block space-y-1 text-caption font-semibold text-ink";
 const recipeName = "font-heading text-xl font-semibold text-ink";
+/** The three ticks of "Plate" in an opened recipe. */
+const PLATE_NAMES: Record<PlatePart, string> = { protein: "Protein", vegetables: "Vegetables", starch: "Starch" };
 // The round "‹" and "›" of an opened recipe: the same buttons as in the calendar.
 const roundArrow =
   "inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl leading-none text-ink-2 hover:bg-fill hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/30 disabled:pointer-events-none disabled:opacity-40 pointer-coarse:h-11 pointer-coarse:w-11";
@@ -239,7 +242,14 @@ const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : 
  * typed is the strongest text in a group. `tags` is off for a recipe with a category: tags are
  * for the lunch and dinner recipes only.
  */
-function RecipeFields({ value, onChange, idPrefix, tags = true }: { value: Fields; onChange: (next: Fields) => void; idPrefix: string; tags?: boolean }) {
+function RecipeFields({ value, onChange, idPrefix, tags = true, about }: {
+  value: Fields;
+  onChange: (next: Fields) => void;
+  idPrefix: string;
+  tags?: boolean;
+  /** One more control at the end of "About" (the parts of the plate, in an opened recipe). */
+  about?: React.ReactNode;
+}) {
   const set = (key: keyof Fields) => (e: { target: { value: string } }) => onChange({ ...value, [key]: e.target.value });
   const name = `${labelSmall} text-ink-2!`;
   const box = `${input} font-normal`;
@@ -274,6 +284,7 @@ function RecipeFields({ value, onChange, idPrefix, tags = true }: { value: Field
             </label>
           ))}
         </div>
+        {about}
       </section>
       <div className="grid gap-x-6 gap-y-6 border-t border-separator pt-5 md:grid-cols-[2fr_3fr]">
         <section className={group} aria-labelledby={`${idPrefix}-ingredients-title`}>
@@ -885,8 +896,11 @@ function RecipeEditor({ recipe, ratings, other, categories, onSave, onActive, on
   recipe: Recipe;
   other: boolean;
   categories: string[];
-  /** fields: null when no box was changed. category: undefined to stay, null for the Recipes page. */
-  onSave: (fields: Fields | null, category: string | null | undefined) => Promise<boolean>;
+  /**
+   * fields: null when no box was changed. category: undefined to stay, null for the Recipes page.
+   * plate: the parts of the plate set by hand, null to follow the recipe's own words, undefined to leave them.
+   */
+  onSave: (fields: Fields | null, category: string | null | undefined, plate: PlatePart[] | null | undefined) => Promise<boolean>;
   onActive: (active: boolean) => void;
   onDelete: () => void;
   onClose: () => void;
@@ -908,7 +922,17 @@ function RecipeEditor({ recipe, ratings, other, categories, onSave, onActive, on
   // The place chosen in "Move to", not yet confirmed. "": none. NEW: the name typed below.
   const [place, setPlace] = useState("");
   const [newCategory, setNewCategory] = useState("");
-  const changed = (Object.keys(saved) as (keyof Fields)[]).some((k) => draft[k].trim() !== saved[k]);
+  const boxesChanged = (Object.keys(saved) as (keyof Fields)[]).some((k) => draft[k].trim() !== saved[k]);
+  // The parts of the plate. The ticks start at what the recipe's own words give (lib/plate.ts) and
+  // follow them as the boxes are edited, until one is changed by hand. Only a hand-set value that
+  // differs from the worked-out one is kept, and only on Save.
+  const [plateByHand, setPlateByHand] = useState<PlatePart[] | null>(recipe.plate ?? null);
+  const worked = computedPlate({ name: draft.name, tags: draft.tags, ingredients: draft.ingredients, serves: Number(draft.serves) || null });
+  const plate = plateByHand ?? worked;
+  const plateToSave = plateByHand !== null && !samePlate(plateByHand, worked) ? plateByHand : null;
+  const plateWas = recipe.plate ?? null;
+  const plateChanged = !other && (plateToSave === null ? plateWas !== null : plateWas === null || !samePlate(plateToSave, plateWas));
+  const changed = boxesChanged || plateChanged;
   const places = categories.filter((name) => !sameWords(name, recipe.category ?? ""));
   const typed = newCategory.trim();
   // A name that is in use already, in other capitals, is that category.
@@ -938,7 +962,7 @@ function RecipeEditor({ recipe, ratings, other, categories, onSave, onActive, on
     if (!canSave) return;
     setSaving(true);
     // A save that worked closes the sheet (the parent does); one that failed leaves it open, with the error.
-    const ok = await onSave(changed ? draft : null, moving ? destination : undefined);
+    const ok = await onSave(boxesChanged ? draft : null, moving ? destination : undefined, other || moving ? undefined : plateToSave);
     setSaving(false);
     // Reached with an arrow, the sheet stays open after a save: the button says "Saved".
     setJustSaved(ok);
@@ -993,7 +1017,20 @@ function RecipeEditor({ recipe, ratings, other, categories, onSave, onActive, on
         </div>
 
         <div className="min-h-0 flex-1 space-y-4 overflow-y-auto p-5 sm:p-6">
-          <RecipeFields value={draft} onChange={setDraft} idPrefix={`recipe-${recipe.id}`} tags={!other} />
+          <RecipeFields value={draft} onChange={setDraft} idPrefix={`recipe-${recipe.id}`} tags={!other}
+            about={other ? undefined : (
+              <fieldset>
+                <legend className={`${labelSmall} text-ink-2!`}>Plate</legend>
+                <div className="flex flex-wrap gap-x-5">
+                  {PLATE_PARTS.map((part) => (
+                    <Check key={part} label={PLATE_NAMES[part]} checked={plate.includes(part)}
+                      onChange={(on) => setPlateByHand(PLATE_PARTS.filter((one) => (one === part ? on : plate.includes(one))))}>
+                      {PLATE_NAMES[part]}
+                    </Check>
+                  ))}
+                </div>
+              </fieldset>
+            )} />
         </div>
 
         <div className="space-y-3 border-t border-separator px-5 py-4 sm:px-6">
@@ -1294,9 +1331,9 @@ export function RecipesView({ other = false }: { other?: boolean }) {
   }
 
   /** Save of an opened recipe: the boxes that changed and, if a place was chosen in "Move to", the move. Then the sheet closes. */
-  async function save(recipe: Recipe, fields: Fields | null, category: string | null | undefined) {
+  async function save(recipe: Recipe, fields: Fields | null, category: string | null | undefined, plate?: PlatePart[] | null) {
     const where = neighbours(recipe);
-    const ok = await write("PATCH", recipe.id, { ...(fields ? toBody(fields) : {}), ...(category === undefined ? {} : { category }) });
+    const ok = await write("PATCH", recipe.id, { ...(fields ? toBody(fields) : {}), ...(category === undefined ? {} : { category }), ...(plate === undefined ? {} : { plate }) });
     if (!ok) return false;
     // A recipe reached with an arrow stays open after a save, so the next one is one press away.
     if (category !== undefined || cameBy === null) setOpenId(null);
@@ -1475,7 +1512,7 @@ export function RecipesView({ other = false }: { other?: boolean }) {
 
       {opened && (
         <RecipeEditor key={opened.id} recipe={opened} ratings={ratings} other={other} categories={categories}
-          onSave={(fields, category) => save(opened, fields, category)}
+          onSave={(fields, category, plate) => save(opened, fields, category, plate)}
           onActive={(active) => write("PATCH", opened.id, { active })}
           onDelete={() => remove(opened)}
           onClose={() => setOpenId(null)}

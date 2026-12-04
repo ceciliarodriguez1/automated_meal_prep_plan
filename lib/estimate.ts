@@ -2,14 +2,14 @@
 // the solver is switched on (see lib/solve-plan.ts).
 //
 // A dish that is one of the household's recipes uses the ingredients written in that
-// recipe. Any other dish gets a temporary ingredient list from the model, for the number
+// recipe. A dish that joins two of them uses both lists together. Any other dish gets a temporary ingredient list from the model, for the number
 // of portions the week needs. The temporary list is kept with the plan and nowhere else:
 // it never becomes a recipe.
 //
 // The energy and fat figures come from what the model knows of food composition tables.
 // Nothing is looked up, so they are estimates. The sums are done in code, not by the model.
 import { AiError, callModel, parseJsonReply } from "./ai";
-import type { PlanDish } from "./plan-dishes";
+import { allFromRecipes, type PlanDish } from "./plan-dishes";
 import { scaleIngredients } from "./scale";
 import type { SolverDish, SolverIngredient } from "./solver";
 import { FOOD_ROLES, type FoodRole, type Recipe } from "./types";
@@ -25,6 +25,7 @@ export const ESTIMATE_PROMPT = `You work out what goes into home-cooked dishes, 
 
 Each dish is given as its line in a weekly meal plan, with the number of portions cooked (one portion per adult per meal).
 - If the dish comes with an ingredient list from the household's own recipe, use that list. Keep every ingredient that carries energy, in the amount given, converted to grams. Do not add, remove or replace a food. Leave out water, salt, and herbs and spices used by the pinch.
+- If the dish comes with two or more such lists, it joins that many of the household's recipes on one plate: give the ingredients of all the lists together, as one dish.
 - If the dish has no list, write a temporary ingredient list for that number of portions: a normal home-cooked version of the dish as it is named, in normal adult portions, with the oil or fat it is cooked in and its sauce or dressing. Use 5 to 12 ingredients. Never use a food listed under "Never include" for that dish.
 
 For every ingredient give:
@@ -45,16 +46,19 @@ No prose, no markdown fences.`;
 
 export function buildEstimateMessage(dishes: readonly DishToEstimate[]): string {
   const blocks = dishes.map(({ dish, never }, i) => {
-    const own = (dish.recipe?.ingredients ?? "").trim();
     const lines = [`Dish ${i + 1}: ${dish.text}`, `Portions: ${dish.serves}`];
-    if (own && dish.recipe) {
-      const serves = dish.recipe.serves;
-      lines.push(
-        serves
-          ? `Ingredient list from the household's recipe "${dish.recipe.name}", already scaled to ${dish.serves} portions:`
-          : `Ingredient list from the household's recipe "${dish.recipe.name}". The recipe does not say how many it serves: scale the amounts to ${dish.serves} portions.`,
-        scaleIngredients(own, serves, dish.serves),
-      );
+    // A dish that joins two recipes gets both lists. If one of its recipes has no list, the lists
+    // would not be the whole dish, so the dish gets a temporary list like any other.
+    if (allFromRecipes(dish)) {
+      for (const recipe of dish.recipes) {
+        const serves = recipe.serves;
+        lines.push(
+          serves
+            ? `Ingredient list from the household's recipe "${recipe.name}", already scaled to ${dish.serves} portions:`
+            : `Ingredient list from the household's recipe "${recipe.name}". The recipe does not say how many it serves: scale the amounts to ${dish.serves} portions.`,
+          scaleIngredients(recipe.ingredients.trim(), serves, dish.serves),
+        );
+      }
     } else {
       lines.push("No ingredient list: write a temporary one.");
       if (never.length > 0) lines.push(`Never include: ${never.join(", ")}`);
@@ -71,7 +75,11 @@ export function buildEstimateMessage(dishes: readonly DishToEstimate[]): string 
  * (The solver still needs a figure per ingredient to know what changing an amount does.)
  * Returns false, and changes nothing, when the recipe gives no energy value.
  */
-export function useRecipeValues(ingredients: SolverIngredient[], portions: number, nutrition: Recipe["nutrition"]): boolean {
+export function useRecipeValues(
+  ingredients: SolverIngredient[],
+  portions: number,
+  nutrition: Pick<NonNullable<Recipe["nutrition"]>, "kcal" | "fat_g"> | undefined,
+): boolean {
   const kcal = nutrition?.kcal;
   if (!kcal || portions <= 0) return false;
   const total = (pick: (item: SolverIngredient) => number) => ingredients.reduce((sum, item) => sum + (item.grams * pick(item)) / 100, 0);
@@ -87,6 +95,18 @@ export function useRecipeValues(ingredients: SolverIngredient[], portions: numbe
     item.fat100 = Math.min(item.fat100 * fatFactor, item.kcal100 / 9);
   }
   return true;
+}
+
+/**
+ * What one serving of a dish holds when the dish is one serving of each of its recipes: the sum of
+ * their energy, and of their fat when every one gives it. Undefined when a recipe gives no energy,
+ * since the sum would then be less than the dish.
+ */
+export function joinedNutrition(recipes: readonly Pick<Recipe, "nutrition">[]): Pick<NonNullable<Recipe["nutrition"]>, "kcal" | "fat_g"> | undefined {
+  if (recipes.length === 0 || recipes.some((recipe) => !recipe.nutrition?.kcal)) return undefined;
+  const sum = (key: "kcal" | "fat_g") => recipes.reduce((total, recipe) => total + (recipe.nutrition?.[key] ?? 0), 0);
+  const fatKnown = recipes.every((recipe) => recipe.nutrition?.fat_g !== null && recipe.nutrition?.fat_g !== undefined);
+  return { kcal: sum("kcal"), fat_g: fatKnown ? sum("fat_g") : null };
 }
 
 const number = (value: unknown): number => (typeof value === "number" && Number.isFinite(value) ? value : Number.NaN);
@@ -123,8 +143,8 @@ export function cleanEstimates(reply: unknown, dishes: readonly DishToEstimate[]
       ingredients.push({ name, role, grams, kcal100, fat100, ...(each > 0 && each <= grams ? { each } : {}) });
     }
     if (ingredients.some((item) => item.kcal100 > 0)) {
-      const recipe = (dish.recipe?.ingredients ?? "").trim() !== "";
-      const labelled = recipe && useRecipeValues(ingredients, dish.serves, dish.recipe?.nutrition);
+      const recipe = allFromRecipes(dish);
+      const labelled = recipe && useRecipeValues(ingredients, dish.serves, joinedNutrition(dish.recipes));
       out.push({ text: dish.text, portions: dish.serves, recipe, ...(labelled ? { labelled } : {}), ingredients });
     }
   });

@@ -11,7 +11,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getDb } from "./db";
-import { NUTRITION_FIELDS, isAccompaniment, type NutritionKey, type Recipe, type RecipeNutrition } from "./types";
+import { computedPlate, samePlate, toPlate } from "./plate";
+import { NUTRITION_FIELDS, isAccompaniment, type NutritionKey, type PlatePart, type Recipe, type RecipeNutrition } from "./types";
 
 const INDEX_FILE = "index.json";
 const ALL_FILE = "all_recipes.json";
@@ -39,6 +40,7 @@ export function recipesDir(): string {
 /**
  * What is inside a recipe file. Every file has exactly these fields, in this order.
  * A field left empty is still written: tags [], serves null, ingredients "" or recipe "".
+ * The one exception is "plate", the last field, which is written only when it was set by hand.
  */
 interface RecipeFile {
   /** Where the recipe came from, for example "paprika_2_dec_26". Always the first field; "" when not known. */
@@ -57,6 +59,11 @@ interface RecipeFile {
   /** Per serving. Every key is always written; null when not known. */
   nutrition: RecipeNutrition;
   active: boolean;
+  /**
+   * Set by hand only: the parts of the plate the recipe covers, for example ["protein", "vegetables"].
+   * It replaces what lib/plate.ts works out. Not in the file at all when it was not set.
+   */
+  plate?: PlatePart[];
 }
 
 export interface RecipeInput {
@@ -72,6 +79,8 @@ export interface RecipeInput {
   ingredients?: unknown;
   recipe?: unknown;
   active?: boolean;
+  /** A list of parts sets them by hand; null goes back to what is worked out; undefined leaves it. */
+  plate?: unknown;
 }
 
 function slug(name: string): string {
@@ -154,8 +163,21 @@ function toSource(value: unknown): string {
   return typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
 }
 
+/**
+ * The parts of the plate set by hand, kept only for a lunch or dinner recipe and only when they
+ * are not what the recipe's own words give anyway. Otherwise the field is not written.
+ */
+function withPlate(data: RecipeFile, plate: PlatePart[] | null): RecipeFile {
+  const { plate: _old, ...rest } = data;
+  void _old;
+  const tags = rest.tags.join(", ");
+  const keep = plate !== null && !rest.category && !samePlate(plate, computedPlate({ ...rest, tags }));
+  return keep ? { ...rest, plate } : rest;
+}
+
 /** The same fields, in the same order, for every file. */
 function normalise(raw: Record<string, unknown>): RecipeFile {
+  const plate = toPlate(raw.plate);
   return {
     source: toSource(raw.source),
     id: Number.isInteger(raw.id) ? (raw.id as number) : 0,
@@ -171,6 +193,8 @@ function normalise(raw: Record<string, unknown>): RecipeFile {
     recipe: toText(raw.recipe),
     nutrition: toNutrition(raw.nutrition),
     active: raw.active !== false,
+    // Written by hand in a file, the parts are kept as they are (see withPlate for the ones set in the app).
+    ...(plate ? { plate } : {}),
   };
 }
 
@@ -188,6 +212,7 @@ function toRecipe(file: RecipeFile): Recipe {
     recipe: file.recipe,
     nutrition: file.nutrition,
     active: file.active ? 1 : 0,
+    ...(file.plate ? { plate: file.plate } : {}),
   };
 }
 
@@ -348,7 +373,8 @@ export function listAccompaniments(): Recipe[] {
 
 export function createRecipe(input: RecipeInput & { name: string }): void {
   const id = Math.max(0, ...readAll().map((r) => r.data.id)) + 1;
-  const data = normalise({ ...input, id });
+  const made = normalise({ ...input, id });
+  const data = withPlate(made, made.plate ?? null);
   writeFile(folderOf(data), data, null);
   writeDerived(readAll());
 }
@@ -356,7 +382,7 @@ export function createRecipe(input: RecipeInput & { name: string }): void {
 export function updateRecipe(id: number, patch: RecipeInput): void {
   const entry = readAll().find((r) => r.data.id === id);
   if (!entry) return;
-  const data = { ...entry.data };
+  let data = { ...entry.data };
   if (patch.name !== undefined && patch.name.trim()) data.name = patch.name.trim();
   if (patch.tags !== undefined) data.tags = splitTags(patch.tags);
   if (patch.category !== undefined) data.category = toCategory(patch.category);
@@ -368,6 +394,9 @@ export function updateRecipe(id: number, patch: RecipeInput): void {
   if (patch.ingredients !== undefined) data.ingredients = toText(patch.ingredients);
   if (patch.recipe !== undefined) data.recipe = toText(patch.recipe);
   if (patch.active !== undefined) data.active = patch.active;
+  // Only a save that says the parts looks at them: a file edited by hand keeps what it says.
+  if (patch.plate !== undefined) data = withPlate(data, toPlate(patch.plate));
+  else if (data.category) data = withPlate(data, null);
   // With a new category, or with none any more, the file changes folder.
   place(entry, data);
   writeDerived(readAll());
