@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The New recipe sheet</title>
+<desc id="d">The New recipe form is a sheet on the dimmed page. It starts with a box for a link, the button Import and a dashed box for a PDF. Then come the groups About, Ingredients, Recipe, Nutrition and Rating. The buttons Close and Add recipe are at the bottom right.</desc>
+<rect width="760" height="640" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="638.5" rx="12" fill="#787eac" stroke="none" stroke-width="1.2"/>
+<rect x="40.0" y="20.0" width="680.0" height="600.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="64.0" y="50.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Lunch and dinner</text>
+<text x="64.0" y="80.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">New recipe</text>
+<text x="64.0" y="108.0" font-size="10" font-weight="600" fill="#03045e" text-anchor="start">Import from a link</text>
+<circle cx="180" cy="46" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="180.0" y="49.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="64.0" y="114.0" width="330.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="74.0" y="132.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">https://example.com/recipes/lentil-soup</text>
+<rect x="402.0" y="115.0" width="62.4" height="26.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="433.2" y="132.1" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Import</text>
+<rect x="472.4" y="115.0" width="200.0" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="484.4" y="121.0" width="10.0" height="14.0" rx="2" fill="none" stroke="#35607f" stroke-width="1.2"/>
+<text x="502.4" y="132.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Drop a PDF or choose one</text>
+<text x="64.0" y="156.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">This link is read as a web page.</text>
+<circle cx="52" cy="128" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="52.0" y="131.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="672.365" cy="116" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="672.4" y="119.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="64.0" y="186.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">About</text>
+<text x="64.0" y="206.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Recipe name</text>
+<rect x="64.0" y="212.0" width="311.0" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="385.0" y="206.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Tags</text>
+<rect x="385.0" y="212.0" width="311.0" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="64.0" y="256.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Servings</text>
+<rect x="64.0" y="262.0" width="150.5" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="224.5" y="256.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Preparation time (minutes)</text>
+<rect x="224.5" y="262.0" width="150.5" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="385.0" y="256.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Cooking time (minutes)</text>
+<rect x="385.0" y="262.0" width="150.5" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="545.5" y="256.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Total time (minutes)</text>
+<rect x="545.5" y="262.0" width="150.5" height="26.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<line x1="64" y1="304" x2="696" y2="304" stroke="#c3e6f1" stroke-width="1"/>
+<text x="64.0" y="328.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Ingredients</text>
+<text x="326.4" y="328.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Recipe</text>
+<rect x="64.0" y="338.0" width="246.4" height="58.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<rect x="326.4" y="338.0" width="369.6" height="58.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<line x1="64" y1="412" x2="696" y2="412" stroke="#c3e6f1" stroke-width="1"/>
+<text x="64.0" y="436.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Nutrition</text>
+<text x="130.0" y="436.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">in one serving</text>
+<text x="64.0" y="456.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Energy (kcal)</text>
+<rect x="64.0" y="462.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="224.5" y="456.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Fat (g)</text>
+<rect x="224.5" y="462.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="385.0" y="456.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Saturated fat (g)</text>
+<rect x="385.0" y="462.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="545.5" y="456.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Carbohydrate (g)</text>
+<rect x="545.5" y="462.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="64.0" y="500.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Sugars (g)</text>
+<rect x="64.0" y="506.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="224.5" y="500.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Fibre (g)</text>
+<rect x="224.5" y="506.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="385.0" y="500.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Protein (g)</text>
+<rect x="385.0" y="506.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="545.5" y="500.0" font-size="10" font-weight="600" fill="#35607f" text-anchor="start">Salt (g)</text>
+<rect x="545.5" y="506.0" width="150.5" height="22.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<line x1="64" y1="538" x2="696" y2="538" stroke="#c3e6f1" stroke-width="1"/>
+<text x="64.0" y="562.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Rating</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(64.0,570.0) scale(0.542)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(79.0,570.0) scale(0.542)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(94.0,570.0) scale(0.542)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(109.0,570.0) scale(0.542)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(124.0,570.0) scale(0.542)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="606.7" y="564.0" width="89.3" height="26.0" rx="8" fill="#0077b6" stroke="none" stroke-width="1.2"/>
+<text x="651.4" y="581.1" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Add recipe</text>
+<rect x="544.1" y="564.0" width="55.6" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="571.9" y="581.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Close</text>
+<circle cx="529.0875" cy="577" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="529.1" y="580.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+</svg>

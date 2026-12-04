@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 265,
+  "name": "Mexican Beef Tostadas",
+  "tags": [
+    "beef",
+    "Mexican"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "total_minutes": null,
+  "ingredients": "For the Mexican beef:\n1 tsp chilli powder\n1 tsp ground cumin\n1 tsp onion powder\n1 tsp garlic powder\n1 tsp Cayenne pepper\n1 tsp ground black pepper\n250g sirloin steak, fat removed\n2 tbsp vegetable oil\nFor the tomato salsa:\n1 ripe beef tomato, chopped\n1 garlic clove, minced\n½ red onion, diced\nred wine vinegar, to taste\nFor the guacamole:\n1 avocado, halved, stone removed and flesh scooped out\n1 lime, juice only\n1 garlic clove, minced\nFor the crispy tortillas:\n2 tbsp vegetable oil\n6 corn tortillas\nTo serve:\n200g white cheddar or feta, crumbled\n1 green chilli, chopped\n1 tbsp chopped fresh coriander\n1 Little Gem lettuce, shredded\n2 tbsp soured cream\n½ jar sliced jalapeños, to garnish",
+  "recipe": "1. Start with the beef. Mix all the spices with the vegetable oil, then rub it into the meat. Leave to marinate in the fridge for a few hours.\n2. To make the tomato salsa, mix all the ingredients together and set aside in the fridge until ready to serve.\n3. When you’re ready to cook, preheat a griddle pan over a high heat. When the griddle is hot, add the steak and cook for 4–5 minutes on each side for medium rare, depending on the thickness of the steak. Rest the meat whilst you make the guacamole.\n4. For the guacamole, pound the avocado with a pestle and mortar until you have a rough paste. Stir through the lime juice and garlic to taste.\n5. To cook the tortillas, heat the oil in a frying pan over a medium heat, then add a tortilla, frying on both sides until crisp. Remove to a paper-lined plate to drain any excess oil whilst you repeat with the remaining tortillas.\n6. To serve, mix the crumbled cheese with the chopped chilli. Mix the chopped coriander with the lettuce. Spread some guacamole over the tortillas, then top with the lettuce. Slice the steak and add that, finishing with the salsa, cheese, soured cream and jalapeños.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

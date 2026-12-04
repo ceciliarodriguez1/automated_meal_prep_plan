@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 404,
+  "name": "Smoky Pancetta Cod",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": 16,
+  "ingredients": "8 rashers of higher-welfare smoked pancetta\n2 x 150 g white fish fillets , such as cod, skin off, pin-boned, from sustainable sources\n2 sprigs of fresh rosemary\n1 x 250 g sachet of cooked lentils\n200 g spinach",
+  "recipe": "1. Lay out 4 rashers of pancetta, slightly overlapping them. Place a piece of cod on top, generously season with black pepper, then roll and wrap in the pancetta, and repeat.\n2. Place in a large non-stick frying pan on a medium heat and cook for 8 minutes, turning occasionally, adding the rosemary for the last 2 minutes.\n3. Remove the fish to a plate. Toss the lentils into the pan with 1 tablespoon of red wine vinegar and push to one side to reheat for 1 minute and pick up all that residual flavour, while you quickly wilt the spinach with a splash of water alongside.\n4. Taste, season to perfection with sea salt and pepper, and divide both between your plates.\n5. Sit the wrapped cod on top of the lentils with the rosemary, and drizzle with 1 teaspoon of extra virgin olive oil.",
+  "nutrition": {
+    "kcal": 348,
+    "fat_g": 9.2,
+    "saturated_fat_g": 2.4,
+    "carbs_g": 22.9,
+    "sugar_g": 2,
+    "fibre_g": 2.1,
+    "protein_g": 44.1,
+    "salt_g": 1.2
+  },
+  "active": true
+}

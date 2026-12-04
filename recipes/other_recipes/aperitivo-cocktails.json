@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 5,
+  "name": "Aperitivo Cocktails",
+  "tags": [],
+  "category": "Cocktails",
+  "serves": 3,
+  "prep_minutes": 720,
+  "cook_minutes": 30,
+  "total_minutes": 750,
+  "ingredients": "For the chin chin\n45ml/3 tbsp Aperol\n10ml/2 tsp limoncello\n180ml chinotto\ntwist orange peel, for garnish\nFor the plum sugar syrup:\n4 ripe plums, cut into quarters and stone removed\n200g sugar\nFor the plum-itivo sour\n45ml/3 tbsp London dry gin\n10ml/2 tsp Sipello Bitter Aperitif\n20ml plum sugar syrup (made above)\n15ml/1 tbsp lemon juice\n1 egg white\ncandied plum slice, for garnish\nFor the olive oil vodka:\n400ml vodka\n100ml olive oil\nFor the tomatini\n1 lime\n½ fresh vine tomato\n50ml olive oil washed vodka (made above)\n5ml/1 tsp white balsamic vinegar\n1 cherry tomato, to garnish\nsea salt flakes and pepper",
+  "recipe": "1. To make the chin chin, add all ingredients to a spritz glass filled with ice, stir, add orange peel and enjoy!\n2. To make the plum sugar syrup, place the plums into a saucepan along with the sugar and 100ml water. Bring to a gentle simmer and cook for 20 minutes.\n3. Once the plums have gone juicy and soft, remove the pan from the heat and let the mixture cool and sit overnight. Strain out the plums and put the sugar syrup into a sterilised jar for up to two weeks.\n4. To make the plum-itivo sour, add all the ingredients, except the candied plum slice, to a cocktail shaker and shake hard (this is a dry shake without ice). Then add ice and quickly shake again to chill the cocktail. Strain into a tumbler over a big ice cube and garnish with a candied plum slice.\n5. To make the olive oil vodka, mix the vodka and olive oil in a preserve jar with a lid. Give it a good shake and leave untouched for 24 hours to infuse. Place the jar in the freezer for a minimum of 4 hours until the olive oil has solidified. Strain out the olive oil and use the vodka as below. Don’t throw away the olive oil though – once it’s thawed out, it can be used in cooking so the vodka burns off.\n6. To make the tomatini, rim a chilled coupe glass with lime and dip into a mix of salt and pepper to create a salt and pepper rim.\n7. Muddle the tomato in the base of a cocktail shaker.\n8. Add the olive oil vodka, vinegar and a pinch of sea salt to the cocktail shaker then shake with ice. Double strain into the chilled coupe and garnish with a cherry tomato.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 449,
+  "name": "Thai-Style Roasted and Steamed Cod",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "total_minutes": null,
+  "ingredients": "For the cod:\n800g whole cod loin\n300ml miso stock\n2 tbsp Shaoxing rice wine\n1 tbsp soy sauce\n1 large knob fresh root ginger, julienned\n1 bunch spring onions, chopped\nsalt\nFor the dressing:\n4 garlic cloves, crushed\n1 tbsp fresh root ginger, peeled and finely grated\n2 red chillies, chopped\n3–4 tbsp palm sugar\n3 tbsp Thai fish sauce\n2–3 limes, juice only\nFor the greens:\n2 tbsp vegetable oil\n4 garlic cloves, thinly sliced\n400g mixed Asian greens (try choi sum, morning glory and Chinese broccoli), chopped\n20ml oyster sauce\npinch chilli flakes\nsalt and freshly ground black pepper\nTo serve:\n1 tbsp finely chopped fresh coriander",
+  "recipe": "1. Season the cod with salt and leave for a few hours to firm up.\n2. Set a large frying pan over a high heat. Pat the fish dry and place it, flesh-side down, in the hot pan to colour. After a few minutes, when golden, flip the fish over and add the stock, rice wine, soy sauce, ginger and spring onions.\n3. Now cover the pan with a lid and cook very gently for 6–8 minutes to steam the flesh all the way through. Keep warm.\n4. To make the dressing, heat a splash of oil in a sauté pan set over a medium heat and sizzle the garlic, ginger and chilli. Add the sugar and fish sauce. Squeeze in the lime juice. Taste and adjust.\n5. To make the greens, heat the oil in a sauté pan set over a medium heat and cook the garlic until golden. Add in the chopped greens and sauté for 2 minutes before adding the oyster sauce. Season with salt to taste.\n6. When ready to serve, carefully put the fish on a serving plate, spoon over the hot dressing and garnish with coriander leaves. Serve the greens on the side, sprinkled with chilli flakes.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 325,
+  "name": "Pork & Mash Gratin",
+  "tags": [
+    "pork"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": 30,
+  "ingredients": "800 g potatoes\n400 g piece of higher-welfare pork fillet\n2 sprigs of fresh sage\n40 g Cheddar cheese\n4 slices of higher-welfare prosciutto",
+  "recipe": "1. Preheat the grill to high.\n2. Wash the potatoes, chop into 3cm chunks, then cook in a large pan of boiling salted water with the lid on for 12 minutes, or until tender.\n3. Meanwhile, put a shallow casserole pan on a high heat.\n4. Season the pork with sea salt and black pepper, then place in the pan with 1 tablespoon of olive oil and sear for 3 minutes, turning regularly, while you pick the sage leaves.\n5. Remove the pork to a plate, toss the sage leaves into the fat in the pan for just 5 seconds, then scoop on to a plate, leaving the pan off the heat to use again.\n6. Drain the spuds, tip into the casserole pan, grate over half the cheese, add 1 tablespoon of extra virgin olive oil and mash well, loosening with a splash of water, if needed.\n7. Taste, season to perfection, and spread out to the edges. Grate over the remaining cheese, sit the pork on top, then gratinate under the grill for 10 minutes.\n8. Lay the prosciutto around the pork in waves, sprinkle over the crispy sage, then grill for 2 more minutes, or until the pork is cooked to your liking.\n9. Rest for 2 minutes, then slice the pork and dish up.",
+  "nutrition": {
+    "kcal": 420,
+    "fat_g": 18.4,
+    "saturated_fat_g": 5.9,
+    "carbs_g": 34.7,
+    "sugar_g": 1.2,
+    "fibre_g": 2.6,
+    "protein_g": 31,
+    "salt_g": 1.3
+  },
+  "active": true
+}

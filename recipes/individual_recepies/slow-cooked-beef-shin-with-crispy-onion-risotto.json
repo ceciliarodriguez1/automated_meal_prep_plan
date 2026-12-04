@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 396,
+  "name": "Slow Cooked Beef Shin with Crispy Onion Risotto",
+  "tags": [
+    "rice",
+    "beef"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "For the beef:\n2 tbsp olive oil\n4 small ossobucco cut shin of beef\n1 onion, sliced\n3 celery sticks, sliced\n2 leeks, sliced\n2 tbsp tomato purée\n150ml red wine\n500ml beef stock\nFor the onion risotto:\n25g unsalted butter\n2 onions, diced\n1 tbsp chopped fresh thyme leaves\n1 bay leaf\n250g arborio rice\n1 l hot vegetable stock\n1 lemon, juice only\n50g Parmesan\nFor the crispy onions:\n1 onion, thinly sliced\noil, for deep frying\n2 tbsp cornflour\n1 tbsp plain flour\n1 tsp salt\nTo serve:\n2 ripe tomatoes, diced\n1 bunch fresh chives, snipped\n1 tbsp sherry vinegar\n3 tbsp olive oil",
+  "recipe": "1. To make the beef, preheat the oven to 180C/160C Fan/Gas 4. Heat the oil in a large casserole. Sear the beef all over until golden brown and then remove from the pan. Add the onion, celery and leek and cook for 3–4 minutes or until softened. Add the tomato purée and cook for a further 2 minutes. Add the red wine, cook until reduced by half and then add the stock. Roast in the oven for 3–4 hours.\n2. To make the risotto, heat the butter in a frying pan and fry the onion, thyme and bay leaf for 8–10 minutes. Add the rice and stir until all of the rice is coated in butter. Gradually add the stock a little at a time, making sure the stock is incorporated before adding more and continually stirring. Once all of the stock is added and the rice is cooked, finish with the lemon juice.\n3. To make the crispy onions, place the onion in a colander and sprinkle with salt. Set aside for an hour. Preheat a deep fat fryer or a wok of oil to 180C. (CAUTION: hot oil can be dangerous. Do not leave unattended.) Place the two flours in a bowl and mix. Toss the onions in the flour mixture. Carefully place the onions in the hot oil and fry for 2–3 minutes or until crispy. Using a slotted spoon, transfer the onions to kitchen paper to drain.\n4. To serve, place the tomatoes, chives, vinegar and oil into a bowl and mix together. Place the risotto in a large serving bowl and top with the beef, crispy onions and tomato dressing.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 608" width="760" height="608" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Household page</title>
+<desc id="d">One card for each person. A card has the picture, the name, the pills Lunch and Dinner, and three groups: Favourite meals, Disliked ingredients and Disliked recipes. Each item has a cross and each group has the button Add. One more card is for everyone. A dashed box adds a person.</desc>
+<rect width="760" height="608" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="606.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="465.4" y="10.0" width="87.9" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="606.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Household</text>
+<rect x="24.0" y="98.0" width="348.0" height="300.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<circle cx="68" cy="142" r="24" fill="#dcecf3"/>
+<text x="68.0" y="150.6" font-size="24" font-weight="600" fill="#03045e" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">A</text>
+<text x="104.0" y="148.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Person A</text>
+<text x="358.0" y="120.0" font-size="9" font-weight="600" fill="#b00f1c" text-anchor="end">Remove</text>
+<text x="44.0" y="190.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Usually home for</text>
+<rect x="44.0" y="198.0" width="65.0" height="24.0" rx="12.0" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="54.0" y="214.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start">✓ Lunch</text>
+<rect x="117.0" y="198.0" width="71.5" height="24.0" rx="12.0" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="127.0" y="214.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start">✓ Dinner</text>
+<text x="44.0" y="244.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Favourite meals</text>
+<rect x="44.0" y="252.0" width="199.0" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="55.0" y="268.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<text x="229.0" y="268.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="249.0" y="252.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="259.0" y="268.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<text x="44.0" y="298.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked ingredients</text>
+<rect x="44.0" y="306.0" width="92.4" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="55.0" y="322.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Aubergine</text>
+<text x="122.4" y="322.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="142.4" y="306.0" width="73.6" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="153.4" y="322.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Olives</text>
+<text x="202.0" y="322.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="222.0" y="306.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="232.0" y="322.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<text x="44.0" y="352.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked recipes</text>
+<rect x="44.0" y="360.0" width="86.1" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="55.0" y="376.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Fish pie</text>
+<text x="116.1" y="376.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="136.1" y="360.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="146.1" y="376.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<rect x="388.0" y="98.0" width="348.0" height="300.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<circle cx="432" cy="142" r="24" fill="#dcecf3"/>
+<text x="432.0" y="150.6" font-size="24" font-weight="600" fill="#03045e" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">B</text>
+<text x="468.0" y="148.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Person B</text>
+<text x="722.0" y="120.0" font-size="9" font-weight="600" fill="#b00f1c" text-anchor="end">Remove</text>
+<text x="408.0" y="190.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Usually home for</text>
+<rect x="408.0" y="198.0" width="52.2" height="24.0" rx="12.0" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="418.0" y="214.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Lunch</text>
+<rect x="468.2" y="198.0" width="71.5" height="24.0" rx="12.0" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="478.2" y="214.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start">✓ Dinner</text>
+<text x="408.0" y="244.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Favourite meals</text>
+<rect x="408.0" y="252.0" width="104.9" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="419.0" y="268.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Beef chilli</text>
+<text x="498.9" y="268.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="518.9" y="252.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="528.9" y="268.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<text x="408.0" y="298.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked ingredients</text>
+<rect x="408.0" y="306.0" width="73.6" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="419.0" y="322.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Celery</text>
+<text x="467.6" y="322.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="487.6" y="304.0" width="170.4" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="497.6" y="322.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">mush</text>
+<rect x="660.4" y="305.0" width="55.6" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="688.2" y="322.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Add 2</text>
+<text x="408.0" y="352.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked recipes</text>
+<rect x="408.0" y="360.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="418.0" y="376.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<circle cx="100" cy="116" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100.0" y="119.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="194" cy="143" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="194.0" y="146.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="204" cy="210" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="204.0" y="213.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="318" cy="264" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="318.0" y="267.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="672" cy="117" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="672.0" y="120.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="512.0" y="334.0" width="204.0" height="84.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<rect x="524.0" y="342.0" width="13.0" height="13.0" rx="3.5" fill="#0077b6" stroke="#0077b6" stroke-width="1.2"/>
+<path d="M527,348.8 l2.6,2.6 l4.6,-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546.0" y="353.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Mushrooms</text>
+<line x1="524" y1="362" x2="704" y2="362" stroke="#c3e6f1" stroke-width="1"/>
+<rect x="524.0" y="369.0" width="13.0" height="13.0" rx="3.5" fill="#0077b6" stroke="#0077b6" stroke-width="1.2"/>
+<path d="M527,375.8 l2.6,2.6 l4.6,-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546.0" y="380.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Mushroom stock</text>
+<line x1="524" y1="389" x2="704" y2="389" stroke="#c3e6f1" stroke-width="1"/>
+<rect x="524.0" y="396.0" width="13.0" height="13.0" rx="3.5" fill="#ffffff" stroke="#457b9d" stroke-width="1.2"/>
+<text x="546.0" y="407.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">“Mush”, as typed</text>
+<circle cx="512" cy="376" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="512.0" y="379.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="24.0" y="430.0" width="348.0" height="156.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<circle cx="68" cy="474" r="24" fill="#dcecf3"/>
+<text x="68.0" y="478.3" font-size="12" font-weight="600" fill="#03045e" text-anchor="middle">All</text>
+<text x="104.0" y="480.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Everyone</text>
+<text x="44.0" y="524.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked ingredients</text>
+<text x="212.0" y="524.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked recipes</text>
+<rect x="44.0" y="532.0" width="92.4" height="24.0" rx="12" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="55.0" y="548.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Coriander</text>
+<text x="122.4" y="548.5" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="142.4" y="532.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="152.4" y="548.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<rect x="212.0" y="532.0" width="52.2" height="24.0" rx="12.0" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="222.0" y="548.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">+ Add</text>
+<circle cx="194" cy="474" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="194.0" y="477.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="388.0" y="430.0" width="348.0" height="68.0" rx="14" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="408.0" y="450.0" width="244.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="418.0" y="468.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Add a person</text>
+<rect x="673.8" y="451.0" width="42.2" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="694.9" y="468.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Add</text>
+<circle cx="388" cy="464" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="388.0" y="467.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+</svg>

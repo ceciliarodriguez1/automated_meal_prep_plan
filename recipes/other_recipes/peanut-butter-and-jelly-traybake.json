@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 305,
+  "name": "Peanut Butter and Jelly Traybake",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 20,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "3 heaped tbsp jam of your choice\n3 tbsp crunchy or smooth peanut butter\ncooking oil spray\n250g plain flour\n1 tsp baking powder\n½ tsp salt\n3 tbsp caster sugar\n170ml full-fat milk\n2 free-range eggs\n2 tbsp vegetable oil\nicing sugar, for dusting (optional)",
+  "recipe": "1. Put the jam into a microwave-safe bowl and heat it in 10-second bursts, stirring each time until the mixture is simply liquid enough to swirl around – it does not need to be warm. Repeat this process with the peanut butter (make sure to avoid putting in too much oil from the jar as this will just make the pancakes greasy). Set both aside.\n2. Preheat the oven to 180C/160C/Gas 4 and spray a brownie tin (about 18x23cm) with cooking oil.\n3. Put the flour, baking powder, salt and sugar into a bowl and whisk together.\n4. Make a well in the centre and add the milk, along with the eggs and oil. Whisk together until you have a thick batter.\n5. Pour the batter into the prepared brownie tin and spread out evenly.\n6. Take dollops of the jam and spoon them in sporadically, then do the same for the peanut butter. With the end of a spoon, swirl the dollops together slightly to create a marbled effect.\n7. Bake in the oven for 10–15 minutes. As soon as the surface of the pancake looks shiny and not wobbly anymore, it is ready. Remove from the oven and cut into squares. Dust with icing sugar, if liked, and serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 4,
+  "name": "Angela Hartnett’s Spaghetti Alle Vongole",
+  "tags": [
+    "Pasta"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 15,
+  "cook_minutes": null,
+  "total_minutes": 15,
+  "ingredients": "350g spaghetti\n2 tbsp olive oil, plus extra for drizzling\n½ tsp deseeded and finely sliced red chilli\n2 garlic cloves, finely sliced\n500g small clams, cleaned and rinsed\nGood splash dry white wine\n2 tbsp finely chopped fresh flatleaf parsley leaves and stems",
+  "recipe": "1. Bring a large pan of salted water to the boil and cook the spaghetti for about 7-8 minutes according to the packet instructions until al dente.\n2. Meanwhile, heat the olive oil in a large, deep frying pan over a medium heat. Add the chilli and garlic and cook for 3-4 minutes until the garlic is softened but not coloured. Add the cleaned clams to the pan along with the wine. Cover and cook over a fairly high heat for 2-3 minutes until the clams have opened. Remove from the heat, then pick out and discard any clams that haven’t opened.\n3. Drain the spaghetti and add to the pan with the clams, turning gently to combine. Stir in the chopped parsley and drizzle over a little olive oil if it looks a bit dry. Taste, season and serve immediately.",
+  "nutrition": {
+    "kcal": 439,
+    "fat_g": 10.1,
+    "saturated_fat_g": 1.5,
+    "carbs_g": 65.3,
+    "sugar_g": 2.1,
+    "fibre_g": 4.9,
+    "protein_g": 18.1,
+    "salt_g": 1.4
+  },
+  "active": true
+}

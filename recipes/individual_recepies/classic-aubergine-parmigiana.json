@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 111,
+  "name": "Classic Aubergine Parmigiana",
+  "tags": [
+    "veg"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 60,
+  "cook_minutes": 60,
+  "total_minutes": 120,
+  "ingredients": "4 tbsp olive oil\n1 garlic clove, finely sliced\n8 fresh basil leaves\n600ml tomato passata\n4 medium-sized aubergines, half peeled for a stripy effect (this helps them cook evenly)\n3 free-range eggs, beaten\n200g ‘00’ flour\n100ml sunflower oil\n200g mozzarella, chopped\n100g Parmesan, grated\nsalt and freshly ground black pepper",
+  "recipe": "1. In a hot, thick-based saucepan, add 3 tbsp olive oil and fry the garlic until it is soft but has no colour. Add half the basil leaves and cook for 30 seconds, then add the tomato passata and cook slowly until the sauce has reduced by half. Finish off with the remaining fresh basil leaves torn into pieces, along with some salt, pepper and the remaining 1 tbsp olive oil.\n2. Meanwhile, slice the aubergines into 1cm thick discs. Place some salt on top and leave for 20 mins to allow the salt to draw out the water, then pat with kitchen paper so the aubergines are dry.\n3. Whisk the eggs really well so they are smooth and put the flour into a wide bowl. Dip each aubergine slice in the beaten egg mix so it is totally covered, then remove and place into the bowl of flour to coat before shaking off any excess.\n4. Preheat the oven to 180C/160C Fan/Gas 4. Add the sunflower oil to a hot frying pan – there should be enough oil so that the aubergines can fry evenly. (This may seem like a lot of oil but most of it will be drained off after cooking.) Fry the aubergines until golden, then turn over and cook until tender. The important thing is that the aubergines are cooked through and have a nice golden colour. Place the cooked aubergine onto some kitchen towel to absorb the excess oil.\n5. Rub the inside of a large ovenproof baking dish with olive oil, then place a layer of cooked aubergines evenly across the base. Spoon one-third of the tomato sauce on top, sprinkle one-third of the chopped mozzarella then one-third of the grated Parmesan. Repeat this process again then finish with the last layer of cooked aubergine and the remaining passata, one-third of the mozzarella and Parmesan on top.\n6. Bake for 35 minutes. The top should be a lovely golden colour and a crispy texture. If not, return to the oven for a further 10 minutes.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

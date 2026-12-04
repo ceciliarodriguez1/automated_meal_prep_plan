@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 456,
+  "name": "Three-Ingredient Biscoff Tray Bake",
+  "tags": [
+    "cake"
+  ],
+  "category": "Desserts",
+  "serves": 16,
+  "prep_minutes": null,
+  "cook_minutes": 20,
+  "total_minutes": 20,
+  "ingredients": "400 g jar Lotus Biscoff Spread, plus 5 tbsp extra to decorate\n3 medium eggs\n2 tsp baking powder",
+  "recipe": "1. Preheat oven to 180°C (160°C fan) mark 4. Line a 20.5cm square tin with baking parchment. Scoop all of the Biscoff out of one jar into a bowl, add eggs and baking powder. Mix with a wooden spoon until combined.\n2. Scrape into the lined tin and bake for 18-20min, until just set. Leave to cool for 10min in tin, then evenly spread over the extra 5tbsp Biscoff. Leave to cool before cutting into squares.",
+  "nutrition": {
+    "kcal": 158,
+    "fat_g": 10,
+    "saturated_fat_g": null,
+    "carbs_g": 14,
+    "sugar_g": 9,
+    "fibre_g": 0,
+    "protein_g": 2,
+    "salt_g": null
+  },
+  "active": true
+}

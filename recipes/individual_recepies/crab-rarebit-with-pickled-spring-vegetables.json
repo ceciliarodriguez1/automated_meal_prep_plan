@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 131,
+  "name": "Crab Rarebit with Pickled Spring Vegetables",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 60,
+  "cook_minutes": 30,
+  "total_minutes": 90,
+  "ingredients": "For the pickled vegetables:\n50ml white wine vinegar\n50ml white wine\n30g caster sugar\n2 spring carrots, peeled and thinly sliced\n8 radishes, trimmed and quartered\n1 banana shallot, peeled and cut into rings\nFor the crab rarebit\n50g unsalted butter\n50g plain flour\n200ml Cornish amber ale, or any good ale\n300g mature cheddar, grated\n1 tsp Worcestershire sauce\n1 tsp English mustard\n2 tbsp brown crab meat\n4 thick slices white bread\nTo serve:\n120g white crab meat\nolive oil, for drizzling\n½ lemon, juice only\nsmall handful fresh flatleaf parsley",
+  "recipe": "1. To make the pickled vegetables, bring the vinegar, wine and sugar to the boil in a saucepan. Remove from the heat and add the vegetables. Leave to cool and pickle – you can leave these overnight if you want, or eat them as soon as the rarebit is ready.\n2. To make the rarebit, melt the butter in a frying pan, add the flour, stir and cook for a minute to make a roux. Add the ale and gently cook until it reduces to a thick sauce. Stir in the cheese, Worcestershire sauce, mustard and brown crab meat and beat until the cheese is melted.\n3. Preheat the grill to the hottest setting. Toast the bread. Spread the crab rarebit mixture onto the toast and place under the hot grill until caramelised.\n4. To serve, top the rarebit slices with the white crab meat, a good drizzle of olive oil and a squeeze of lemon. Serve with the pickled vegetables and fresh parsley.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

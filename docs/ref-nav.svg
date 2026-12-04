@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" width="760" height="150" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The header and the Recipes menu</title>
+<desc id="d">The header has the name of the app and four entries: Plan, Household, Recipes and Find a recipe. Plan, Household and Recipes each open a menu. The menu of Recipes is open and has two rows: Lunch and dinner, and Other recipes.</desc>
+<rect width="760" height="150" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="148.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<rect x="557.3" y="10.0" width="75.0" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="148.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<rect x="402.3" y="46" width="230" height="92" rx="14" fill="#ffffff" fill-opacity="0.85" stroke="#c3e6f1" stroke-width="1.2"/>
+<rect x="408.3" y="52.0" width="218.0" height="38.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="420.3" y="69.0" font-size="12.5" font-weight="600" fill="#023e8a" text-anchor="start">Lunch and dinner</text>
+<text x="420.3" y="83.0" font-size="10" font-weight="400" fill="#35607f" text-anchor="start">The recipes that the planner uses</text>
+<text x="420.3" y="111.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Other recipes</text>
+<text x="420.3" y="125.0" font-size="10" font-weight="400" fill="#35607f" text-anchor="start">Desserts, bread, sides and more</text>
+</svg>

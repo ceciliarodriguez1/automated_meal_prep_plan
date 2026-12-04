@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 268,
+  "name": "Mild Chicken Curry",
+  "tags": [
+    "chicken",
+    "curry"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the garam masala:\n1 tbsp green cardamom pods, husks cracked\n1½ cinnamon sticks\n½ tsp cloves\n1 tsp cumin seeds\n1 tsp coriander seeds\nFor the curry:\n4 tbsp vegetable oil\n4 green cardamom pods\n2 bay leaf\n2 onions, finely chopped\n1½ tbsp ground coriander\n1 tsp ground turmeric\n2–3 tbsp mild curry powder\n1 heaped tbsp plain flour\n500ml hot chicken stock (or water)\n8 chicken thighs, boneless, skin removed\n3 tbsp plain yoghurt\na big pinch saffron strands\nhandful fresh flatleaf parsley, chopped\n2 tsp garam masala (see above)\na big pinch sea salt\nTo serve:\nsteamed or boiled basmati rice\n½ cucumber, peeled and diced\n2 tomatoes, skinned, stalk removed and finely diced\n4 tbsp plain yoghurt\n8 poppadoms\n3 tbsp mango chutney\n2 shallots, sliced and fried in oil until brown and crisp, then drained on kitchen paper",
+  "recipe": "1. To make the garam masala, dry roast all the ingredients in a heavy-based frying pan over a medium heat until you smell the oils being released. Put into a spice grinder, grind, then store in an airtight container. This will last 3 months.\n2. To make the curry, heat the oil in a large saucepan, then add the cardamom pods and bay leaves, and cook until they crackle and pop. Add the onions and cook for about 15 minutes until soft, then add the ground coriander, turmeric and curry powder, plus the flour, and stir well.\n3. Add the cold stock gradually, stirring to make a sauce, the add the chicken, yoghurt, salt and saffron. Simmer gently for 20–25 minutes until the chicken is cooked through.\n4. Stir in the parsley and garam masala, and cook for a couple more minutes, then retrieve the cardamon pods and bay leaves and discard.\n5. Serve with the basmati rice and other accompaniments.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

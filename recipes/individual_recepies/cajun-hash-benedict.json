@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 68,
+  "name": "Cajun Hash Benedict",
+  "tags": [],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the Cajun hollandaise:\n4 free-range egg yolks\n5 tbsp soured cream\n4 tbsp butter\n½ lemon, juice only, plus extra to taste\n1 tsp Cajun seasoning\nsalt and pepper, to taste\nFor the Cajun hash benedict\n2 large, sweet potatoes, unpeeled, halved\n1 large onion\n2 heaped tbsp butter, plus extra if needed\n4 heaped tbsp jalapeño peppers from a jar, drained\n3 garlic cloves, crushed\n1 heaped tbsp Cajun seasoning\n120g packet diced chorizo (or ½ dry-cured chorizo ring, skin peeled off and crumbled)\n1 large handful spinach",
+  "recipe": "1. To make the hollandaise, put the egg yolks, soured cream, butter and lemon juice into a saucepan set over a low heat and whisk continuously until thick and rich.\n2. Season to taste with salt and pepper, adding more lemon juice if you fancy. Stir in the Cajun seasoning. Keep warm until ready to serve.\n3. To make the Cajun hash benedict, pulse the sweet potatoes in a food processor until roughly chopped (or alternatively use a box grater). Clean out the food processor and then peel the onion and blitz it in the processor until roughly chopped. Set aside.\n4. Heat a pan of boiling water and then parboil the sweet potatoes for 5 minutes, then drain and leave to steam dry.\n5. Melt the butter in a large frying pan over a medium heat. When the butter starts to foam and darken, add the onion, and soften for 5 minutes, then add the jalapeños, garlic, Cajun seasoning, and chorizo and cook for another 5 minutes, stirring often.\n6. Add the sweet potato and stir to combine, then cook for 10–15 minutes, or until cooked through, squashing with a fish slice to allow a golden crust to build up a little before flipping over and repeating. Add a little more butter if the pan is a bit dry.\n7. Add the spinach to the hash and cook for another 5 minutes, stirring occasionally.\n8. Season to taste, then serve with the hollandaise.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": false
+}

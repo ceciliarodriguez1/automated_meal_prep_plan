@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The cards</title>
+<desc id="d">Three recipe cards: with no tag, with one tag and with two tags. A person card with a monogram, pills and chips. Two rows of the shopping list, one ticked. Two recipe cards in select mode.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker><linearGradient id="two" x1="0" y1="0" x2="1" y2="1"><stop offset="0.5" stop-color="#0f74c5"/><stop offset="0.5" stop-color="#05893e"/></linearGradient></defs>
+<rect width="760" height="470" fill="#ffffff"/>
+<rect x="0" y="0" width="760" height="470" rx="0" fill="#eef8fb" stroke="none" stroke-width="0"/>
+<text x="16" y="24" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">RECIPE CARD: THE LINE HAS THE COLOUR OF THE TAG</text>
+<rect x="16" y="36" width="232" height="128" rx="16" fill="#ffffff" stroke="#c3e6f1" stroke-width="1"/>
+<text x="32" y="64" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Roast chicken</text>
+<polygon points="39.0,76.0 40.6,79.8 44.7,80.1 41.6,82.8 42.5,86.9 39.0,84.7 35.5,86.9 36.4,82.8 33.3,80.1 37.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="54.0,76.0 55.6,79.8 59.7,80.1 56.6,82.8 57.5,86.9 54.0,84.7 50.5,86.9 51.4,82.8 48.3,80.1 52.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="69.0,76.0 70.6,79.8 74.7,80.1 71.6,82.8 72.5,86.9 69.0,84.7 65.5,86.9 66.4,82.8 63.3,80.1 67.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="84.0,76.0 85.6,79.8 89.7,80.1 86.6,82.8 87.5,86.9 84.0,84.7 80.5,86.9 81.4,82.8 78.3,80.1 82.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="99.0,76.0 100.6,79.8 104.7,80.1 101.6,82.8 102.5,86.9 99.0,84.7 95.5,86.9 96.4,82.8 93.3,80.1 97.4,79.8" fill="#dcecf3" stroke="#b98900" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="32" y="106" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Serves 3 · 45 min · 9 ingredients</text>
+<text x="132" y="184" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">no tag: 1px Separator</text>
+<rect x="264" y="36" width="232" height="128" rx="16" fill="#ffffff" stroke="#0f74c5" stroke-width="2"/>
+<text x="280" y="64" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Tomato pasta</text>
+<polygon points="287.0,76.0 288.6,79.8 292.7,80.1 289.6,82.8 290.5,86.9 287.0,84.7 283.5,86.9 284.4,82.8 281.3,80.1 285.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="302.0,76.0 303.6,79.8 307.7,80.1 304.6,82.8 305.5,86.9 302.0,84.7 298.5,86.9 299.4,82.8 296.3,80.1 300.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="317.0,76.0 318.6,79.8 322.7,80.1 319.6,82.8 320.5,86.9 317.0,84.7 313.5,86.9 314.4,82.8 311.3,80.1 315.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="332.0,76.0 333.6,79.8 337.7,80.1 334.6,82.8 335.5,86.9 332.0,84.7 328.5,86.9 329.4,82.8 326.3,80.1 330.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="347.0,76.0 348.6,79.8 352.7,80.1 349.6,82.8 350.5,86.9 347.0,84.7 343.5,86.9 344.4,82.8 341.3,80.1 345.4,79.8" fill="#dcecf3" stroke="#b98900" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="280" y="106" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Serves 2 · 20 min · 6 ingredients</text>
+<text x="380" y="184" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">one tag: 2px, its colour</text>
+<rect x="280" y="122" width="62.0" height="24" rx="12" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<circle cx="292" cy="134" r="4" fill="#0f74c5"/>
+<text x="301" y="138" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">pasta</text>
+<rect x="512" y="36" width="232" height="128" rx="16" fill="#ffffff" stroke="url(#two)" stroke-width="2"/>
+<text x="528" y="64" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Green curry</text>
+<polygon points="535.0,76.0 536.6,79.8 540.7,80.1 537.6,82.8 538.5,86.9 535.0,84.7 531.5,86.9 532.4,82.8 529.3,80.1 533.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="550.0,76.0 551.6,79.8 555.7,80.1 552.6,82.8 553.5,86.9 550.0,84.7 546.5,86.9 547.4,82.8 544.3,80.1 548.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="565.0,76.0 566.6,79.8 570.7,80.1 567.6,82.8 568.5,86.9 565.0,84.7 561.5,86.9 562.4,82.8 559.3,80.1 563.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="580.0,76.0 581.6,79.8 585.7,80.1 582.6,82.8 583.5,86.9 580.0,84.7 576.5,86.9 577.4,82.8 574.3,80.1 578.4,79.8" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="595.0,76.0 596.6,79.8 600.7,80.1 597.6,82.8 598.5,86.9 595.0,84.7 591.5,86.9 592.4,82.8 589.3,80.1 593.4,79.8" fill="#dcecf3" stroke="#b98900" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="528" y="106" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Serves 4 · 30 min · 11 ingredients</text>
+<text x="628" y="184" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">two tags: equal parts, no blend</text>
+<rect x="528" y="122" width="62.0" height="24" rx="12" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="134" r="4" fill="#0f74c5"/>
+<text x="549" y="138" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">pasta</text>
+<rect x="596.0" y="122" width="62.0" height="24" rx="12" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<circle cx="608.0" cy="134" r="4" fill="#05893e"/>
+<text x="617.0" y="138" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">quick</text>
+<text x="16" y="226" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">PERSON CARD</text>
+<rect x="16" y="238" width="356" height="216" rx="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle cx="64" cy="286" r="32" fill="#caf0f8"/>
+<text x="64" y="297" font-size="30" font-weight="600" fill="#023e8a" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">A</text>
+<text x="112" y="293" font-size="18" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Person A</text>
+<text x="356" y="262" font-size="10.5" font-weight="600" fill="#b00f1c" text-anchor="end">Remove</text>
+<text x="32" y="346" font-size="11.5" font-weight="600" fill="#35607f" text-anchor="start">Usually home for</text>
+<rect x="32" y="354" width="78" height="28" rx="14.0" fill="#a6bbd6" stroke="none" stroke-width="0"/><text x="71.0" y="372.5" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ Lunch</text>
+<rect x="118" y="354" width="70" height="28" rx="14.0" fill="#dcecf3" stroke="none" stroke-width="0"/><text x="153.0" y="372.5" font-size="12.5" font-weight="600" fill="#35607f" text-anchor="middle">Dinner</text>
+<text x="32" y="406" font-size="11.5" font-weight="600" fill="#35607f" text-anchor="start">Disliked ingredients</text>
+<rect x="32" y="414" width="104" height="28" rx="14" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<text x="46" y="433" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Aubergine</text>
+<text x="122" y="433" font-size="13" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="144" y="414" width="66" height="28" rx="14.0" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="4 3"/><text x="177.0" y="432.5" font-size="12.5" font-weight="600" fill="#35607f" text-anchor="middle">+ Add</text>
+<text x="392" y="226" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">SHOPPING LIST ROW</text>
+<rect x="392" y="238" width="352" height="96" rx="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="408" y="254" width="18" height="18" rx="4" fill="#ffffff" stroke="#457b9d" stroke-width="1.5"/>
+<text x="438" y="268" font-size="14" font-weight="400" fill="#03045e" text-anchor="start">Brown rice</text>
+<text x="700" y="268" font-size="13" font-weight="400" fill="#35607f" text-anchor="end">500 g</text>
+<text x="724" y="268" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="408" y1="286" x2="728" y2="286" stroke="#c3e6f1"/>
+<rect x="408" y="300" width="18" height="18" rx="4" fill="#0077b6" stroke="none" stroke-width="0"/>
+<path d="M412,309 l3.0,3.0 l6.0,-7.0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="314" font-size="14" font-weight="400" fill="#35607f" text-anchor="start" text-decoration="line-through" opacity="0.6">Eggs</text>
+<text x="700" y="314" font-size="13" font-weight="400" fill="#35607f" text-anchor="end" opacity="0.6">6</text>
+<text x="724" y="314" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="392" y="372" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">SELECTING RECIPES</text>
+<rect x="392" y="384" width="168" height="70" rx="16" fill="#caf0f8" stroke="#0077b6" stroke-width="1"/>
+<text x="408" y="412" font-size="15" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Tomato pasta</text>
+<circle cx="538" cy="406" r="11" fill="#0077b6"/>
+<path d="M533,406 l3.0,3.0 l6.0,-7.0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="442" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">ticked</text>
+<rect x="576" y="384" width="168" height="70" rx="16" fill="#ffffff" stroke="#c3e6f1" stroke-width="1"/>
+<text x="592" y="412" font-size="15" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Green curry</text>
+<circle cx="722" cy="406" r="11" fill="#ffffff" stroke="#457b9d" stroke-width="1.5"/>
+<text x="660" y="442" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">not ticked</text>
+</svg>

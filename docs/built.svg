@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 566" width="760" height="566" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">How the app is built</title>
+<desc id="d">On your computer: the pages call the routes with JSON, the routes call the service. The service uses the database, the recipe files and the parser tools to keep data, and the Claude link, the checks and the solver to make the plan. Only the Claude link talks to the internet.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="566" fill="#ffffff"/>
+<rect x="10" y="30" width="590" height="524" rx="8" fill="none" stroke="#517664" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="24" y="21" font-size="12" font-weight="700" fill="#517664" text-anchor="start" letter-spacing="0.08em">YOUR COMPUTER</text>
+<text x="690" y="316" font-size="12" font-weight="700" fill="#517664" text-anchor="middle" letter-spacing="0.08em">THE INTERNET</text>
+<rect x="24" y="44" width="562" height="58" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="38" y="68" font-size="15" font-weight="700" fill="#2d3319" text-anchor="start">Pages</text>
+<text x="38" y="88" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">The screens that you see and press</text>
+<text x="572" y="88" font-size="12" font-weight="400" fill="#2d3319" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">app/*/page.tsx</text>
+<rect x="24" y="128" width="562" height="58" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="38" y="152" font-size="15" font-weight="700" fill="#2d3319" text-anchor="start">Routes</text>
+<text x="38" y="172" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Get each request from a page, and send the answer</text>
+<text x="572" y="172" font-size="12" font-weight="400" fill="#2d3319" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">app/api/**/route.ts</text>
+<rect x="24" y="212" width="562" height="58" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="38" y="236" font-size="15" font-weight="700" fill="#2d3319" text-anchor="start">Service</text>
+<text x="38" y="256" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Does the work of one request, step by step</text>
+<text x="572" y="256" font-size="12" font-weight="400" fill="#2d3319" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">lib/service.ts</text>
+<text x="572" y="66" font-size="12" font-weight="700" text-anchor="end"><tspan fill="#517664">React</tspan><tspan fill="#2d3319" font-weight="400">  +  </tspan><tspan fill="#517664">Tailwind CSS</tspan></text>
+<text x="572" y="150" font-size="12" font-weight="700" fill="#2d3319" text-anchor="end">Next.js</text>
+<polyline points="305,104 305,126" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)" marker-start="url(#a0)"/>
+<text x="315" y="119" font-size="11.5" font-weight="700" fill="#517664" text-anchor="start">JSON</text>
+<polyline points="305,186 305,210" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="161,270 161,298" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="449,270 449,298" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="24" y="300" width="274" height="242" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="36" y="319" font-size="11.5" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">KEEPS THE DATA</text>
+<rect x="36" y="328" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="48" y="349" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Database</text>
+<text x="48" y="366" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">People, rules, plans, stars</text>
+<text x="48" y="382" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">data/mealplanner.db</text>
+<text x="274" y="348" font-size="12" font-weight="700" fill="#517664" text-anchor="end">SQLite</text>
+<rect x="36" y="398" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="48" y="419" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Recipe files</text>
+<text x="48" y="436" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">One file for each recipe</text>
+<text x="48" y="452" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">recipes/**/*.json</text>
+<text x="274" y="418" font-size="12" font-weight="700" fill="#517664" text-anchor="end">JSON</text>
+<rect x="36" y="468" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="48" y="489" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Parser tools</text>
+<text x="48" y="506" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Read a video, a web page or a PDF</text>
+<text x="48" y="522" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">lib/import-recipe.ts</text>
+<text x="274" y="488" font-size="12" font-weight="700" fill="#517664" text-anchor="end">Python</text>
+<rect x="312" y="300" width="274" height="242" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="324" y="319" font-size="11.5" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">MAKES THE PLAN</text>
+<rect x="324" y="328" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="336" y="349" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Claude link</text>
+<text x="336" y="366" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Sends the request, reads the answer</text>
+<text x="336" y="382" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">lib/ai.ts</text>
+<text x="562" y="348" font-size="12" font-weight="700" fill="#517664" text-anchor="end">Claude Code</text>
+<rect x="324" y="398" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="336" y="419" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Checks</text>
+<text x="336" y="436" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Find the faults in an answer</text>
+<text x="336" y="452" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">lib/validate.ts</text>
+<rect x="324" y="468" width="250" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="336" y="489" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Solver</text>
+<text x="336" y="506" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Sets the grams of each ingredient</text>
+<text x="336" y="522" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">lib/solver.ts</text>
+<text x="562" y="488" font-size="12" font-weight="700" fill="#517664" text-anchor="end">yalps</text>
+<rect x="630" y="328" width="120" height="62" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="690" y="354" font-size="15" font-weight="700" fill="#2d3319" text-anchor="middle">Claude</text>
+<text x="690" y="373" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">writes the meals</text>
+<polyline points="576,359 628,359" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)" marker-start="url(#a0)"/>
+</svg>

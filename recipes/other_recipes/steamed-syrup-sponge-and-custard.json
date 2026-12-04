@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 431,
+  "name": "Steamed Syrup Sponge and Custard",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 6,
+  "prep_minutes": 30,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "For the sponge\n175g salted butter, softened, plus extra for greasing\n2 lemons, 1 cut into rings with peel left on and 1 zested and juiced\n6 tbsp golden syrup\n175g caster sugar\n2 tbsp full-fat milk\n3 free-range eggs, beaten\n175g self-raising flour\n1 tsp baking powder\nFor the custard:\n6 free-range egg yolks\n60g soft light brown sugar\n1 tbsp cornflour\n550ml double cream\n1 vanilla pod, split, seeds removed and pod reserved",
+  "recipe": "1. To make the sponge, grease a 1.2 litre pudding basin and place a circle of greaseproof baking paper in the bottom of the basin. Layer the lemon rings in the base on top of the paper. Warm the golden syrup with the lemon zest and juice in a small saucepan. Pour half of the syrup mixture into the basin on top of the lemon slices. Reserve the rest of the syrup. Beat the butter and sugar together in a stand mixer until smooth. Beat in the milk and eggs. Finally fold in the flour and baking powder.\n2. Spoon the mixture into the basin and cover with greaseproof baking paper and kitchen foil. Tie up with cook’s string. Place a small plate in the base of a large saucepan and place the basin on top of the plate. Pour boiling water into the saucepan until it reaches halfway up the basin. Steam with a lid on for around 2 hours, topping up with water during cooking if needed.\n3. To make the custard, whisk the yolks with the sugar in a large bowl until pale and add the cornflour. Bring the cream to the boil in a saucepan with the vanilla pod and seeds. Pour the cream mixture into the yolk mixture, taking care to whisk continuously so it does not cook the eggs. Place back over the heat to thicken and simmer gently for 1 minute, stirring all the time until it coats the back of the spoon. Remove the vanilla pod.\n4. To serve, cut the pudding into slices, pour over the remaining syrup and serve with the custard.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

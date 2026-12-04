@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">How a recipe gets into the app</title>
+<desc id="d">You type a recipe by hand, paste a link or drop a PDF. The app finds the type of a link: a video goes to url-link-parser, a web page to website-parser, a PDF to pdf-parser. The tool fills in the form. You check it and press Add recipe. The app saves one JSON file, in the folder for lunch and dinner recipes or in the folder for recipes with a category.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="452" fill="#ffffff"/>
+<rect x="10" y="14" width="130" height="50" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="75" y="44" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Type it</text>
+<rect x="10" y="132" width="130" height="50" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="75" y="162" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Paste a link</text>
+<rect x="10" y="228" width="130" height="50" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="75" y="258" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Drop a PDF</text>
+<text x="265" y="66" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">The app finds the type</text>
+<text x="460" y="66" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">A parser tool reads it</text>
+<rect x="185" y="75" width="160" height="44" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="265" y="94" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">Video</text>
+<text x="265" y="110" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">YouTube, Instagram, TikTok</text>
+<rect x="390" y="75" width="140" height="44" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="460" y="102" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">url-link-parser</text>
+<polyline points="140,157 183,97" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="345,97 388,97" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="530,97 578,97" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="185" y="135" width="160" height="44" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="265" y="154" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">Web page</text>
+<text x="265" y="170" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">all other links</text>
+<rect x="390" y="135" width="140" height="44" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="460" y="162" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">website-parser</text>
+<polyline points="140,157 183,157" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="345,157 388,157" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="530,157 578,157" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="185" y="195" width="160" height="44" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="265" y="214" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">PDF link</text>
+<text x="265" y="230" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">ends in .pdf</text>
+<rect x="390" y="195" width="140" height="44" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="460" y="222" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">pdf-parser</text>
+<polyline points="140,157 183,217" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="345,217 388,217" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="530,217 578,217" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="140,253 460,253 460,241" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="140,39 665,39 665,73" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="580" y="75" width="170" height="164" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="665" y="100" font-size="15" font-weight="700" fill="#2d3319" text-anchor="middle">The form</text>
+<rect x="596" y="114" width="138" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1"/>
+<text x="606" y="129" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start">name</text>
+<rect x="596" y="142" width="138" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1"/>
+<text x="606" y="157" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start">ingredients</text>
+<rect x="596" y="170" width="138" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1"/>
+<text x="606" y="185" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start">steps</text>
+<text x="665" y="216" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">You check the boxes</text>
+<polyline points="665,239 665,270" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="580" y="272" width="170" height="40" rx="8" fill="#2d3319" stroke="#1f2311" stroke-width="1.5"/>
+<text x="665" y="297" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Add recipe</text>
+<polyline points="665,312 665,344" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="580" y="346" width="170" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="665" y="382" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">1 JSON file</text>
+<polyline points="580,366 532,343" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="580,388 532,411" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="150" y="314" width="380" height="54" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="164" y="346" font-size="13" font-weight="700" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">recipes/individual_recepies/</text>
+<rect x="150" y="384" width="380" height="54" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="164" y="416" font-size="13" font-weight="700" fill="#2d3319" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">recipes/other_recipes/</text>
+</svg>

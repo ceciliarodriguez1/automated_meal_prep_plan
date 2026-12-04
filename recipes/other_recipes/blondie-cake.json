@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 43,
+  "name": "Blondie Cake",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 16,
+  "prep_minutes": null,
+  "cook_minutes": 42,
+  "total_minutes": null,
+  "ingredients": "200g soft unsalted butter, plus extra for greasing\n200g golden caster sugar\n4 large free-range eggs\n200g self-raising flour\n200g white chocolate\n3 tbsp crunchy peanut butter\n3 tbsp blackcurrant jam",
+  "recipe": "1. Preheat the oven to 180°C/gas 4. Line a 20cm x 30cm roasting tray with a sheet of greaseproof paper, then generously grease the paper with butter.\n2. In a food processor, blitz the butter and sugar together, then crack in the eggs, add the flour and blitz until smooth. Snap in the chocolate and pulse into the mixture until it’s in small chunks.\n3. Use a spatula to scrape the mixture into the lined tray, spreading it out evenly.\n4. Loosen the peanut butter with 2 tablespoons of warm water, stir the jam to loosen it, then spoon both over the mixture and use a cocktail stick to ripple them together through the surface, however you wish.\n5. Bake for 30 minutes, or until golden. Leave to cool, then slice and serve. Nice with a cup of tea.",
+  "nutrition": {
+    "kcal": 305,
+    "fat_g": 17.9,
+    "saturated_fat_g": 9.7,
+    "carbs_g": 33.4,
+    "sugar_g": 24,
+    "fibre_g": 0.4,
+    "protein_g": 4.9,
+    "salt_g": 0.2
+  },
+  "active": true
+}

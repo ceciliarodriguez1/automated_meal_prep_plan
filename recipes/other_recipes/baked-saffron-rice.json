@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 26,
+  "name": "Baked Saffron Rice",
+  "tags": [
+    "rice"
+  ],
+  "category": "Sides",
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 26,
+  "total_minutes": null,
+  "ingredients": "2 red onions\n2 small pinches of saffron\n4 heaped tbsp natural yoghurt\n4 tbsp sun-dried tomato paste\n300 g white basmati rice",
+  "recipe": "1. Preheat the oven to 200ºC/gas 6. Peel and finely chop the red onions. Place a 25cm x 30cm roasting tray on a high heat on the hob, pour in 1 tablespoon of olive oil, add the onions and fry for 4 minutes, or until soft and sweet, stirring regularly. Meanwhile, place half the saffron in 600ml of boiling kettle water. In a bowl, cover the remaining saffron with 1 tablespoon of boiling water, steep for 10 seconds, then mix with the yoghurt and put aside.\n2. Stir the tomato paste, rice and a pinch of sea salt and black pepper into the onion tray, then pour in the saffron water and bring to the boil. Once boiling, carefully transfer to the oven for 15 minutes, or until the rice has absorbed all the liquid, fluffed up beautifully and is golden and crisp on top.\n3. Spoon the saffron yoghurt over the rice, drizzle it all with 1 tablespoon of extra virgin olive oil, fork and mix it all together, and dish up.",
+  "nutrition": {
+    "kcal": 506,
+    "fat_g": 20.1,
+    "saturated_fat_g": 3.6,
+    "carbs_g": 74.9,
+    "sugar_g": 10.5,
+    "fibre_g": 4.1,
+    "protein_g": 9.7,
+    "salt_g": 1.2
+  },
+  "active": true
+}

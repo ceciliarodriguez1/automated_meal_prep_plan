@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 100,
+  "name": "Chilli Bean King Prawn Noodles",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": 15,
+  "total_minutes": null,
+  "ingredients": "1 bunch spring onions, green ends sliced into 5cm lengths and white parts chopped into thin rings\n2 nests of dried egg noodles\n2 tbsp vegetable oil\n340g raw king prawns, peeled and deveined\n50g bean sprouts\n3 tbsp chilli bean sauce",
+  "recipe": "1. Soak the noodle nests in boiling water for 5 mins until soft, then drain and set aside.\n2. Heat the oil in a large non-stick frying pan or wok, add the spring onion greens and half the whites and fry for about 30 secs until fragrant.\n3. Add the prawns and fry until pink, then add the bean sprouts and continue to fry for a further 2 mins.\n4. Add the chilli bean sauce along with the drained noodles and stir to combine with the other ingredients. Continue to fry for a further 3 mins.\n5. Transfer to a warm serving plate and garnish with the remaining spring onion whites.\n6. Chef’s tip: use the chilli bean sauce to taste, depending on how spicy you like things.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 358" width="760" height="358" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">How the app is protected</title>
+<desc id="d">A request passes four checks before it reaches the app. The server listens only on the address of this computer, so a device on the same Wi-Fi is stopped. The host name must be localhost, so a site with a false name is stopped. The origin must be a page of this app, so another website in the browser is stopped. The size must be below the limit of its route. On the way out, the recipe import reads a link only if its address is public, and each answer has safety headers.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="358" fill="#ffffff"/>
+<text x="10" y="20" font-size="12" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">A REQUEST ON THE WAY IN</text>
+<rect x="10" y="132" width="112" height="76" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="66" y="165" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">Your browser</text>
+<text x="66" y="183" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">on this computer</text>
+<polyline points="122,170 138,170" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="140" y="34" width="120" height="52" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="200" y="56" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">A device on the</text>
+<text x="200" y="72" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">same Wi-Fi</text>
+<polyline points="200,86 200,130" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="208" y="113" font-size="11.5" font-weight="600" fill="#517664" text-anchor="start">stopped</text>
+<rect x="140" y="132" width="120" height="76" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="200" y="155" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">1  Address</text>
+<text x="200" y="174" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">listens on 127.0.0.1,</text>
+<text x="200" y="189" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">not on the network</text>
+<polyline points="260,170 272,170" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="274" y="34" width="120" height="52" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="334" y="56" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">A false site name</text>
+<text x="334" y="72" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">(DNS rebinding)</text>
+<polyline points="334,86 334,130" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="342" y="113" font-size="11.5" font-weight="600" fill="#517664" text-anchor="start">stopped</text>
+<rect x="274" y="132" width="120" height="76" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="334" y="155" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">2  Host name</text>
+<text x="334" y="174" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">must be localhost</text>
+<text x="334" y="189" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">or 127.0.0.1</text>
+<polyline points="394,170 406,170" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="408" y="34" width="120" height="52" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="468" y="56" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">Another website</text>
+<text x="468" y="72" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">in your browser</text>
+<polyline points="468,86 468,130" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="476" y="113" font-size="11.5" font-weight="600" fill="#517664" text-anchor="start">stopped</text>
+<rect x="408" y="132" width="120" height="76" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="468" y="155" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">3  Origin</text>
+<text x="468" y="174" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">must be a page</text>
+<text x="468" y="189" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">of this app</text>
+<polyline points="528,170 540,170" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="542" y="34" width="120" height="52" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="602" y="56" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">A very large</text>
+<text x="602" y="72" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">request</text>
+<polyline points="602,86 602,130" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="610" y="113" font-size="11.5" font-weight="600" fill="#517664" text-anchor="start">stopped</text>
+<rect x="542" y="132" width="120" height="76" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="602" y="155" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">4  Size</text>
+<text x="602" y="174" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">must be below the</text>
+<text x="602" y="189" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">limit of its route</text>
+<polyline points="662,170 678,170" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="680" y="132" width="70" height="76" rx="8" fill="#2d3319" stroke="#1f2311" stroke-width="1.5"/>
+<text x="715" y="175" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">The app</text>
+<text x="10" y="248" font-size="12" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">ON THE WAY OUT</text>
+<rect x="10" y="262" width="220" height="84" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="120" y="288" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">5  Recipe import</text>
+<text x="120" y="308" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">finds the address behind</text>
+<text x="120" y="323" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">the name of each link</text>
+<polyline points="230,283 278,283" fill="none" stroke="#2d3319" stroke-width="2" stroke-linejoin="round" marker-end="url(#a1)"/>
+<polyline points="230,325 278,325" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="280" y="264" width="200" height="38" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="380" y="288" font-size="12" font-weight="600" fill="#2d3319" text-anchor="middle">A public address: read</text>
+<rect x="280" y="306" width="200" height="38" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="380" y="330" font-size="12" font-weight="600" fill="#2d3319" text-anchor="middle">A private address: refused</text>
+<rect x="520" y="262" width="230" height="84" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="635" y="288" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">6  Safety headers</text>
+<text x="635" y="308" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">no other site can show the app,</text>
+<text x="635" y="323" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">a page runs only its own code</text>
+</svg>

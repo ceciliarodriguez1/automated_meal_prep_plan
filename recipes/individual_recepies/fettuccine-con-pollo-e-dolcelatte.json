@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 157,
+  "name": "Fettuccine Con Pollo E Dolcelatte",
+  "tags": [
+    "chicken"
+  ],
+  "category": null,
+  "serves": null,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "400g fresh Fettuccine\n350g chicken breast, boneless and skinless cut into thin strips\n200g Dolcelatte cheese, cut into chunks\n50ml dry white wine\n150ml double cream\n3 tbsp of chopped chives\n2 tbsp of olive oil\nSalt to taste",
+  "recipe": "1. Heat the oil in a medium size saucepan and fry the chicken for 6 minutes until golden all over. Stir occasionally with a wooden spoon.\n2. Add in the Dolcelatte and over a low heat, cook for 2 minutes stirring until melted.\n3. Pour in the cream and wine and continue to cook for a further minute stirring continuously\n4. Mix in the chive and season with salt and plenty of black pepper. Remove from the heat and set aside.\n5. Meanwhile, cook the pasta in a large saucepan with salted boiling water until al dente\n6. Once the pasta is cooked, drain and tip back into the same pan where you cooked it\n7. Pour over the creamy chicken sauce and stir all together, away from the heat, for 30 seconds allowing the sauce to coat the pasta beautifully\n8. Serve immediately",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

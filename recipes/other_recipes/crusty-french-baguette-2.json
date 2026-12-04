@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 140,
+  "name": "Crusty French Baguette",
+  "tags": [],
+  "category": "Bread",
+  "serves": 60,
+  "prep_minutes": 30,
+  "cook_minutes": 40,
+  "total_minutes": 70,
+  "ingredients": "3 1/2 tbsp (52.5 g) warm water\n1 1/2 tsp (4.67 g) active dry yeast*\n468.75 g bread flour\n2 tsp (12 g) kosher salt\n295.74 g cool water, (you may not need all of the water)\nadditional flour,, for dusting",
+  "recipe": "1. Place the warm water in a small bowl and sprinkle the yeast on top. Set aside and allow the yeast to dissolve and become foamy.\n2. Place the bread flour into a large bowl and stir in the salt.\n3. Make a well in the center of the flour mixture, and stir in the dissolved yeast.\n4. Add the cool water, a little at a time, while stirring, just until a stiff, shaggy dough (watch the video below to see what this should look like) has formed (you may not need to use all of the water).\n5. Cover the bowl with plastic wrap and allow it to rest for 30 minutes.\n6. Transfer the dough to a lightly floured work surface, gently press it into a rectangle, and fold the short sides into the center. Flatten, turn 90 degrees, and repeat.\n7. Place the dough in a large oiled bowl, and cover with plastic wrap. Allow it to rise in a warm place until doubled in bulk (about 1 to 2 hours).\n8. Divide the dough into 4 equal portions, and shape each one into a long loaf (about 38 cm long and 4 cm in diameter), with pointed ends.\n9. Place the loaves on a parchment-lined baking sheet, cover with oiled plastic wrap, and allow to rise until doubled in bulk (about 30 to 45 minutes).\n10. Preheat the oven to 230°C, and place a pan of water on the bottom rack.\n11. Uncover the baguettes, sprinkle them lightly with flour, and make 4 elongated slashes down each one with a lame, razor, or sharp knife.\n12. Bake the breads until crusty and brown (approx. 30 to 40 minutes). The baguettes should give a hollow sound when tapped.",
+  "nutrition": {
+    "kcal": 28,
+    "fat_g": 0.1,
+    "saturated_fat_g": 0,
+    "carbs_g": 6,
+    "sugar_g": 0,
+    "fibre_g": 0.2,
+    "protein_g": 1,
+    "salt_g": null
+  },
+  "active": true
+}

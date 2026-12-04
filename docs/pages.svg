@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 334" width="760" height="334" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The pages of the app</title>
+<desc id="d">Household and Rules give people, dislikes and rules to the Plan page. Recipes and Other recipes give meals and sides. Find a recipe saves to Recipes. Accepted plans go to History, and the stars come back to the plan.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="334" fill="#ffffff"/>
+<text x="105" y="24" font-size="12" font-weight="700" fill="#2d3319" text-anchor="middle" letter-spacing="0.08em">YOUR HOUSEHOLD</text>
+<text x="380" y="24" font-size="12" font-weight="700" fill="#2d3319" text-anchor="middle" letter-spacing="0.08em">PLAN THE WEEK</text>
+<text x="655" y="24" font-size="12" font-weight="700" fill="#517664" text-anchor="middle" letter-spacing="0.08em">YOUR RECIPES</text>
+<rect x="20" y="44" width="170" height="58" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="105" y="69" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Household</text>
+<text x="105" y="88" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">people and dislikes</text>
+<rect x="20" y="124" width="170" height="58" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="105" y="149" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Rules</text>
+<text x="105" y="168" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">what each plan must obey</text>
+<rect x="20" y="204" width="170" height="58" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="105" y="229" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Guidance</text>
+<text x="105" y="248" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">how to divide a plate</text>
+<rect x="570" y="44" width="170" height="58" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="655" y="69" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Find a recipe</text>
+<text x="655" y="88" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">describe it, get 3 ideas</text>
+<rect x="570" y="124" width="170" height="58" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="655" y="149" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Recipes</text>
+<text x="655" y="168" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">lunch and dinner</text>
+<rect x="570" y="204" width="170" height="58" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="655" y="229" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">Other recipes</text>
+<text x="655" y="248" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">sides, sauces, desserts</text>
+<rect x="290" y="108" width="180" height="90" rx="8" fill="#2d3319" stroke="#1f2311" stroke-width="1.5"/>
+<text x="380" y="150" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Plan</text>
+<text x="380" y="176" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">10 meals and a shopping list</text>
+<rect x="305" y="262" width="150" height="58" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="380" y="287" font-size="15" font-weight="600" fill="#2d3319" text-anchor="middle">History</text>
+<text x="380" y="306" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">past weeks and stars</text>
+<polyline points="190,73 288,132" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="190,153 288,153" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="655,102 655,122" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="570,153 472,153" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="570,233 472,178" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="521" y="145" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">meals</text>
+<text x="504" y="216" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">sides</text>
+<polyline points="360,198 360,260" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="400,262 400,200" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="352" y="235" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="end">accepted</text>
+<text x="408" y="235" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="start">stars</text>
+</svg>

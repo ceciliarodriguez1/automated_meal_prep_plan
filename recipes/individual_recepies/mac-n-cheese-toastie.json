@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 243,
+  "name": "Mac 'N' Cheese Toastie",
+  "tags": [
+    "pasta"
+  ],
+  "category": null,
+  "serves": 5,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the mac ‘n’ cheese\n250g elbow macaroni\n150ml evaporated milk\n150g red leicester, grated\n150g gruyère, grated\n100g mozzarella, grated (see Recipe Tip)\n1 tsp English mustard\nFor the toasties\ntruffle butter (or regular butter)\n10 slices gouda cheese\n10 slices white bloomer bread\ntruffle oil, to garnish\ngrated Parmesan, to garnish",
+  "recipe": "1. To make the mac ‘n’ cheese, cook the macaroni in a large saucepan of salted boiling water according to packet instructions. Once cooked, drain the pasta, reserving a little of the cooking water.\n2. Add the evaporated milk to the pasta, along with the reserved water, and stir. Add gradually as you don’t want it too wet, the liquid needs to be absorbed.\n3. Gradually add the grated gruyère and red leicester, stirring whilst the cheese melts.\n4. Once melted, remove from the heat and add the mozzarella and mustard. Set aside until you’re ready to fill your toastie!\n5. To make the toasties, in a heavy frying pan melt the butter or truffle butter and add a slice of bread to the pan, ensuring not to overcrowd the pan.\n6. Spoon some of the mac ‘n’ cheese mixture on top of the frying bread, add 2 slices of gouda and place the second slice of bread on top. Toast in the pan until golden brown and crispy on one side and then carefully turn it over. Continue to cook until the other side is golden brown and crispy.\n7. Remove from the pan, then repeat for the remaining bread and mac ‘n’ cheese.\n8. Cut each toastie in half and garnish with truffle oil and grated Parmesan. Repeat this process, until all 5 are made.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 321,
+  "name": "Pork Chops with Roast Vegetables and Walnut Picada",
+  "tags": [
+    "pork"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the roast vegetables\n150g sea salt, plus extra for sprinkling\n1 rosemary sprig\n2 thyme sprigs\n2 garlic cloves\n40g small candy beetroot, scrubbed and cut in half\n40g small beetroot, scrubbed and cut in half\n40g small yellow beetroot, scrubbed and cut in half\n100g new season carrots, peeled\n100ml red wine vinegar\n20g beetroot leaves, to serve\nFor the pork chops:\n2 x 250g pork chops, preferably Gloucester Old Spot, French trimmed\nolive oil, for seasoning\nlemon juice, for seasoning\nfreshly ground black pepper\nFor the walnut picada\n100ml olive oil\n1 slice day-old bread, roughly chopped\n20g walnuts, roasted\n1 garlic clove, chopped\n20ml red wine vinegar\n20g fresh flatleaf parsley, roughly chopped\n20g fresh dill, picked",
+  "recipe": "1. To make the roast vegetables, preheat the oven to 190C/170C Fan/Gas 5. Sprinkle a roasting tin with half the sea salt and the herbs and garlic. Place the beets and carrots on the salt, sprinkle with the vinegar and remaining salt and cover with kitchen foil. Bake for 40–50 minutes or until the beetroots and carrots are very tender. Carefully brush all the salt from the vegetables.\n2. To cook the pork chops, preheat a griddle pan to medium–hot. Season the meat with olive oil, salt and pepper, then place on the griddle, moving around all the time to get an even caramelisation all over the skin and fat. Check they're cooked through by inserting a skewer into the centre of the meat to see if the juices run clear. Remove from the griddle pan and season with olive oil and lemon juice. Leave to rest, reserving the resting juices.\n3. To make the walnut picada, heat half the oil in a frying pan and lightly fry the bread, walnuts, garlic, 1 tablespoon water and vinegar until the liquid is reduced by half (the water may have been absorbed, that's fine). Add the fresh herbs and season well.\n4. To serve, cut the carrots in half lengthways, then in half again, and halve the beetroots. Place the carrots, beetroot and beetroot leaves over the base of a serving plate and top with the pork chops so the bone is pointing upwards. Dress the pork with a few bits of beetroot and beetroot leaves and spoon the walnut picada over. Finish with the resting juices and the remaining olive oil.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

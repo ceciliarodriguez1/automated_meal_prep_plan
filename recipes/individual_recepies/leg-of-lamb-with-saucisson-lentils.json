@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 232,
+  "name": "Leg of Lamb with Saucisson Lentils",
+  "tags": [
+    "lamb"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the lamb:\n1 rosemary sprig, leaves picked\n2 thyme sprigs, leaves picked\n1 lemon, zested\n2 garlic cloves, chopped\n4 anchovies, chopped\n4 tbsp olive oil\n1 leg of lamb, bottom bone removed, butterflied\nFor the lentils:\n2 tbsp olive oil\n2 garlic cloves, chopped\n1 rosemary sprig, leaves picked and chopped\n1 bay leaf\n100g saucisson, sliced\n500g lentils\n40g unsalted butter\nFor the crème fraiche dressing:\n400g crème fraîche\n1 tsp chopped fresh mint\n1 tsp chopped chives\n1 tsp chopped parsley\n1 tsp chopped tarragon\n1 tsp chopped basil\nTo serve:\nselection of salad leaves",
+  "recipe": "1. To make the lamb, blitz the rosemary, thyme, lemon zest, garlic, anchovies and olive oil into a paste. Spread all over the butterflied leg of lamb and allow to marinade for at least an hour.\n2. Pre-heat the oven to 180C/160C Fan/Gas 4.\n3. Heat a large griddle pan and griddle the lamb on each side until golden brown. Then transfer to a baking tray and put in the oven for 20–30 minutes. Allow to rest for the same amount of time you have cooked it for.\n4. To make the lentils, heat a large saucepan and add the oil. Once hot add the garlic, rosemary, bay and sliced saucisson and cook for 2–3 minutes. Add the lentils and cook for a further minute, then add water to cover.\n5. Cook for 30–40 minutes or until the lentils are soft but still hold their shape. Just before serving add the butter and oil and warm through.\n6. For the crème fraiche dressing, mix all the ingredients together with 1–2 tbsp water and season with salt and pepper.\n7. To serve, place the salad leaves onto a large platter, spoon the lentils on top with the carved lamb. Drizzle the crème fraiche dressing over the top.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

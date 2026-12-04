@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 23,
+  "name": "Baked Citrus Salmon with Tomato Rice",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "ingredients": "2 tbsp olive oil\n1 onion, finely chopped\n2 garlic cloves, finely chopped\n1 tsp dried oregano\n1 tsp smoked paprika\n1 (400g) tin chopped tomatoes\n350g basmati rice\n½ seedless easy peeler or small orange, zested and juiced, plus a few slices, halved\n½ lemon, zested and juiced, plus a few slices, halved\n1 (240g) pack salmon skin-on fillets\n1 small handful basil (or parsley), torn, to serve (optional)",
+  "recipe": "1. Preheat the oven to 180°C/160°C fan/gas 4 and line a baking dish with baking paper.\n2. To make the rice, heat 1 tbsp oil in a large pan and fry the onion over a medium heat for 8 mins, until softened. Add the garlic, oregano and paprika, cook for 1 min, then stir in the tomatoes and cook for 5 mins until thickened; season.\n3. Add the rice with 500ml boiling water and bring to the boil. Reduce the heat to low, cover and cook for 15-20 mins.\n4. Meanwhile, in the baking dish, combine the citrus zest and juice with the remaining 1 tbsp oil and some seasoning. Add the fish, turn to coat, top with the extra citrus slices, then cover with foil. Bake for 15 mins or until just cooked through.\n5. Flake the salmon over the rice, scatter over the baked citrus slices and basil or parsley, then divide between bowls – or bring the pan to the table.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

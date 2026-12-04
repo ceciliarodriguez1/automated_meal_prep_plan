@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 478" width="760" height="478" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">How the solver works</title>
+<desc id="d">The exercise and the goal of the week give the energy for one day. 35% of it is the target for one meal. The solver finds the best grams of each ingredient inside the limits. If a dish is not near the target, Claude writes a better dish, two times at most.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="478" fill="#ffffff"/>
+<text x="10" y="22" font-size="12" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">1   THE TARGET</text>
+<rect x="10" y="36" width="220" height="96" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="24" y="59" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Exercise this week</text>
+<text x="24" y="82" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">little</text>
+<text x="216" y="82" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">2,000 kcal</text>
+<text x="24" y="100" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">moderate</text>
+<text x="216" y="100" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">2,250 kcal</text>
+<text x="24" y="118" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">a lot</text>
+<text x="216" y="118" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">2,500 kcal</text>
+<rect x="10" y="172" width="220" height="96" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="24" y="195" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Goal this week</text>
+<text x="24" y="218" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">maintain</text>
+<text x="216" y="218" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">− 0 kcal</text>
+<text x="24" y="236" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">lose gently</text>
+<text x="216" y="236" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">− 250 kcal</text>
+<text x="24" y="254" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">lose steadily</text>
+<text x="216" y="254" font-size="12.5" font-weight="600" fill="#2d3319" text-anchor="end">− 500 kcal</text>
+<polyline points="24,135 24,169" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)" marker-start="url(#a0)"/>
+<text x="36" y="156" font-size="11.5" font-weight="600" fill="#517664" text-anchor="start">a lot + lose steadily = lose gently</text>
+<polyline points="230,84 268,132" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="230,220 268,172" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="270" y="112" width="150" height="80" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="345" y="135" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">Energy for one day</text>
+<text x="345" y="155" font-size="12" font-weight="400" fill="#2d3319" text-anchor="middle">exercise − goal</text>
+<text x="345" y="175" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">example: 2,250 − 0</text>
+<polyline points="420,152 468,152" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="444" y="143" font-size="12" font-weight="700" fill="#2d3319" text-anchor="middle">× 35%</text>
+<rect x="470" y="98" width="280" height="108" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="484" y="122" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Target for one meal</text>
+<text x="484" y="150" font-size="17" font-weight="800" fill="#2d3319" text-anchor="start">790 kcal, at most 31 g of fat</text>
+<text x="484" y="172" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Never below 450 kcal.</text>
+<text x="484" y="190" font-size="12" font-weight="400" fill="#2d3319" text-anchor="start">Fat limit: 35% of the energy, or 30% to lose.</text>
+<text x="10" y="306" font-size="12" font-weight="700" fill="#2d3319" text-anchor="start" letter-spacing="0.08em">2   THE GRAMS</text>
+<polyline points="560,206 560,292 275,292 275,328" fill="none" stroke="#2d3319" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="418" y="284" font-size="11.5" font-weight="600" fill="#2d3319" text-anchor="middle">the target</text>
+<rect x="10" y="330" width="150" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="85.0" y="355" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Ingredients</text>
+<text x="85.0" y="374" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">grams, energy and fat</text>
+<rect x="200" y="330" width="150" height="62" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="275.0" y="355" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Solve</text>
+<text x="275.0" y="374" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">the best grams</text>
+<rect x="390" y="330" width="160" height="62" rx="8" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.5"/>
+<text x="470.0" y="355" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Near the target?</text>
+<text x="470.0" y="374" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">10% above or below</text>
+<rect x="600" y="330" width="150" height="62" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="675.0" y="355" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Grams in the plan</text>
+<text x="675.0" y="374" font-size="11" font-weight="400" fill="#2d3319" text-anchor="middle">same dish, new amounts</text>
+<polyline points="160,361 198,361" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="350,361 388,361" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="550,361 598,361" fill="none" stroke="#2d3319" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="574" y="352" font-size="12" font-weight="700" fill="#2d3319" text-anchor="middle">yes</text>
+<rect x="180" y="420" width="200" height="46" rx="8" fill="#cacfd6" stroke="#898d92" stroke-width="1.5"/>
+<text x="280" y="440" font-size="13" font-weight="700" fill="#2d3319" text-anchor="middle">Claude writes a better dish</text>
+<text x="280" y="457" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">2 times at most</text>
+<polyline points="470,392 470,443 382,443" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="478" y="424" font-size="12" font-weight="700" fill="#517664" text-anchor="start">no</text>
+<polyline points="180,443 85,443 85,394" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+</svg>

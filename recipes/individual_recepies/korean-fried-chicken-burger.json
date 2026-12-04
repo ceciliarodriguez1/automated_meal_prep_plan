@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 217,
+  "name": "Korean Fried Chicken Burger",
+  "tags": [
+    "chicken",
+    "burger"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "total_minutes": null,
+  "ingredients": "For the Korean fried chicken burger:\n240ml buttermilk\n½ tsp salt\n1 tbsp pickle juice (pickle brine)\n4 chicken thigh fillets\n50g cornflour\n200g plain flour\n1 tsp ground paprika\n1 tsp garlic powder\n50g cornflakes (optional)\nFor the slaw:\n½ white cabbage, thinly sliced\n2 tbsp pickle brine\nhandful fresh dill, chopped\n1 tbsp fish sauce\n1 tbsp brown sugar\npinch salt\nFor the buttery Korean sauce:\n100g tomato ketchup\n50g honey\n50g gochujang (Korean fermented red chilli paste)\n50g unsalted butter\n300–600ml oil, for frying\nTo serve:\n4 brioche burger buns, sliced\nknob of butter\nJapanese-style mayonnaise\ngherkins or quick pickled cucumbers",
+  "recipe": "1. To make the Korean fried chicken burger, whisk the buttermilk, salt and pickle juice in a bowl.\n2. Add the chicken thighs to the buttermilk marinade, cover and leave to marinate in the fridge for at least 6 hours, but preferably overnight.\n3. To make the slaw, mix the cabbage with the pickle juice, dill, fish sauce, brown sugar and salt. Scrunch up the cabbage and the dressing together using your hands. Let the slaw sit for 30 minutes.\n4. To make the buttery Korean sauce, warm the ketchup, honey and gochujang together in a small pan, and then whisk in the butter over a low heat until it comes together. Keep warm.\n5. To coat the chicken, carefully heat enough oil for deep-frying in a large wok or saucepan to 170C, making sure not to fill it any higher than halfway. Place an oven tray with a drying rack or kitchen paper on it nearby. (CAUTION: hot oil can be dangerous. Do not leave unattended.)\n6. Remove the chicken from the fridge. Mix together the cornflour, flour, paprika, garlic powder and salt and crush in the cornflakes, if using, with your hands. Mix in a couple of tablespoons of the buttermilk chicken marinade and smash it together to get a few crumbly bits.\n7. When the oil is hot, coat one chicken thigh in the coating, pressing the chicken firmly into the flour mix, then dust off the excess flour. Gently place the chicken in the oil away from you, so that the oil doesn’t splash back at you.\n8. Fry one or two thighs at a time for 5–7 minutes, or until the internal temperature is above 80–90C. Make sure the oil temperature doesn't drop below 140C and keep the chicken moving gently in the oil. Remove with tongs and drain on the tray. Repeat with the remaining chicken.\n9. To serve, butter the brioche buns on the cut side. Heat a large frying pan and fry the buns until golden-brown on both sides. Remove from the pan and build the burger: spread mayo on each piece of brioche, add some slaw then top with the chicken and ladle on the buttery Korean sauce. Top off with gherkins and the other slice of brioche.\n10. Taste and adjust after your first bite. More buttery Korean sauce adds more sweetness. Add pickles if it's too rich.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

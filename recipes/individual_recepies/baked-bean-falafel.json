@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 19,
+  "name": "Baked Bean Falafel",
+  "tags": [
+    "falafel"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 60,
+  "cook_minutes": 60,
+  "total_minutes": 120,
+  "ingredients": "For the falafel:\n4 x 400g tins baked beans\n1 large free-range egg\n6 garlic cloves, crushed\n1 large onion, chopped\n1 tsp salt\n1 tsp chilli powder\n1 tbsp ground cumin\n1 tbsp ground coriander\n120g chickpea flour\na large handful of fresh parsley, finely chopped\ncooking oil spray\nsoft bread baps, to serve\nFor the sauce:\n1 garlic clove, grated\n1 tsp salt\n4 tbsp mayonnaise\nsqueeze lemon juice\n1 tbsp chopped fresh parsley\n2 tbsp Sriracha sauce\nFor the coleslaw (optional)\n3 carrots, grated\n½ white cabbage, finely shredded\n½ red cabbage, finely shredded\n1 red onion, thinly sliced\nreserved baked bean juice",
+  "recipe": "1. Drain the beans, keeping the sauce aside in a separate bowl, then rinse the beans and leave them to drain. Put the beans and egg into a blender and blend to a smooth paste.\n2. Transfer to a bowl and add the garlic, onion, salt, chilli powder, cumin and coriander. Add the chickpea flour and mix everything together – it may be quite a wet mix.\n3. Preheat the oven to 220C/200C Fan/Gas 7 and have a large baking tray ready, generously greased.\n4. Using wet hands, create walnut-sized balls of the bean mixture and pop them on the tray. Spray them with oil all over and bake in the oven for 25–30 minutes, turning halfway through.\n5. To make the sauce, add the garlic, salt, mayonnaise, lemon juice, parsley and Sriracha to 150g of the drained bean sauce from the tins. Stir and set aside.\n6. If you don’t want to waste the rest of the bean juice, double up the sauce ingredients to make a double batch of it. Use half of it as a dipping sauce for the falafel. If making the coleslaw, stir the other half of the bean sauce through the coleslaw ingredients listed.\n7. Serve the falafels squashed inside a soft bap, smothered with the sauce and the coleslaw if you’ve made it. There is plenty here to eat and to freeze, so pop any extras into a freezer bag.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

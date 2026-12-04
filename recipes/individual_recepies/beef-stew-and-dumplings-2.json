@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 35,
+  "name": "Beef Stew and Dumplings",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "1k beef shin, diced\n2 tbsp plain flour\n2 tbsp olive oil\n25g butter\n2 onions, peeled and diced\n2 garlic cloves, peeled and diced\n6 large carrots, peeled and 1/2d\n500ml beef stock\n500ml Guinness\n2 bay leaves\n2 sprigs thyme\nDumplings:\n125g suet\n200g SR flour\n1 small bunch parsley\nSalt and pepper\n150ml cold water",
+  "recipe": "1. Coat the beef in seasoned flour and fry in batches in the oil and butter, pop into a large saucepan with the remaining ingredients, bring to the boil then simmer for 2 hours pour into a large casserole dish.\n2. Pre-heat the oven to 200c.\n3. Mix all the ingredients together for the dumplings, roll into 8 balls, pop on top of the stew then place in the oven for 30 minutes.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 380,
+  "name": "Sausage Rolls",
+  "tags": [
+    "sausages"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": 65,
+  "ingredients": "olive oil\n1 red onion , peeled and finely sliced\n1 sprig fresh sage , leaves picked\n6 higher-welfare pork sausages\n1 handful breadcrumbs\nfresh nutmeg , for grating\n250 g ready-made puff pastry\n1 free-range egg\na little milk",
+  "recipe": "1. Preheat the oven to 180ºC/gas 4. Heat the olive oil in a saucepan and add the onions. Cook gently for about 20 minutes until soft and golden brown. Add the sage leaves, cook for a couple of minutes more and then spread out on a plate to cool.\n2. With a sharp knife, slit the skins of the sausages and pop the meat out. Put it in a mixing bowl with the cooled sage and onion mix and the breadcrumbs. Add a good grating of nutmeg, then scrunch well with your clean hands to mix together.\n3. On a floured work surface, roll the pastry out into a big rectangle as thick as a pound coin and cut it lengthways into two long, even rectangles. Roll the mixture into sausage shapes with your hands and lay along the centre of each rectangle.\n4. Mix the egg and milk and brush the pastry with the mixture, then fold one side of the pastry over, wrapping the filling inside. Press down with your fingers or the edge of a spoon to seal the join.\n5. Cut the long rolls into the sizes you want and space them out on a baking tray. Brush with the rest of the egg wash and bake in the preheated oven for 25 minutes or until puffed, golden and cooked through. Serve with piccalilli and a cress salad.\nNote: Tip: Lamb or beef sausages work just as well in this recipe if you don’t fancy pork.",
+  "nutrition": {
+    "kcal": 551,
+    "fat_g": 37.9,
+    "saturated_fat_g": 15.5,
+    "carbs_g": 42.4,
+    "sugar_g": 3.3,
+    "fibre_g": 2.5,
+    "protein_g": 22.8,
+    "salt_g": 2.1
+  },
+  "active": true
+}

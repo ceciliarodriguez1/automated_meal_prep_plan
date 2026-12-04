@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 566" width="760" height="566" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Find a recipe page</title>
+<desc id="d">A card has a box for what you feel like, the choice Old recipes or New recipes and the button to find recipes. Each recipe found is a card with its name, stars, tags, the buttons Copy as text and Save, a cross, the ingredients with a Serves control and the numbered steps.</desc>
+<rect width="760" height="566" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="564.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<rect x="636.3" y="10.0" width="99.7" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="564.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Find a recipe</text>
+<rect x="24.0" y="98.0" width="712.0" height="188.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="128.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">What do you feel like?</text>
+<rect x="44.0" y="138.0" width="672.0" height="44.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="54.0" y="156.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">something warm with chickpeas</text>
+<rect x="44.0" y="194.0" width="300.0" height="34.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="120.5" y="215.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Old recipes</text>
+<rect x="194.0" y="197.0" width="147.0" height="28.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="267.5" y="215.0" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">New recipes</text>
+<circle cx="356" cy="211" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="356.0" y="214.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="44.0" y="240.0" width="122.9" height="28.0" rx="8" fill="#0077b6" stroke="none" stroke-width="1.2"/>
+<text x="105.5" y="258.1" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Find three more</text>
+<circle cx="180.9125" cy="254" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="180.9" y="257.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="24.0" y="302.0" width="712.0" height="244.0" rx="14" fill="#ffffff" stroke="#90e0ef" stroke-width="2"/>
+<text x="44.0" y="332.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Chickpea and tomato stew</text>
+<circle cx="24" cy="318" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="24.0" y="321.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(44.0,340.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(57.0,340.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(70.0,340.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(83.0,340.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(96.0,340.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="44.0" y="370.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">8 ingredients · 4 steps</text>
+<rect x="44.0" y="378.0" width="80.0" height="20.0" rx="10.0" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="54.0" y="392.0" font-size="11" font-weight="400" fill="#35607f" text-anchor="start">vegetarian</text>
+<rect x="128.9" y="378.0" width="44.0" height="20.0" rx="10.0" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="138.9" y="392.0" font-size="11" font-weight="400" fill="#35607f" text-anchor="start">stew</text>
+<text x="704.0" y="331.4" font-size="16" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="637.1" y="314.0" width="48.9" height="26.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="661.5" y="331.1" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Save</text>
+<rect x="527.4" y="314.0" width="102.7" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="578.7" y="331.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<circle cx="514.36" cy="327" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="514.4" y="330.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="718" cy="312" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="718.0" y="315.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<line x1="44" y1="410" x2="716" y2="410" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="432.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Ingredients</text>
+<text x="330.0" y="432.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Recipe</text>
+<rect x="44.0" y="440.0" width="124.1" height="26.0" rx="13" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="57.0" y="457.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Serves</text>
+<text x="100.9" y="457.0" font-size="11.5" font-weight="700" fill="#03045e" text-anchor="start">4</text>
+<circle cx="131.1" cy="453" r="10" fill="#ffffff"/>
+<text x="131.1" y="457.5" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">−</text>
+<circle cx="155.1" cy="453" r="10" fill="#ffffff"/>
+<text x="155.1" y="457.5" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">+</text>
+<circle cx="176" cy="453" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="176.0" y="456.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="44.0" y="484.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">2 tins chickpeas</text>
+<text x="44.0" y="500.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">400 g chopped tomatoes</text>
+<text x="44.0" y="516.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">1 onion</text>
+<text x="44.0" y="532.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">200 g spinach</text>
+<text x="330.0" y="452.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">1.</text>
+<text x="348.0" y="452.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Fry the onion for 5 minutes.</text>
+<text x="330.0" y="472.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">2.</text>
+<text x="348.0" y="472.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Add the tomatoes and the chickpeas.</text>
+<text x="330.0" y="492.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">3.</text>
+<text x="348.0" y="492.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Cook for 20 minutes on a low heat.</text>
+<text x="330.0" y="512.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">4.</text>
+<text x="348.0" y="512.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Add the spinach and serve with rice.</text>
+</svg>

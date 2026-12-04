@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 48,
+  "name": "Boozy Baked Caramelised Bananas",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "ingredients": "6 ripe bananas, peeled and sliced in half lengthways\n2 tbsp dark brown soft sugar\n2 tbsp maple syrup\n3-4 tbsp rum or whisky\n40g pecans, toasted and chopped\nvanilla or salted caramel ice cream, to serve",
+  "recipe": "1. Heat the oven to 220C/200C fan/gas 8. Toss the banana halves in an ovenproof dish with the sugar, maple syrup and rum or whisky. Sprinkle with a small pinch of salt, if you like.\n2. Bake for 15 mins, then remove from the oven. Heat the grill to high and grill the bananas for 3-5 mins, or until bubbling and caramelised. Spoon the bananas into bowls and scatter over the pecans. Serve with ice cream, and any of the caramelised syrup from the dish drizzled over the top.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

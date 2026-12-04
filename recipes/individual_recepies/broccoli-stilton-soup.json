@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 57,
+  "name": "Broccoli & Stilton Soup",
+  "tags": [
+    "soup"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "total_minutes": 45,
+  "ingredients": "2 tbsp rapeseed oil\n1 onion, finely chopped\n1 stick celery, sliced\n1 leek, sliced\n1 medium potato, diced\n1 knob butter\n1l low salt or homemade chicken or vegetable stock\n1 head broccoli, roughly chopped\n140g stilton, or other blue cheese, crumbled",
+  "recipe": "1. Heat 2 tbsp rapeseed oil in a large saucepan and then add 1 finely chopped onion. Cook on a medium heat until soft. Add a splash of water if the onion starts to catch.\n2. Add 1 sliced celery stick, 1 sliced leek, 1 diced medium potato and a knob of butter. Stir until melted, then cover with a lid. Allow to sweat for 5 minutes then remove the lid.\n3. Pour in 1l of chicken or vegetable stock and add any chunky bits of stalk from 1 head of broccoli. Cook for 10-15 minutes until all the vegetables are soft.\n4. Add the rest of the roughly chopped broccoli and cook for a further 5 minutes.\n5. Carefully transfer to a blender and blitz until smooth.\n6. Stir in 140g crumbled stilton, allowing a few lumps to remain. Season with black pepper and serve.",
+  "nutrition": {
+    "kcal": 340,
+    "fat_g": 21,
+    "saturated_fat_g": 9.6,
+    "carbs_g": 13.8,
+    "sugar_g": 5,
+    "fibre_g": 6.9,
+    "protein_g": 24.3,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 614" width="760" height="614" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The controls</title>
+<desc id="d">The four kinds of button at rest, on hover and pressed. The labels, the message boxes, chips, tags, pills, the tick box, the stepper, a field at rest and while typing, the segmented control, the switch, the stars, the mix bar and the loading circle.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker></defs>
+<rect width="760" height="614" fill="#ffffff"/>
+<text x="16" y="22" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">BUTTONS</text>
+<text x="190" y="22" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">rest</text>
+<text x="322" y="22" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">hover</text>
+<text x="454" y="22" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">pressed</text>
+<text x="16" y="55" font-size="13" font-weight="700" fill="#03045e" text-anchor="start">Filled</text>
+<rect x="130" y="32" width="120" height="36" rx="10" fill="#0077b6" stroke="none" stroke-width="0"/><text x="190.0" y="55.0" font-size="13.5" font-weight="600" fill="#ffffff" text-anchor="middle">Accept plan</text>
+<rect x="262" y="32" width="120" height="36" rx="10" fill="#023e8a" stroke="none" stroke-width="0"/><text x="322.0" y="55.0" font-size="13.5" font-weight="600" fill="#ffffff" text-anchor="middle">Accept plan</text>
+<rect x="394" y="32" width="120" height="36" rx="10" fill="#03045e" stroke="none" stroke-width="0"/><text x="454.0" y="55.0" font-size="13.5" font-weight="600" fill="#ffffff" text-anchor="middle">Accept plan</text>
+<text x="16" y="101" font-size="13" font-weight="700" fill="#03045e" text-anchor="start">Tinted</text>
+<rect x="130" y="78" width="120" height="36" rx="10" fill="#caf0f8" stroke="none" stroke-width="0"/><text x="190.0" y="101.0" font-size="13.5" font-weight="600" fill="#023e8a" text-anchor="middle">Change meals</text>
+<rect x="262" y="78" width="120" height="36" rx="10" fill="#ade8f4" stroke="none" stroke-width="0"/><text x="322.0" y="101.0" font-size="13.5" font-weight="600" fill="#023e8a" text-anchor="middle">Change meals</text>
+<rect x="394" y="78" width="120" height="36" rx="10" fill="#90e0ef" stroke="none" stroke-width="0"/><text x="454.0" y="101.0" font-size="13.5" font-weight="600" fill="#023e8a" text-anchor="middle">Change meals</text>
+<text x="16" y="147" font-size="13" font-weight="700" fill="#03045e" text-anchor="start">Grey</text>
+<rect x="130" y="124" width="120" height="36" rx="10" fill="#dcecf3" stroke="none" stroke-width="0"/><text x="190.0" y="147.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<rect x="262" y="124" width="120" height="36" rx="10" fill="#cbe2ec" stroke="none" stroke-width="0"/><text x="322.0" y="147.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<rect x="394" y="124" width="120" height="36" rx="10" fill="#b7d5e2" stroke="none" stroke-width="0"/><text x="454.0" y="147.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<text x="16" y="193" font-size="13" font-weight="700" fill="#03045e" text-anchor="start">Destructive</text>
+<rect x="130" y="170" width="120" height="36" rx="10" fill="#dcecf3" stroke="none" stroke-width="0"/><text x="190.0" y="193.0" font-size="13.5" font-weight="600" fill="#b00f1c" text-anchor="middle">Reject plan</text>
+<rect x="262" y="170" width="120" height="36" rx="10" fill="#cbe2ec" stroke="none" stroke-width="0"/><text x="322.0" y="193.0" font-size="13.5" font-weight="600" fill="#b00f1c" text-anchor="middle">Reject plan</text>
+<rect x="394" y="170" width="120" height="36" rx="10" fill="#b7d5e2" stroke="none" stroke-width="0"/><text x="454.0" y="193.0" font-size="13.5" font-weight="600" fill="#b00f1c" text-anchor="middle">Reject plan</text>
+<text x="620" y="22" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">disabled</text>
+<rect x="560" y="32" width="120" height="36" rx="10" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<text x="620" y="55" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="middle" opacity="0.5">Save</text>
+<text x="620" y="114" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">text link</text>
+<text x="620" y="141" font-size="13.5" font-weight="600" fill="#0077b6" text-anchor="middle" text-decoration="underline">Select all lunches</text>
+<text x="620" y="172" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">one Filled button in a card</text>
+<text x="16" y="244" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">LABELS</text>
+<text x="330" y="244" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">MESSAGE BOXES</text>
+<rect x="16" y="256" width="46" height="22" rx="6" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<text x="39.0" y="271" font-size="12" font-weight="600" fill="#35607f" text-anchor="middle">Draft</text>
+<rect x="72" y="256" width="68" height="22" rx="6" fill="#d5f0ea" stroke="none" stroke-width="0"/>
+<text x="106.0" y="271" font-size="12" font-weight="600" fill="#14665a" text-anchor="middle">Accepted</text>
+<rect x="150" y="256" width="66" height="22" rx="6" fill="#fde8ea" stroke="none" stroke-width="0"/>
+<text x="183.0" y="271" font-size="12" font-weight="600" fill="#b00f1c" text-anchor="middle">Rejected</text>
+<rect x="226" y="256" width="40" height="22" rx="6" fill="#caf0f8" stroke="none" stroke-width="0"/>
+<text x="246.0" y="271" font-size="12" font-weight="600" fill="#023e8a" text-anchor="middle">New</text>
+<rect x="330" y="252" width="200" height="32" rx="10" fill="#fdf3d7" stroke="none" stroke-width="0"/>
+<text x="344" y="273" font-size="12.5" font-weight="400" fill="#7a5208" text-anchor="start">Warning: check this meal</text>
+<rect x="544" y="252" width="200" height="32" rx="10" fill="#fde8ea" stroke="none" stroke-width="0"/>
+<text x="558" y="273" font-size="12.5" font-weight="400" fill="#b00f1c" text-anchor="start">Error: something failed</text>
+<text x="16" y="322" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">CHIPS, TAGS AND PILLS</text>
+<rect x="16" y="334" width="96" height="30" rx="15" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<text x="30" y="354" font-size="13" font-weight="400" fill="#03045e" text-anchor="start">Bok choi</text>
+<text x="96" y="354" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="64" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">chip</text>
+<rect x="128" y="337" width="52" height="24" rx="12.0" fill="#dcecf3" stroke="none" stroke-width="0"/><text x="154.0" y="353.5" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">quick</text>
+<text x="154" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">tag</text>
+<rect x="196" y="335" width="78" height="28" rx="14.0" fill="#caf0f8" stroke="none" stroke-width="0"/><text x="235.0" y="353.5" font-size="12.5" font-weight="600" fill="#023e8a" text-anchor="middle">✓ pasta</text>
+<text x="235" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">filter, chosen</text>
+<rect x="294" y="335" width="78" height="28" rx="14.0" fill="#a6bbd6" stroke="none" stroke-width="0"/><text x="333.0" y="353.5" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ Lunch</text>
+<text x="333" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">pill, on</text>
+<rect x="388" y="335" width="70" height="28" rx="14.0" fill="#dcecf3" stroke="none" stroke-width="0"/><text x="423.0" y="353.5" font-size="12.5" font-weight="600" fill="#35607f" text-anchor="middle">Dinner</text>
+<text x="423" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">pill, off</text>
+<rect x="474" y="335" width="66" height="28" rx="14.0" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="4 3"/><text x="507.0" y="353.5" font-size="12.5" font-weight="600" fill="#35607f" text-anchor="middle">+ Add</text>
+<text x="507" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">pill, add</text>
+<rect x="566" y="339" width="20" height="20" rx="4" fill="#0077b6" stroke="none" stroke-width="0"/>
+<path d="M570.5,349 l3.0,3.0 l6.0,-7.0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="576" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">tick box</text>
+<rect x="606" y="334" width="126" height="30" rx="15" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<text x="620" y="354" font-size="13" font-weight="400" fill="#03045e" text-anchor="start">Serves</text>
+<text x="663" y="354" font-size="13" font-weight="700" fill="#03045e" text-anchor="start">3</text>
+<circle cx="692" cy="349" r="11" fill="#ffffff"/><circle cx="716" cy="349" r="11" fill="#ffffff"/>
+<text x="692" y="354" font-size="14" font-weight="600" fill="#03045e" text-anchor="middle">−</text>
+<text x="716" y="354" font-size="14" font-weight="600" fill="#03045e" text-anchor="middle">+</text>
+<text x="669" y="382" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">stepper</text>
+<text x="16" y="420" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">FIELDS</text>
+<text x="330" y="420" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">ONE CHOICE</text>
+<text x="560" y="420" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">SWITCH</text>
+<text x="16" y="444" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Recipe name</text>
+<rect x="16" y="450" width="130" height="34" rx="10" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="81" y="502" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">rest</text>
+<rect x="161.5" y="448.5" width="133" height="37" rx="11.5" fill="none" stroke="#0077b6" stroke-width="2" opacity="0.3"/>
+<rect x="163" y="450" width="130" height="34" rx="10" fill="#ffffff" stroke="#0077b6" stroke-width="1"/>
+<text x="175" y="472" font-size="13" font-weight="400" fill="#03045e" text-anchor="start">Soup</text>
+<line x1="207" y1="459" x2="207" y2="476" stroke="#03045e"/>
+<text x="228" y="502" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">typing</text>
+<rect x="330" y="440" width="204" height="44" rx="10" fill="#dcecf3" stroke="none" stroke-width="0"/>
+<rect x="334" y="444" width="96" height="36" rx="6" fill="#caf0f8" stroke="none" stroke-width="0"/>
+<text x="382" y="467" font-size="13" font-weight="600" fill="#023e8a" text-anchor="middle">Weeks</text>
+<text x="482" y="467" font-size="13" font-weight="400" fill="#03045e" text-anchor="middle">All dishes</text>
+<text x="432" y="502" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">segmented control</text>
+<rect x="560" y="446" width="51" height="31" rx="15.5" fill="#b7d5e2"/><circle cx="575.5" cy="461.5" r="13.5" fill="#ffffff"/>
+<rect x="640" y="446" width="51" height="31" rx="15.5" fill="#0077b6"/><circle cx="675.5" cy="461.5" r="13.5" fill="#ffffff"/>
+<text x="585" y="502" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">off</text>
+<text x="665" y="502" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">on</text>
+<text x="16" y="540" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">STARS</text>
+<text x="200" y="540" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">MIX BAR</text>
+<text x="520" y="540" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">LOADING CIRCLE</text>
+<polygon points="26.0,559.0 28.4,564.7 34.6,565.2 29.9,569.3 31.3,575.3 26.0,572.0 20.7,575.3 22.1,569.3 17.4,565.2 23.6,564.7" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="50.0,559.0 52.4,564.7 58.6,565.2 53.9,569.3 55.3,575.3 50.0,572.0 44.7,575.3 46.1,569.3 41.4,565.2 47.6,564.7" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="74.0,559.0 76.4,564.7 82.6,565.2 77.9,569.3 79.3,575.3 74.0,572.0 68.7,575.3 70.1,569.3 65.4,565.2 71.6,564.7" fill="#f5c518" stroke="#8a6100" stroke-width="1.2" stroke-linejoin="round"/><polygon points="98.0,559.0 100.4,564.7 106.6,565.2 101.9,569.3 103.3,575.3 98.0,572.0 92.7,575.3 94.1,569.3 89.4,565.2 95.6,564.7" fill="#dcecf3" stroke="#b98900" stroke-width="1.2" stroke-linejoin="round"/><polygon points="122.0,559.0 124.4,564.7 130.6,565.2 125.9,569.3 127.3,575.3 122.0,572.0 116.7,575.3 118.1,569.3 113.4,565.2 119.6,564.7" fill="#dcecf3" stroke="#b98900" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="74" y="600" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">3 of 5</text>
+<circle cx="205" cy="558" r="5" fill="#023e8a"/>
+<text x="216" y="562" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Previous meals</text>
+<text x="322" y="562" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="start">65%</text>
+<text x="400" y="562" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="end">35%</text>
+<text x="480" y="562" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="end">New meals</text>
+<circle cx="491" cy="558" r="5" fill="#90e0ef"/>
+<rect x="200" y="574" width="296" height="12" rx="6" fill="#90e0ef"/><rect x="200" y="574" width="192" height="12" rx="6" fill="#023e8a"/>
+<circle cx="392" cy="580" r="13" fill="#ffffff" stroke="#0077b6" stroke-width="2"/>
+<circle cx="532" cy="572" r="9" fill="none" stroke="#b7d5e2" stroke-width="3"/>
+<path d="M532,563 A9,9 0 0 1 541,572" fill="none" stroke="#0077b6" stroke-width="3" stroke-linecap="round"/>
+<text x="550" y="577" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="start">Reading the video.</text>
+<text x="668" y="577" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="start">12 s</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 410,
+  "name": "Spaghetti with Prawns and Rocket (Spaghetti Con Gamberetti E Rucola)",
+  "tags": [
+    "pasta"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": 20,
+  "ingredients": "455 g dried spaghetti\n2 cloves garlic\nextra virgin olive oil\n1-2 dried red chillies\n400 g peeled raw prawns , from sustainable sources, ask your fishmonger\n1 small wineglass white wine\n2 heaped tbsp sun-dried tomato purée , or 6 sun-dried tomatoes blitzed in a blender\n1 lemon\n2 handfuls of rocket",
+  "recipe": "1. Cook your spaghetti in a large pan of salted boiling water according to the packet instructions.\n2. Meanwhile, peel and finely chop the garlic. Heat 3 good lugs of extra virgin olive oil in a large frying pan, then toss in the garlic and crumble in the chilli. As the garlic begins to colour, add the prawns and sauté them for a minute. Add the white wine and tomato purée, and simmer for a couple of minutes.\n3. Grate the zest of the lemon and roughly chop the rocket. When the pasta is ready, drain it in a colander, reserving a little of the cooking water.\n4. Toss the spaghetti with the sauce, squeeze in the lemon juice, add half the chopped rocket, adding a little of the reserved cooking water if you want to loosen the sauce a bit, and correct the seasoning with sea salt and black pepper.\n5. Divide between 4 plates and sprinkle with the grated lemon zest and the rest of the rocket leaves.",
+  "nutrition": {
+    "kcal": 699,
+    "fat_g": 24.3,
+    "saturated_fat_g": 3.3,
+    "carbs_g": 86.9,
+    "sugar_g": 5.5,
+    "fibre_g": 4.2,
+    "protein_g": 33.5,
+    "salt_g": 2.1
+  },
+  "active": true
+}

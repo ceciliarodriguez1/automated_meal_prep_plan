@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 229,
+  "name": "Langoustine Tacos",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 60,
+  "cook_minutes": 30,
+  "total_minutes": 90,
+  "ingredients": "For the langoustines:\n8 langoustines (or large shrimps), cleaned and peeled, heads reserved\nFor the sea buckthorn reduction\n250g sea buckthorn pulp (or tamarind paste)\n125g caster sugar\n125g muscovado sugar\nFor the tortillas:\n200g plain flour\n50g wholemeal flour\n4g fine salt\n8g baking powder\n1 tbsp rapeseed oil\n20g butter, at room temperature\ncornflour, for dusting\nFor the chipotle cream:\n250g double cream\n50g chipotle paste\nTo serve:\n2 tsp olive oil\n5 garlic cloves, thinly sliced\n100g sauerkraut\n2 tsp toasted sesame seeds\nhandful chickweed, watercress, chervil and other sea herbs\npinch mussel powder, or chicken seasoning (optional)",
+  "recipe": "1. Start by grilling the langoustine heads on a barbecue or a hot griddle pan, until nicely charred all over. Try to make sure all the juices remain inside!\n2. To make the sea buckthorn reduction, simmer all the ingredients in a saucepan with 180ml water. Reduce slowly until it has a thick consistency. Strain the mixture through a sieve, making sure to press as much as liquid as possible, into a squeezy bottle (or a small bowl).\n3. To make the sourdough tortillas, place the flours, salt and baking powder in a bowl and mix together. Add the oil, butter and 125ml water and combine into a sticky ball. Dust a work surface with cornflour and lightly knead the dough for 5 minutes until it is soft. Place back in the bowl and leave to rest for 25 minutes.\n4. You can roll the tortillas out using a pasta machine or a rolling pin. For the former, roll the dough out to the thinnest setting, and cut into 15cm circles. If using a rolling pin, divide the dough into small balls, and roll out each one as thin as you can, to about 15cm circles. Cook on both sides in a very hot frying pan until the tortilla has brown spots on both sides. Keep the tortillas warm whilst you finish the rest of the dish.\n5. To make the chipotle cream, mix the cream and chipotle paste together in a small bowl. Reserve until ready to serve.\n6. When you're ready to serve, fry the sliced garlic in the olive oil for 1 minute, then add the langoustines and sear for 1 minute on each side, until just cooked through and nicely coloured. Take out the langoustines and cut each into three pieces. Add the chipotle cream to the pan, turn off the heat and reduce the cream to a glazing consistency. Add the langoustines back to the pan and glaze them all over in the chipotle cream.\n7. Place the hot tortillas on the plates and add the sauerkraut off-centre. Reheat the langoustine heads in a hot oven if necessary. Place the glazed langoustines on top, and drizzle over the sea buckthorn reduction. Sprinkle with sesame seeds and mussel powder or chicken seasoning if using, and finish with your choice of herbs. Serve with the grilled langoustine heads on the side.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

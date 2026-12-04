@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 524" width="760" height="524" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The History page</title>
+<desc id="d">A control at the top right changes between Weeks and All dishes. A row has the choices Accepted, Drafts and Rejected, and the dates From and To. The weeks are below a heading for each month. Each week is a card with its status, the button Copy as text, a cross and the ten meals with their stars.</desc>
+<rect width="760" height="524" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="522.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405.6" y="10.0" width="55.7" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="522.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">History</text>
+<rect x="506.0" y="56.0" width="230.0" height="34.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<rect x="509.0" y="59.0" width="112.0" height="28.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="565.0" y="77.0" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Weeks</text>
+<text x="677.0" y="77.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">All dishes</text>
+<circle cx="506" cy="60" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="506.0" y="63.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="24.0" y="104.0" width="250.0" height="34.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<rect x="27.0" y="107.0" width="89.3" height="28.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="71.6" y="125.0" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">✓ Accepted</text>
+<text x="149.1" y="125.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Drafts</text>
+<text x="217.9" y="125.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Rejected</text>
+<circle cx="286" cy="121" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="286.0" y="124.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="566.0" y="104.0" width="170.0" height="34.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="580.0" y="125.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">From</text>
+<text x="612.0" y="125.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Any</text>
+<text x="660.0" y="125.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">To</text>
+<text x="680.0" y="125.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Any</text>
+<circle cx="554" cy="121" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="554.0" y="124.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M26,162 l4,4 l4,-4" fill="none" stroke="#35607f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44.0" y="172.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">December 2026</text>
+<circle cx="190" cy="166" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="190.0" y="169.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="24.0" y="186.0" width="712.0" height="268.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="38.0" y="212.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Week of 7 December 2026</text>
+<rect x="224.0" y="199.0" width="61.1" height="18.0" rx="5" fill="#d5f0ea" stroke="none" stroke-width="1.2"/>
+<text x="254.6" y="212.0" font-size="10.5" font-weight="600" fill="#14665a" text-anchor="middle">Accepted</text>
+<rect x="593.3" y="195.0" width="102.7" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="644.6" y="212.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<text x="716.0" y="213.1" font-size="15" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<circle cx="730" cy="190" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="730.0" y="193.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="36.0" y="230.0" width="688.0" height="214.0" rx="8" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<text x="124.0" y="246.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Lunch</text>
+<text x="424.0" y="246.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Dinner</text>
+<text x="46.0" y="271.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Monday</text>
+<rect x="124.0" y="252.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="1.6"/>
+<text x="134.0" y="266.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(134.0,270.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(145.0,270.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(156.0,270.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(167.0,270.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="424.0" y="252.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="1.6"/>
+<text x="434.0" y="266.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Baked salmon, potatoes, green beans</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(434.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(445.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(456.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(467.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,270.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="46.0" y="309.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Tuesday</text>
+<rect x="124.0" y="290.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="1.6"/>
+<text x="134.0" y="304.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(134.0,308.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(145.0,308.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(156.0,308.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(167.0,308.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="424.0" y="290.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="1.6"/>
+<text x="434.0" y="304.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Baked salmon, potatoes, green beans</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(434.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(445.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(456.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(467.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,308.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="46.0" y="347.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Wednesday</text>
+<rect x="124.0" y="328.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="1.6"/>
+<text x="134.0" y="342.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Lentil and spinach soup, brown rice</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(134.0,346.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(145.0,346.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(156.0,346.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(167.0,346.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,346.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="424.0" y="328.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="1.6"/>
+<text x="434.0" y="342.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Beef chilli with beans and rice</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(434.0,346.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(445.0,346.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(456.0,346.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(467.0,346.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,346.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="46.0" y="385.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Thursday</text>
+<rect x="124.0" y="366.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="1.6"/>
+<text x="134.0" y="380.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Lentil and spinach soup, brown rice</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(134.0,384.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(145.0,384.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(156.0,384.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(167.0,384.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,384.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="424.0" y="366.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="1.6"/>
+<text x="434.0" y="380.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Beef chilli with beans and rice</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(434.0,384.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(445.0,384.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(456.0,384.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(467.0,384.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,384.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="46.0" y="423.0" font-size="11" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Friday</text>
+<rect x="124.0" y="404.0" width="290.0" height="32.0" rx="8" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="134.0" y="424.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Nobody home</text>
+<rect x="424.0" y="404.0" width="290.0" height="32.0" rx="8" fill="#ffffff" stroke="#dccbaa" stroke-width="1.6"/>
+<text x="434.0" y="418.0" font-size="10.5" font-weight="400" fill="#03045e" text-anchor="start">Omelette, salad and new potatoes</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(434.0,422.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(445.0,422.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(456.0,422.0) scale(0.375)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(467.0,422.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,422.0) scale(0.375)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="340" cy="252" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="340.0" y="255.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<path d="M28,472 l4,4 l-4,4" fill="none" stroke="#35607f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44.0" y="484.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">November 2026</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 205,
+  "name": "Jamaican-Style Beef and Pepper Stir Fry",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": 30,
+  "total_minutes": null,
+  "ingredients": "For the beef:\n250g rib-eye steak, sliced\n1–2 tbsp jerk seasoning\n2 tsp smoked paprika\n1 tbsp onion powder\nFor the stir fry\n1 tbsp olive oil\n1 red onion, chopped\n½ red pepper, slice into strips\n½ green pepper, sliced into strips\n½ yellow pepper, sliced into strips\n1 small piece scotch bonnet chilli\n3 garlic cloves, chopped\n1 tbsp chopped fresh root ginger\n½ tbsp chopped fresh thyme\n2 tbsp honey\n1 tbsp tomato ketchup\n1 tbsp Worcestershire sauce\ncooked rice, to serve\nFor the green seasoning:\n½ bunch fresh coriander\n½ bunch fresh parsley\n½ bunch fresh chives\n3 garlic cloves, peeled\n2 tbsp vegetable oil\n2 green chillies, chopped\n1 bunch spring onions, chopped\n1 green pepper, deseeded and chopped\n2 limes, juice only\n1 tsp freshly ground black pepper",
+  "recipe": "1. Toss the beef slices and seasoning ingredients in a large bowl. Set to one side for a few hours, or overnight.\n2. Set a large frying pan over a high heat. Add the olive oil and, once hot, place the marinated beef into the pan and fry for 2–3 minutes to cook the outside. Remove and set aside.\n3. Tip the oil out of the steak pan (discard it), then add the red onion, peppers and scotch bonnet chilli. Sauté for 15 minutes until soft.\n4. Meanwhile, to make the green seasoning, put all the ingredients into a blender or food processor and blend until smooth. Set aside.\n5. When the veggies are soft, add the garlic, ginger, thyme and 4 tablespoons of the green seasoning to the pan. Stir in the honey, ketchup, Worcestershire sauce and finally the beef. Check the seasoning and serve with cooked rice.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

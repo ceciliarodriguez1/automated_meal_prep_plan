@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 313,
+  "name": "Plum Tarte Tatin",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 6,
+  "prep_minutes": null,
+  "cook_minutes": 24,
+  "total_minutes": null,
+  "ingredients": "600 g ripe mixed-colour plums\n1 tsp ground cinnamon\n120 ml maple syrup\n320 g sheet of all-butter puff pastry\n6 large scoops of vanilla ice cream",
+  "recipe": "1. Preheat the oven to 220ºC/gas 7. Place a 26cm non-stick ovenproof frying pan on a medium heat. Halve and destone the plums, add to the pan with 30ml of water, and cook for 1 minute. From a height, sprinkle over half the cinnamon, then evenly pour over the maple syrup. Place the pastry over the plums, using a wooden spoon to push it into the edges of the pan, and trimming off any excess to patch up little gaps, if needed.\n2. Bake at the bottom of the oven for 16 minutes, or until golden and puffed up. Making sure you use oven gloves to protect your hands, confidently and very carefully turn the tarte out on to a plate bigger than the pan. Dish up with nice round scoops of ice cream, sprinkle over the remaining cinnamon from a height and drizzle lightly with extra virgin olive oil before serving.",
+  "nutrition": {
+    "kcal": 392,
+    "fat_g": 18.7,
+    "saturated_fat_g": 11.8,
+    "carbs_g": 52.3,
+    "sugar_g": 32.8,
+    "fibre_g": 1.2,
+    "protein_g": 4.8,
+    "salt_g": 0.3
+  },
+  "active": true
+}

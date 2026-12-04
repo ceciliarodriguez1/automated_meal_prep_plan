@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 151,
+  "name": "Egg Florentine with Gruyère Sauce",
+  "tags": [
+    "egg"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "2 tbsp olive oil\n2 sourdough slices, crusts cut off and bread diced\n1 garlic clove, smashed\n1 tsp chopped fresh thyme\n65g unsalted butter\n30g plain flour\n300ml full-fat milk\n60g gruyère, grated\n1 tsp Dijon mustard\n½ lemon juice\n2 free-range egg\n500g baby leaf spinach\ngrating fresh nutmeg\nsalt and freshly ground black pepper",
+  "recipe": "1. Heat the oil in a frying pan and fry the bread cubes, garlic and thyme. Add 15g of the butter and fry until the cubes are golden and crisp. Set the bread cubes aside.\n2. Melt 30g butter in a saucepan and stir in the flour, cook out the paste for a minute or so. Slowly whisk in the milk and then add most of the cheese. Add the mustard and lemon juice, then season with salt and pepper.\n3. Poach the eggs by filling a small pan just over one third full with cold water and bring it to the boil. Crack the eggs one at a time into a small bowl and gently tip into the simmering water. Lightly poach for 2–3 minutes. Remove with a slotted spoon and drain on kitchen towels.\n4. Preheat the grill to high. Heat the remaining butter in a frying pan, add the spinach and cook until wilted. Season with salt and pepper and grate over some nutmeg. Pile the spinach into a baking dish, top with the egg and spoon over the cheese sauce.\n5. Sprinkle over the rest of the cheese and cook under the grill to melt the cheese. Add the fried bread cubes.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

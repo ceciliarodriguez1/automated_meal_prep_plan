@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 406,
+  "name": "Sorta Salmon Niçoise",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": 18,
+  "total_minutes": null,
+  "ingredients": "2 x 120 g salmon fillets , skin on, scaled, pin-boned, from sustainable sources\n300 g green beans\n2 large free-range eggs\n8 black olives , (stone in)\n2 heaped tbsp Greek yoghurt",
+  "recipe": "1. Place the salmon skin side down in a colander over a pan of boiling salted water, covered, to steam for 8 minutes. Line up the beans, trim off just the stalk end, then boil in the water under the salmon for 6 minutes, or until just cooked but not squeaky. Gently lower in the eggs to cook for exactly 5½ minutes, alongside. Meanwhile, squash the olives and remove the stones, then finely chop the flesh. Mix half of the olives through the yoghurt with a splash of red wine vinegar, taste and season to perfection with sea salt and black pepper.\n2. Remove the salmon to a board, then drain the eggs and beans in the colander. Toss the beans in the dressing and divide between your plates. Refresh the eggs under cold water until cool enough to handle, then peel and cut into quarters. Flake over the salmon, discarding the skin, arrange the eggs on top and dot over the remaining chopped olives. Finish with 1 teaspoon of extra virgin olive oil and a good pinch of pepper, from a height.",
+  "nutrition": {
+    "kcal": 398,
+    "fat_g": 24.7,
+    "saturated_fat_g": 6,
+    "carbs_g": 6.5,
+    "sugar_g": 5.2,
+    "fibre_g": 3.3,
+    "protein_g": 38.3,
+    "salt_g": 0.7
+  },
+  "active": true
+}

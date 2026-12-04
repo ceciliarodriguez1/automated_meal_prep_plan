@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 213,
+  "name": "Jungle Curry",
+  "tags": [
+    "curry"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "5 tbsp vegetable or corn oil\n5 cloves\n2.5cm piece cinnamon stick, broken in half\n2 black cardamom pods\n½ tsp black peppercorns\n1 tsp cumin seeds\n1 bay leaf\n4 onions, finely chopped\n1 tbsp chopped garlic\nwhole chicken (1.2kg–1.5kg), skinned and cut into 8 pieces on the bone\n½ tbsp ginger paste\n½ tbsp garlic paste\n2 tsp salt\n1 tsp ground turmeric\n1½ tsp red chilli powder\n1 tsp red chilli flakes\n1 tsp ground cumin\n1 tsp ground coriander\n4 tomatoes, chopped\n2 green chillies, chopped\n¼ tsp garam masala\n½ tsp dried fenugreek leaves, crushed\n½ lemon, juice only\n2 tbsp fresh coriander, chopped\nrice or parathas, to serve",
+  "recipe": "1. Heat the oil in a large, heavy-based pan, add the whole spices and bay leaf and fry. Once the spices change colour and become fragrent, add the onions and garlic and fry until golden-brown.\n2. Add the chicken pieces and stir-fry for 6–8 minutes over a high heat, or until browned at the edges.\n3. Add the ginger and garlic paste, salt, turmeric, chilli powder, chilli flakes, cumin and coriander and cook, stirring, over a high heat for 2–4 minutes. Add the tomatoes and cook for 8–10 minutes, stirring constantly to ensure that the spices do not stick to the bottom of the pan.\n4. Once the oil starts to separate out from the masala around the edges of the pan, add the green chillies. Reduce the heat and cook, stirring frequently, until the liquid comes to the boil again.\n5. Add 500ml of water, bring to the boil, and then simmer over a low heat for 10 minutes or until the chicken is fully cooked. Add the garam masala, dried fenugreek and lemon juice.\n6. Just before serving sprinkle over the chopped coriander and serve with rice or parathas.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

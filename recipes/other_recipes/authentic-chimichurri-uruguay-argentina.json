@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 14,
+  "name": "Authentic Chimichurri (Uruguay & Argentina)",
+  "tags": [],
+  "category": "Sauces",
+  "serves": null,
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "total_minutes": 20,
+  "ingredients": "120 ml olive oil\n2 tbsp red wine vinegar\n120 ml finely chopped parsley\n3-4 cloves garlic , finely chopped or minced\n2 small red chilies , or 1 red chili, deseeded and finely chopped (about 1 tbsp finely chopped chili)\n3/4 tsp dried oregano\n1 level tsp coarse salt\npepper , to taste (about 1/2 tsp)",
+  "recipe": "1. Mix all ingredients together in a bowl. Allow to sit for 5-10 minutes to release all of the flavours into the oil before using. Ideally, let it sit for more than 2 hours, if time allows.\n2. Chimichurri can be prepared earlier than needed, and refrigerated for 24 hours, if needed.\n3. Use to baste meats (chicken or steaks) while grilling or barbecuing. We don't use it as a marinade, but choose to baste our meats with chimichurri instead. However, you can use it as a marinade if you wish. Also, add a couple of tablespoons over your steak to serve.",
+  "nutrition": {
+    "kcal": 128,
+    "fat_g": 13,
+    "saturated_fat_g": 1,
+    "carbs_g": 1,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

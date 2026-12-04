@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 178,
+  "name": "Gochujang Chicken Burgers",
+  "tags": [
+    "chicken",
+    "burger"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": null,
+  "cook_minutes": 31,
+  "total_minutes": null,
+  "ingredients": "2 large skinless boneless chicken thighs\n2 tbsp plain flour\n1 free-range egg\n2 tbsp gochujang paste\n75g stale white bread\nolive oil\n2 burger buns\n320g crunchy veg, such as red cabbage, carrots, onions, radishes\n1 fresh green chilli\n1 tbsp toasted sesame seeds\nred wine vinegar\nextra virgin olive oil\n2 tbsp Greek yoghurt",
+  "recipe": "1. One at a time, bash and flatten the chicken thighs between two sheets of greaseproof paper to 1cm thick, then dust all over with the flour.\n2. Beat the egg with 1 tablespoon of gochujang in a shallow bowl, then season with sea salt and black pepper. In a food processor, blitz the bread with 1 tablespoon of olive oil into fine crumbs, then spread across a plate.\n3. Preheat the air fryer for 2 minutes to 200°C. Dip the floured chicken into the egg mixture, letting any excess drip off, then coat in the breadcrumbs, spending a bit of time really patting them on.\n4. Evenly space the chicken in the air-fryer drawer and cook for 16 minutes, or until golden and cooked through, turning halfway and adding the buns cut side up for the last 2 minutes.\n5. Prep your veg, then finely shred or grate them to make a quick slaw – I use a speed-peeler to create a super-fine, crunchy texture. Finely slice and add the chilli, along with the sesame seeds, 2 tablespoons of red wine vinegar and 1 tablespoon of extra virgin olive oil, mix well, and season to perfection.\n6. Mix the remaining gochujang into the yoghurt and divide between the buns.\n7. Halve the chicken pieces and pile up with the slaw, put the bun lids on, squash together, and enjoy! serve any extra slaw on the side.",
+  "nutrition": {
+    "kcal": 665,
+    "fat_g": 22,
+    "saturated_fat_g": 5,
+    "carbs_g": 83.7,
+    "sugar_g": 20.3,
+    "fibre_g": 8.5,
+    "protein_g": 33.6,
+    "salt_g": 2.6
+  },
+  "active": true
+}

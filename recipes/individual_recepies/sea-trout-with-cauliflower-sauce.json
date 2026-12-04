@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 388,
+  "name": "Sea Trout with Cauliflower Sauce",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the sea trout:\n300–400ml vegetable oil\n2 sea trout fillets (about 80g each)\nsalt and freshly ground black pepper\nFor the sauce:\n1 cauliflower, leaves removed and chopped\n200ml full-fat milk\n200ml double cream\npinch salt\nFor the cauliflower:\n1 tbsp vegetable oil\n30g unsalted butter\n1 garlic clove, chopped\n½ head cauliflower, chopped\n100g capers, chopped\n½ bunch fresh flatleaf parsley, finely chopped\n1 bunch fresh chives, snipped\n1 lemon, peeled, split into segments and chopped\n2 tbsp trout roe or salmon roe, to serve\ndill, to garnish",
+  "recipe": "1. To make the sea trout, preheat the oven to 55C/45C Fan. Pour the oil into a roasting tin and preheat for 10 minutes.\n2. Season the trout with salt and pepper and place in the roasting tin, then confit in the oven for 30 minutes, turning half way.\n3. Meanwhile, to make the sauce, place the cauliflower, milk, cream and salt in a large saucepan. Cover with a lid or cartouche and cook for 10–15 minutes. Place the mixture in a blender or food processor and blend until smooth.\n4. To make the cauliflower, heat a frying pan over medium-high heat, add the oil and butter and once frothing add the garlic and cauliflower and fry until crispy. Remove from the oil with a slotted spoon and transfer to a plate with kitchen paper.\n5. In a large bowl mix the pan fried cauliflower, capers, parsley, chives and lemon together.\n6. Serve the sauce on a plate topped with the trout, pile on the cauliflower mixture and finish with the roe and dill.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

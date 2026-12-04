@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="760" height="236" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">How a plan is made</title>
+<desc id="d">Memory goes to Claude, which writes ten meals. The code checks each meal. A fault goes back to Claude one time. The solver sets the grams if it is on. You read the draft. Your feedback goes back to Claude for the ticked meals only. An accepted plan goes to the history, and the next plan learns from it.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="236" fill="#ffffff"/>
+<rect x="10" y="70" width="105" height="64" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="62.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Memory</text>
+<text x="62.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">people, rules,</text>
+<text x="62.5" y="124" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">recipes, stars</text>
+<rect x="137" y="70" width="105" height="64" rx="8" fill="#9fd8cb" stroke="#6c938a" stroke-width="1.5"/>
+<text x="189.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Claude</text>
+<text x="189.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">writes</text>
+<text x="189.5" y="124" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">10 meals</text>
+<rect x="264" y="70" width="105" height="64" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="316.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Checks</text>
+<text x="316.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">the code tests</text>
+<text x="316.5" y="124" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">each meal</text>
+<rect x="391" y="70" width="105" height="64" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="443.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Solver</text>
+<text x="443.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">sets the grams</text>
+<text x="443.5" y="124" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">if it is on</text>
+<rect x="518" y="70" width="105" height="64" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="570.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">Draft plan</text>
+<text x="570.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">you read it</text>
+<rect x="645" y="70" width="105" height="64" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="697.5" y="92" font-size="14" font-weight="700" fill="#2d3319" text-anchor="middle">History</text>
+<text x="697.5" y="109" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">after you</text>
+<text x="697.5" y="124" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">accept</text>
+<polyline points="115,102 135,102" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="242,102 262,102" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="369,102 389,102" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="496,102 516,102" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="623,102 643,102" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<polyline points="316.5,70 316.5,36 203.5,36 203.5,68" fill="none" stroke="#517664" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<text x="260.0" y="27" font-size="12" font-weight="600" fill="#517664" text-anchor="middle">a fault: back to Claude, 1 time only</text>
+<polyline points="570.5,134 570.5,172 189.5,172 189.5,136" fill="none" stroke="#2d3319" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="380.0" y="164" font-size="12" font-weight="600" fill="#2d3319" text-anchor="middle">your feedback: Claude changes only the meals that you ticked</text>
+<polyline points="697.5,134 697.5,204 62.5,204 62.5,136" fill="none" stroke="#2d3319" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a1)"/>
+<text x="380.0" y="222" font-size="12" font-weight="600" fill="#2d3319" text-anchor="middle">the next plan learns from the accepted plans and their stars</text>
+</svg>

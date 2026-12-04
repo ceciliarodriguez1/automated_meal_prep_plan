@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 228,
+  "name": "Lamb with Asparagus and Prosciutto",
+  "tags": [
+    "lamb"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the lamb:\n1 x 8-bone rack of spring lamb, bones removed and reserved\n1 tsp chopped fresh thyme\n1 tbsp Dijon mustard\n1 garlic clove, minced\nsalt and freshly ground black pepper\ndrizzle olive oil\nFor the asparagus and prosciutto\n50g unsalted butter\n1 bunch British asparagus, trimmed and sliced into small rounds\n2 Little Gem lettuces, leaves separated and chopped\n50ml vegetable stock\n6 slices prosciutto, roughly chopped\n1 tbsp finely chopped fresh mint\n1 tbsp finely chopped fresh parsley\n1 lemon, juice only",
+  "recipe": "1. To make the lamb, preheat the oven to 200C/180C Fan/Gas 6. Mix the thyme, mustard and garlic together in a small bowl. Brush the inside of the meat with the mustard mixture and roll up the lamb. Tie the lamb all the way along with kitchen string to secure. Season well with salt and pepper.\n2. Place a frying pan over a high heat and fry the lamb until browned all over. Transfer the lamb to sit on the removed bones in a roasting tin and roast in the oven for around 12–15 minutes. Leave to rest before slicing.\n3. To make the asparagus and prosciutto, heat the butter in a large frying pan and fry the asparagus briefly before adding the lettuce. Add the stock and bring to a simmer. Add the prosciutto and finally add the herbs and a squeeze of lemon. Serve with the sliced lamb.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

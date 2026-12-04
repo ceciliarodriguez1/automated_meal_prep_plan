@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 573" width="760" height="573" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The text styles</title>
+<desc id="d">Each text role of the site, drawn in its font, weight and size.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker></defs>
+<rect width="760" height="573" fill="#ffffff"/>
+<text x="16" y="46.2" font-size="32" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Week of 16 November</text>
+<text x="744" y="33.0" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Page title</text>
+<text x="744" y="48.0" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">serif 600 · 32 / 38</text>
+<line x1="16" y1="66" x2="744" y2="66" stroke="#c3e6f1"/>
+<text x="16" y="98.0" font-size="20" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Chicken and rice</text>
+<text x="744" y="89.0" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Recipe name, monogram</text>
+<text x="744" y="104.0" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">serif 600 · 20 / 28</text>
+<line x1="16" y1="116" x2="744" y2="116" stroke="#c3e6f1"/>
+<text x="16" y="145.45" font-size="17" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Monday</text>
+<text x="744" y="137.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Day name</text>
+<text x="744" y="152.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">serif 600 · 17 / 24</text>
+<line x1="16" y1="163" x2="744" y2="163" stroke="#c3e6f1"/>
+<text x="16" y="195.0" font-size="20" font-weight="600" fill="#03045e" text-anchor="start">This week's plan</text>
+<text x="744" y="186.0" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Section title</text>
+<text x="744" y="201.0" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 600 · 20 / 28</text>
+<line x1="16" y1="213" x2="744" y2="213" stroke="#c3e6f1"/>
+<text x="16" y="242.45" font-size="17" font-weight="600" fill="#03045e" text-anchor="start">Want something different?</text>
+<text x="744" y="234.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Sub-heading, product name</text>
+<text x="744" y="249.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 600 · 17 / 24</text>
+<line x1="16" y1="260" x2="744" y2="260" stroke="#c3e6f1"/>
+<text x="16" y="289.45" font-size="17" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<text x="744" y="281.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Meal text</text>
+<text x="744" y="296.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 400 · 17 / 24</text>
+<line x1="16" y1="307" x2="744" y2="307" stroke="#c3e6f1"/>
+<text x="16" y="334.75" font-size="15" font-weight="400" fill="#03045e" text-anchor="start">Notes and typed text</text>
+<text x="744" y="327.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Body</text>
+<text x="744" y="342.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 400 · 15 / 22</text>
+<line x1="16" y1="352" x2="744" y2="352" stroke="#c3e6f1"/>
+<text x="16" y="379.75" font-size="15" font-weight="600" fill="#03045e" text-anchor="start">Change meals</text>
+<text x="744" y="372.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Button, field label, link</text>
+<text x="744" y="387.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 600 · 15 / 22</text>
+<line x1="16" y1="397" x2="744" y2="397" stroke="#c3e6f1"/>
+<text x="16" y="424.75" font-size="15" font-weight="400" fill="#35607f" text-anchor="start">One line under a section title</text>
+<text x="744" y="417.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Help text</text>
+<text x="744" y="432.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 400 · 15 / 22 · Ink 2</text>
+<line x1="16" y1="442" x2="744" y2="442" stroke="#c3e6f1"/>
+<text x="16" y="468.05" font-size="13" font-weight="600" fill="#35607f" text-anchor="start">Lunch</text>
+<text x="744" y="461.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Column header, label</text>
+<text x="744" y="476.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 600 · 13 / 18</text>
+<line x1="16" y1="485" x2="744" y2="485" stroke="#c3e6f1"/>
+<text x="16" y="511.05" font-size="13" font-weight="400" fill="#35607f" text-anchor="start">One line under a field</text>
+<text x="744" y="504.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Caption</text>
+<text x="744" y="519.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 400 · 13 / 18 · Ink 2</text>
+<line x1="16" y1="528" x2="744" y2="528" stroke="#c3e6f1"/>
+<text x="16" y="552.35" font-size="11" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<text x="744" y="546.5" font-size="12" font-weight="700" fill="#03045e" text-anchor="end">Small: the Move button only</text>
+<text x="744" y="561.5" font-size="11" font-weight="400" fill="#35607f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sans 600 · 11 / 14</text>
+<line x1="16" y1="569" x2="744" y2="569" stroke="#c3e6f1"/>
+</svg>

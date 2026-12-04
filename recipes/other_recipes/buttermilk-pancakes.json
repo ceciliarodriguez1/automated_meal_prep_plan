@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 66,
+  "name": "Buttermilk Pancakes",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 12,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "125g plain white flour\n40g caster sugar\n1 tsp salt\n1 tsp bicarbonate of soda\n300ml buttermilk\n50g butter, melted\n1 egg, beaten\nrapeseed oil",
+  "recipe": "1. Mix the flour, sugar, salt and bicarbonate of soda together in a large bowl and make a well in the centre.\n2. Mix the buttermilk, butter and egg together. Add about half the wet ingredients to the dry ingredients and give the mixture a quick whisk, but not too much.\n3. Gently stir in the rest of the wet ingredients. The mixture should be quite thick and a little lumpy.\n4. Leave it to rest at room temperature for 5–10 minutes before cooking.\n5. When ready to cook the pancakes, heat a little oil in a non-stick frying pan over a low heat.\n6. Working in batches, depending on the size of your pan, add spoonfuls of the pancake mix and fry for 1 ½ –2 minutes on each side until bubbly on the surface and golden brown.\n7. You should get 12–16 pancakes. Transfer them to a low oven to keep warm while you cook the rest of the batter.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

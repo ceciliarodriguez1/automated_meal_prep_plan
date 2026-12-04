@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 249,
+  "name": "Manchego Fondue in Deep-Fried Potato Skins",
+  "tags": [],
+  "category": "Starters",
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 120,
+  "total_minutes": 150,
+  "ingredients": "2 baking potatoes\n300g manchego, grated\n1 garlic clove, finely chopped\n200ml double cream\n100ml amontillado sherry\nvegetable oil, for deep-frying\n1 tbsp fresh flatleaf parsley leaves\nsalt and freshly ground black pepper\nTo serve:\n2 spring onions, chopped\n6 green olives, stones removed and chopped\n2 pickled onions, quartered and petals separated\npinch hot smoked paprika",
+  "recipe": "1. Preheat the oven to 200C/180C Fan/Gas 6. Bake the potatoes for 1 hour or until cooked, crispy and soft inside. Leave to cool slightly then cut the potatoes in half, scoop out the flesh and place in a bowl. Set aside the skins. Mash the flesh until smooth.\n2. Melt the cheese in a saucepan with the garlic, cream and sherry over a medium heat and then gradually stir in enough of the mashed potato to make a thick sauce. You might not need it all. Season with salt and pepper.\n3. Meanwhile, preheat a deep fat fryer to 180C. Deep-fry the potato skins for 2–3 minutes until crisp. Transfer to kitchen paper to drain. Place the parsley leaves into the fryer and cook for 1 minute or until crispy, then transfer to kitchen paper to drain.\n4. Spoon the cheese fondue into the crispy skins and top with the spring onions. Toss the green olives and pickled onions together with the crispy parsley leaves and the paprika and serve alongside the potato skins.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

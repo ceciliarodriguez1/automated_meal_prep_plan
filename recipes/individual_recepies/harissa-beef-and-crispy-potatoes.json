@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 191,
+  "name": "Harissa Beef and Crispy Potatoes",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 25,
+  "cook_minutes": 30,
+  "total_minutes": 55,
+  "ingredients": "Olive oil for frying\n600g potatoes, cut into rough chunks\n2 red onions, cut into wedges\n400g British lean beef mince\n400g tin chopped tomatoes\n4 tsp harissa paste\n100g feta, crumbled\n2 tbsp chopped fresh mixed parsley, mint and coriander",
+  "recipe": "1. Heat the oven to 200°C/180°C fan/gas 6. Put 2 tbsp oil in a medium shallow roasting tin and put in the oven to heat up. Add the potatoes and onions to the tin, then roast for 30 minutes or until golden, turning occasionally.\n2. Meanwhile, heat another 1 tbsp oil in a large saucepan and brown the mince over a medium heat, then add the chopped tomatoes and 150ml cold water. Bring up to the boil, then reduce to a simmer. Stir in the harissa, season, then simmer gently for 20 minutes.\n3. Heat the grill to medium, spoon the beef mixture over the potatoes, sprinkle over the feta, then grill for 5 minutes. Sprinkle with the fresh herbs to serve",
+  "nutrition": {
+    "kcal": 427,
+    "fat_g": 5.8,
+    "saturated_fat_g": 6.3,
+    "carbs_g": 38.2,
+    "sugar_g": 10.1,
+    "fibre_g": 6.1,
+    "protein_g": 29.7,
+    "salt_g": 1
+  },
+  "active": true
+}

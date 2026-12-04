@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 284,
+  "name": "No-Bake Chocolate Cheesecake",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 12,
+  "prep_minutes": 30,
+  "cook_minutes": null,
+  "total_minutes": 30,
+  "ingredients": "130g butter, melted, plus extra for the tin\n300g chocolate digestive biscuits\n150g milk chocolate\n150g dark chocolate\n250g mascarpone\n300g cream cheese (don’t use a low-fat variety)\n50g icing sugar\n25g malted milk drink powder\n25g hot chocolate powder\n1 tsp vanilla extract\n300ml double cream\n150g chocolate coated malt balls (100g chopped, 50g whole), plus a handful to decorate\n100g chocolate buttons, roughly chopped",
+  "recipe": "1. Butter and line a 23cm springform cake tin. Blitz the biscuits in a food processor to form fine crumbs, then add the butter and blitz again. Tip the biscuit mixture into the tin and press down firmly with the back of a spoon. Chill in the fridge while you make the filling.\n2. In separate bowls, melt the milk and dark chocolate over pans of gently simmering water. Alternatively, melt in the microwave in 30-second bursts, stirring between each interval until melted. Set aside to cool.\n3. Use a hand whisk to mix the mascarpone, cream cheese, icing sugar, malted milk drink powder, hot chocolate powder and vanilla extract until smooth. In a separate bowl, whisk the cream, then fold into the mascarpone mixture. Add half the mixture to each of the chocolate bowls, stirring until well combined. Stir half the chopped chocolate malt balls, whole malt balls and buttons into the milk chocolate mixture; stir the rest into the dark chocolate mixture.\n4. Spoon the dark chocolate mixture onto the biscuit base. Top with the milk chocolate mixture and smooth over the top. Chill overnight. Decorate with chocolate malt balls before serving.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

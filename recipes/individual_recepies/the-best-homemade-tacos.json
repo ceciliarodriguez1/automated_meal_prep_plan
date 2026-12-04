@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 452,
+  "name": "The Best Homemade Tacos",
+  "tags": [
+    "beef",
+    "mexican"
+  ],
+  "category": null,
+  "serves": 12,
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "total_minutes": 20,
+  "ingredients": "450 g 90% to 93% lean ground beef\n1 tbsp chili powder\n1 tsp ground cumin\n3/4 tsp salt\n1/2 tsp dried oregano\n1/2 tsp garlic powder\n1/4 tsp ground black pepper\n120 ml tomato sauce\n60 ml water\n12 taco shells - either hard shells or small 15 cm soft flour tortillas will work\nOptional Taco Toppings: shredded cheese shredded lettuce, chopped tomatoes, diced red onion, taco sauce, sour cream, guacamole, etc.",
+  "recipe": "1. Add the beef to a large skillet over medium-high heat. Break the meat apart with a wooden spoon. Add the chili powder, cumin, salt, oregano, garlic powder, and pepper to the meat. Stir well. Cook until the meat is cooked through, about 6-8 minutes, stirring occasionally.\n2. Reduce the heat to medium. Add the tomato sauce and water. Stir to combine. Cook, stirring occasionally, for 7-8 minutes, until some of the liquid evaporates but the meat mixture is still a little saucy. Remove from the heat.\n3. Warm the taco shells according to their package directions.\n4. Fill the taco shells with 2 heaping tablespoons of taco meat. Top with desired taco toppings: shredded cheese, shredded lettuce, chopped tomatoes, diced red onion, taco sauce, sour cream, guacamole, etc.",
+  "nutrition": {
+    "kcal": 129,
+    "fat_g": 6,
+    "saturated_fat_g": 2,
+    "carbs_g": 9,
+    "sugar_g": 1,
+    "fibre_g": 1,
+    "protein_g": 9,
+    "salt_g": null
+  },
+  "active": true
+}

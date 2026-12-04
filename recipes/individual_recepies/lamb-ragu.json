@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 222,
+  "name": "Lamb Ragu",
+  "tags": [
+    "lamb"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "½ lamb shoulder (around 1kg), cut into 3 large pieces\n1 onion, chopped\n3 celery sticks, chopped\n1 carrot, peeled and chopped\n4 anchovy fillets\n1 tbsp tomato purée\n400g tin chopped tomatoes\n250ml Italian red wine\n1 rosemary sprig\n2 bay leaves\n6 garlic cloves\nfew Parmesan rinds\n500ml lamb stock\nsalt and freshly ground black pepper\nTo serve:\n100g Parmesan, grated\n400g pappardelle, cooked as per packet instructions",
+  "recipe": "1. Preheat the oven to 180C/160C Fan/Gas 4.\n2. Season the lamb well with salt and pepper. Place a lidded casserole dish with the oil over a medium-high and, once hot, add the lamb pieces. Cook for 10 minutes, colouring the lamb on all sides, then remove and set aside.\n3. Add the onion, celery and carrot to the same dish. Fry until coloured, then add the anchovies, tomato purée and chopped tomatoes. Cook out before adding the wine. Reduce by half, add the rosemary and bay leaves, then return the lamb to the dish. Barely cover with the stock, put a lid on and transfer to the oven. Cook for 3–4 hours until the lamb is tender.\n4. Reduce the sauce if necessary to a coating consistency. Pull the lamb apart and serve with pappardelle and Parmesan.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

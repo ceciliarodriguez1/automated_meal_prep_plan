@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 145,
+  "name": "Dean's Sweet Chilli Chicken",
+  "tags": [
+    "chicken"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 8,
+  "total_minutes": 18,
+  "ingredients": "2 chicken breasts, thinly sliced\n1 red pepper, deseeded and sliced\n1 green pepper, deseeded and sliced\n1 red chilli, deseeded and finely diced\n1 red onion, sliced\n3 cloves garlic, crushed\n1 thumb-sized piece fresh ginger, grated\n30ml cider vinegar\n1 tbsp honey\n1 tbsp tomato puree\n200ml vegetable stock\n1 tsp corn flour\n2 tbsp water\n150g fresh pineapple, diced into bite sized pieces\n1 tbsp soy sauce\n5 spring onions, sliced",
+  "recipe": "1. Fry the chicken in a hot pan with some oil for 2-3 minutes, stir in the peppers, onion, garlic, ginger and chilli then continue cooking for another 1-2 minutes\n2. Add the tomato puree and cook for 30 seconds then pour in the vinegar, honey and stock and give a good stir. Dissolve the corn flour in the water and add to the pan, stir until thickened. Add the pineapple and cook for a further minute. Season with soy sauce.\n3. Garnish with the spring onions and serve with the rice",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

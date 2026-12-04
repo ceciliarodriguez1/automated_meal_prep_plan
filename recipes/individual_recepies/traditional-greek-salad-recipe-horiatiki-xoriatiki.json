@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 463,
+  "name": "Traditional Greek Salad Recipe (Horiatiki / Xoriatiki)",
+  "tags": [
+    "salad"
+  ],
+  "category": null,
+  "serves": 6,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "total_minutes": 30,
+  "ingredients": "3 tomatoes, cut into wedges\n1 medium red onion, sliced into rings\n1 cucumber, sliced into thick half-moons\n1 green pepper, sliced\n16 black or green olives\n200g block feta cheese\n1 tbsp red wine vinegar\n60 ml extra virgin olive oil\n1 tsp dried oregano\nsea salt",
+  "recipe": "1. As said before, the secret to make a delicious Greek salad is in the ingredients: juicy tomatoes, crisp cucumber, creamy feta cheese, good quality extra virgin olive oil and some tangy black olives will really make a difference.\n2. To make this Greek salad recipe (Horiatiki), start by preparing your vegetables. Wash thoroughly and strain the vegetables. Cut the tomatoes into wedges, slice the onion into thin rings, cut the cucumber in thick slices and place everything in a large bowl. Don’t forget to add the olives as well.\n3. Season with salt and pour over the extra virgin olive oil and vinegar. Toss everything together, so that the flavours mix. Be careful not to add too much salt, as the feta cheese and the olives are salty enough.\n4. Greek salad (Horiatiki) is always served with feta cheese on top, a drizzle of olive oil and dried oregano. Enjoy your delicious Greek salad as a side dish or as a light summer meal with lots of crusty bread aside!",
+  "nutrition": {
+    "kcal": 206,
+    "fat_g": 17.6,
+    "saturated_fat_g": 6.5,
+    "carbs_g": 8.2,
+    "sugar_g": 4.8,
+    "fibre_g": 1.9,
+    "protein_g": 6,
+    "salt_g": null
+  },
+  "active": true
+}

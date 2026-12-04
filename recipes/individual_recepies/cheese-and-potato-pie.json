@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 77,
+  "name": "Cheese and Potato Pie",
+  "tags": [
+    "pie"
+  ],
+  "category": null,
+  "serves": 6,
+  "prep_minutes": 30,
+  "cook_minutes": 120,
+  "total_minutes": 150,
+  "ingredients": "2 tbsp olive oil\n25g unsalted butter\n8 rashers smoked streaky bacon, chopped\n1 garlic clove, finely chopped\n3 large leeks, sliced\n1 tbsp plain flour\n1 potatoe, peeled and diced\n100ml full-fat milk\n100ml double cream\n100g strong cheddar cheese, grated\n150g red leicester cheese, grated\nsalt and freshly ground black pepper\nFor the topping:\n1 rosemary sprig, leaves only, chopped\n1 garlic clove, finely chopped\n50ml olive oil\n50g butter, melted\n4–5 potatoes peeled and thinly sliced, soaked in a bowl of water for at least an hour\nsalt and freshly ground black pepper\nTo serve:\n120g Parmesan cheese, grated\ngreen salad leaves",
+  "recipe": "1. Heat the olive oil in a pan, add the butter and once melted, tip in the bacon, garlic and the leeks. Cook gently for about 30 minutes, or until soft and very lightly caramelised in the oil and butter. Add the flour, cook until a biscuit-like aroma is released, then add the diced potatoe, milk and cream. Stir in the two types of cheese. Taste and season with salt and pepper. Transfer into a 23cm pie dish.\n2. To make the topping, toss the rosemary, garlic, oil and melted butter together in a large bowl. Season with salt and pepper. Drain the potatoes and then add them to the butter mixture and mix well to coat.\n3. To assemble the pie, preheat the oven to 200C/180C Fan/Gas 6.\n4. Layer the potatoes in a fan shape side by side on top of the cheese filling, until the top is covered.\n5. Bake for 40 minutes – if the top starts to looks too dark, cover with foil for the remaining cooking time.\n6. To serve, sprinkle with Parmesan and serve in slices with the salad leaves.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

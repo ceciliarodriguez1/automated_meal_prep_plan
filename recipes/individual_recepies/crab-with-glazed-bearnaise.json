@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 132,
+  "name": "Crab with Glazed Béarnaise",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "total_minutes": 40,
+  "ingredients": "For the crab:\n250g freshly picked white crabmeat\n1 lime, juice only\n½ tbsp finely chopped fresh tarragon\n½ tbsp finely chopped fresh parsley\n½ tbsp finely chopped fresh chives\nsalt and freshly ground black pepper\nFor the fennel, carrot and tarragon\n4 baby carrots, peeled into ribbons\n½ fennel bulb, core only, finely shaved\n1 sprig tarragon, finely chopped\n1 tsp fennel seeds, toasted and crushed\n1 tsp coriander seeds, toasted and crushed\n20ml cider vinegar\n2 tbsp olive oil\nFor the béarnaise glaze\n150g unsalted butter, melted\n3 free-range egg yolks\nsqueeze lemon juice\n100ml double cream, whipped\nsalt and white pepper\npinch cayenne pepper",
+  "recipe": "1. To make the crab, place the crabmeat, lime juice, herbs and pepper in a bowl and mix well.\n2. To make the fennel, carrot and tarragon, toss the carrot and fennel together and dress with the tarragon, fennel seeds, coriander seeds, vinegar and oil.\n3. To make the béarnaise glaze, preheat a grill to medium. Place the egg yolks in a small food processor and slowly pour the melted butter in, while mixing, until thick. Add a generous squeeze of lemon juice, and season with salt and white pepper. Transfer to a bowl and stir in the whipped cream.\n4. Take a spoonful of the sauce and swirl it around a plate, then place under the grill to glaze. Repeat with another plate.\n5. To serve, pile the crabmeat into the middle of each of the glazed plates, top with the salad and serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

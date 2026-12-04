@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 584" width="760" height="584" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Guidance page</title>
+<desc id="d">A table of nine plates. The columns are the exercise levels Little, Moderate and A lot. The rows are the goals Maintain, Lose gently and Lose steadily. Each plate shows the share of vegetables or salad, protein and starchy carbohydrate. Protein is always 25%.</desc>
+<rect width="760" height="584" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="582.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="465.4" y="10.0" width="87.9" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="582.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Guidance</text>
+<rect x="24.0" y="98.0" width="712.0" height="464.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="272.0" y="128.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">Little</text>
+<text x="272.0" y="144.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="middle">under 2½ hours</text>
+<text x="436.0" y="128.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">Moderate</text>
+<text x="436.0" y="144.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="middle">2½ to 5 hours</text>
+<text x="600.0" y="128.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="middle">A lot</text>
+<text x="600.0" y="144.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="middle">over 5 hours</text>
+<line x1="44" y1="154" x2="716" y2="154" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="215.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Maintain</text>
+<path d="M272,210 L272.00,170.00 A40,40 0 1 1 259.64,248.04 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="296.7" y="217.7" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">55%</text>
+<path d="M272,210 L259.64,248.04 A40,40 0 0 1 233.96,197.64 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="249.7" y="225.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M272,210 L233.96,197.64 A40,40 0 0 1 272.00,170.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="257.3" y="193.6" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">20%</text>
+<path d="M436,210 L436.00,170.00 A40,40 0 0 1 436.00,250.00 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="461.0" y="213.8" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">50%</text>
+<path d="M436,210 L436.00,250.00 A40,40 0 0 1 396.00,210.00 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="418.3" y="231.5" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M436,210 L396.00,210.00 A40,40 0 0 1 436.00,170.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="418.3" y="196.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M600,210 L600.00,170.00 A40,40 0 0 1 612.36,248.04 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="624.7" y="209.9" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">45%</text>
+<path d="M600,210 L612.36,248.04 A40,40 0 0 1 561.96,222.36 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="588.7" y="236.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M600,210 L561.96,222.36 A40,40 0 0 1 600.00,170.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="579.8" y="199.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">30%</text>
+<line x1="44" y1="270" x2="716" y2="270" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="331.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Lose gently</text>
+<path d="M272,326 L272.00,286.00 A40,40 0 1 1 248.49,358.36 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="295.8" y="337.5" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">60%</text>
+<path d="M272,326 L248.49,358.36 A40,40 0 0 1 239.64,302.49 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="247.3" y="333.7" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M272,326 L239.64,302.49 A40,40 0 0 1 272.00,286.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="260.7" y="307.5" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">15%</text>
+<path d="M436,326 L436.00,286.00 A40,40 0 1 1 423.64,364.04 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="460.7" y="333.7" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">55%</text>
+<path d="M436,326 L423.64,364.04 A40,40 0 0 1 397.96,313.64 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="413.7" y="341.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M436,326 L397.96,313.64 A40,40 0 0 1 436.00,286.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="421.3" y="309.6" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">20%</text>
+<path d="M600,326 L600.00,286.00 A40,40 0 0 1 612.36,364.04 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="624.7" y="325.9" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">45%</text>
+<path d="M600,326 L612.36,364.04 A40,40 0 0 1 561.96,338.36 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="588.7" y="352.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M600,326 L561.96,338.36 A40,40 0 0 1 600.00,286.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="579.8" y="315.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">30%</text>
+<line x1="44" y1="386" x2="716" y2="386" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="447.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Lose steadily</text>
+<path d="M272,442 L272.00,402.00 A40,40 0 1 1 248.49,474.36 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="295.8" y="453.5" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">60%</text>
+<path d="M272,442 L248.49,474.36 A40,40 0 0 1 239.64,418.49 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="247.3" y="449.7" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M272,442 L239.64,418.49 A40,40 0 0 1 272.00,402.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="260.7" y="423.5" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">15%</text>
+<path d="M436,442 L436.00,402.00 A40,40 0 1 1 412.49,474.36 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="459.8" y="453.5" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">60%</text>
+<path d="M436,442 L412.49,474.36 A40,40 0 0 1 403.64,418.49 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="411.3" y="449.7" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M436,442 L403.64,418.49 A40,40 0 0 1 436.00,402.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="424.7" y="423.5" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">15%</text>
+<path d="M600,442 L600.00,402.00 A40,40 0 0 1 612.36,480.04 Z" fill="#023e8a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="624.7" y="441.9" font-size="10.5" font-weight="600" fill="#ffffff" text-anchor="middle">45%</text>
+<path d="M600,442 L612.36,480.04 A40,40 0 0 1 561.96,454.36 Z" fill="#00b4d8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="588.7" y="468.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">25%</text>
+<path d="M600,442 L561.96,454.36 A40,40 0 0 1 600.00,402.00 Z" fill="#caf0f8" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="579.8" y="431.1" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">30%</text>
+<text x="600.0" y="496.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="middle">Planned as Lose gently</text>
+<circle cx="676" cy="492" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="676.0" y="495.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<line x1="44" y1="506" x2="716" y2="506" stroke="#c3e6f1" stroke-width="1"/>
+<rect x="44.0" y="514.0" width="12.0" height="12.0" rx="3.5" fill="#023e8a" stroke="none" stroke-width="1.2"/>
+<text x="62.0" y="524.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Vegetables or salad</text>
+<rect x="192.7" y="514.0" width="12.0" height="12.0" rx="3.5" fill="#00b4d8" stroke="none" stroke-width="1.2"/>
+<text x="210.7" y="524.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Protein</text>
+<rect x="272.8" y="514.0" width="12.0" height="12.0" rx="3.5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="290.8" y="524.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Starchy carbohydrate</text>
+<text x="44.0" y="544.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Approximate shares of the plate. The planner is told these in words, not numbers.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 274" width="760" height="274" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">What the planner is told</title>
+<desc id="d">Every meal is a plate with about half vegetables, a quarter protein and a quarter starchy carbohydrate. The weight goal has three levels: maintain, lose gently and lose steadily. Exercise has three levels: little, moderate and a lot. Lose steadily with a lot of exercise is planned as lose gently.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#03045e"/></marker><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0077b6"/></marker><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14665a"/></marker><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b00f1c"/></marker><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a5208"/></marker></defs>
+<rect width="760" height="274" fill="#ffffff"/>
+<text x="120" y="22" font-size="12" font-weight="700" fill="#0077b6" text-anchor="middle" letter-spacing="0.08em">EVERY MEAL</text>
+<path d="M120,140 L120,50 A90,90 0 0 1 120,230 z" fill="#023e8a" stroke="#ffffff" stroke-width="2"/>
+<path d="M120,140 L120,230 A90,90 0 0 1 30,140 z" fill="#00b4d8" stroke="#ffffff" stroke-width="2"/>
+<path d="M120,140 L30,140 A90,90 0 0 1 120,50 z" fill="#caf0f8" stroke="#ffffff" stroke-width="2"/>
+<text x="165" y="136" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Vegetables</text>
+<text x="165" y="154" font-size="12" font-weight="400" fill="#ffffff" text-anchor="middle">about half</text>
+<text x="82" y="180" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">Protein</text>
+<text x="82" y="195" font-size="11" font-weight="400" fill="#03045e" text-anchor="middle">a quarter</text>
+<text x="82" y="106" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">Starch</text>
+<text x="82" y="121" font-size="11" font-weight="400" fill="#03045e" text-anchor="middle">a quarter</text>
+<text x="120" y="254" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">The same plate at each setting</text>
+<text x="250" y="22" font-size="12" font-weight="700" fill="#0077b6" text-anchor="start" letter-spacing="0.08em">WEIGHT GOAL: WHAT IS COOKED</text>
+<text x="250" y="156" font-size="12" font-weight="700" fill="#0077b6" text-anchor="start" letter-spacing="0.08em">EXERCISE: THE STARCHY PART</text>
+<rect x="250" y="34" width="154" height="72" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="327" y="57" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Maintain</text>
+<text x="327" y="76" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">all balanced dishes,</text>
+<text x="327" y="91" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">also the rich ones</text>
+<polyline points="404,70 418,70" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="420" y="34" width="154" height="72" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="497" y="57" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Lose gently</text>
+<text x="497" y="76" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">more vegetables,</text>
+<text x="497" y="91" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">a clear protein food</text>
+<polyline points="574,70 588,70" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="590" y="34" width="154" height="72" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="667" y="57" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Lose steadily</text>
+<text x="667" y="76" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">pulses, starch as a side,</text>
+<text x="667" y="91" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">less fried food</text>
+<rect x="250" y="168" width="154" height="72" rx="8" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+<text x="327" y="191" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Little</text>
+<text x="327" y="210" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">below 2½ hours</text>
+<text x="327" y="225" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">a modest portion</text>
+<polyline points="404,204 418,204" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="420" y="168" width="154" height="72" rx="8" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+<text x="497" y="191" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Moderate</text>
+<text x="497" y="210" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">2½ to 5 hours</text>
+<text x="497" y="225" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">a normal portion</text>
+<polyline points="574,204 588,204" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="590" y="168" width="154" height="72" rx="8" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+<text x="667" y="191" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">A lot</text>
+<text x="667" y="210" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">above 5 hours</text>
+<text x="667" y="225" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">a larger portion, iron</text>
+<polyline points="667,108 667,166" fill="none" stroke="#7a5208" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a5)" marker-start="url(#a5)"/>
+<text x="657" y="134" font-size="11.5" font-weight="600" fill="#7a5208" text-anchor="end">these two together:</text>
+<text x="657" y="149" font-size="11.5" font-weight="600" fill="#7a5208" text-anchor="end">planned as Lose gently</text>
+<text x="250" y="262" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">There is no level stronger than Lose steadily.</text>
+</svg>

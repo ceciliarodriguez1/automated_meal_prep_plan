@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 231,
+  "name": "Leftover Turkey Curry",
+  "tags": [
+    "turkey",
+    "curry"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 15,
+  "total_minutes": null,
+  "ingredients": "For the turkey curry:\n1 Large onion, large, finely-diced\n50g Butter, unsalted\n4 cloves Garlic, finely-grated\n1 thumb Ginger, finely-grated\n2 Red Chillies, finely-chopped\n6 Cardamon pods\n3 Cloves\n2tsp Coriander seeds\n2tsp Cumin seeds\n10 Black peppercorns\n2 tins Chopped tomatoes\n4 pinches Sea salt\n500g Leftover turkey meat, diced into 2cm pieces\nFor the cucumber raita (optional)\n150ml Natural yoghurt\n1/4 Cucumber, de-seeded and diced",
+  "recipe": "1. In a medium saucepan covered with a lid, on a medium heat, sweat the onions in the butter for 5 minutes until they are soft and cooked through.\n2. Remove the lid and continue to cook until the onions start to caramelise. Continue to brown the onions for 5 minutes, stirring from time to time to achieve an even golden colour.\n3. Add the garlic, ginger, chilli and cook for stir for 30 seconds to cook out the rawness.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

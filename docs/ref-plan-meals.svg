@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1010" width="760" height="1010" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Plan page: the plan, the ingredients and the shopping list</title>
+<desc id="d">The card This week's plan has a status label and the buttons Copy as text, Reject plan and Accept plan. Each day has a lunch box and a dinner box. Each box has the dish, its stars and the buttons Edit and Move. Below are the two feedback boxes, This week only and Always avoid, and the button Change meals. Then come the Ingredients card and the Shopping list card.</desc>
+<rect width="760" height="1010" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="1008.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="1008.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<rect x="24.0" y="16.0" width="712.0" height="646.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="48.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start">This week's plan</text>
+<rect x="178.0" y="34.0" width="42.7" height="18.0" rx="5" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="199.4" y="47.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="middle">Draft</text>
+<circle cx="232" cy="43" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="232.0" y="46.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="620.0" y="30.0" width="96.0" height="26.0" rx="8" fill="#0077b6" stroke="none" stroke-width="1.2"/>
+<text x="668.0" y="47.1" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Accept plan</text>
+<rect x="517.0" y="30.0" width="96.0" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="565.0" y="47.1" font-size="11.5" font-weight="600" fill="#b00f1c" text-anchor="middle">Reject plan</text>
+<rect x="407.3" y="30.0" width="102.7" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="458.6" y="47.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<rect x="44.0" y="66.0" width="672.0" height="388.0" rx="8" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<text x="140.0" y="86.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Lunch</text>
+<text x="427.0" y="86.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Dinner</text>
+<text x="54.0" y="116.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Monday</text>
+<rect x="140.0" y="94.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="2"/>
+<text x="152.0" y="114.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<text x="406.0" y="113.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="406.0" y="144.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(152.0,121.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(165.0,121.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,121.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(191.0,121.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(204.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="152.0" y="145.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">You have: chicken thighs</text>
+<rect x="427.0" y="94.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="2"/>
+<text x="439.0" y="114.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Baked salmon, potatoes, green beans</text>
+<text x="693.0" y="113.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="693.0" y="144.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(439.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(452.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(465.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(491.0,121.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="511.0" y="118.0" width="30.4" height="18.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="526.2" y="131.0" font-size="10.5" font-weight="600" fill="#023e8a" text-anchor="middle">New</text>
+<text x="54.0" y="182.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Tuesday</text>
+<rect x="140.0" y="160.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="2"/>
+<text x="152.0" y="180.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<text x="406.0" y="179.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="406.0" y="210.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(152.0,187.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(165.0,187.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,187.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(191.0,187.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(204.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="152.0" y="211.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">You have: chicken thighs</text>
+<rect x="427.0" y="160.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#90e0ef" stroke-width="2"/>
+<text x="439.0" y="180.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Baked salmon, potatoes, green beans</text>
+<text x="693.0" y="179.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="693.0" y="210.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(439.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(452.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(465.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(491.0,187.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="511.0" y="184.0" width="30.4" height="18.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="526.2" y="197.0" font-size="10.5" font-weight="600" fill="#023e8a" text-anchor="middle">New</text>
+<text x="54.0" y="248.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Wednesday</text>
+<rect x="140.0" y="226.0" width="277.0" height="58.0" rx="8" fill="#caf0f8" stroke="#90e0ef" stroke-width="2"/>
+<text x="152.0" y="246.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Lentil and spinach soup, brown rice</text>
+<text x="406.0" y="245.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="406.0" y="276.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(152.0,253.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(165.0,253.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,253.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(191.0,253.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(204.0,253.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="427.0" y="226.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="2"/>
+<text x="439.0" y="246.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Beef chilli with beans and rice</text>
+<text x="693.0" y="245.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="693.0" y="276.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(439.0,253.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(452.0,253.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(465.0,253.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,253.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(491.0,253.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="54.0" y="314.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Thursday</text>
+<rect x="140.0" y="292.0" width="277.0" height="58.0" rx="8" fill="#caf0f8" stroke="#90e0ef" stroke-width="2"/>
+<text x="152.0" y="312.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Lentil and spinach soup, brown rice</text>
+<text x="406.0" y="311.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="406.0" y="342.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(152.0,319.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(165.0,319.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(178.0,319.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(191.0,319.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(204.0,319.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="427.0" y="292.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#023e8a" stroke-width="2"/>
+<text x="439.0" y="312.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Beef chilli with beans and rice</text>
+<text x="693.0" y="311.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="693.0" y="342.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(439.0,319.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(452.0,319.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(465.0,319.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,319.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(491.0,319.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="54.0" y="380.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Friday</text>
+<rect x="140.0" y="358.0" width="277.0" height="58.0" rx="8" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="152.0" y="380.0" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="start">Nobody home</text>
+<rect x="427.0" y="358.0" width="277.0" height="58.0" rx="8" fill="#ffffff" stroke="#dccbaa" stroke-width="2"/>
+<text x="439.0" y="378.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Omelette, salad and new potatoes</text>
+<text x="693.0" y="377.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="end">Edit</text>
+<text x="693.0" y="408.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="end">Move</text>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(439.0,385.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(452.0,385.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(465.0,385.0) scale(0.458)" fill="#f5c518" stroke="#8a6100" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(478.0,385.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.49 1.09 6.33L12 17.31l-5.69 2.99 1.09-6.33-4.6-4.49 6.36-.92z" transform="translate(491.0,385.0) scale(0.458)" fill="none" stroke="#b98900" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="330" cy="94" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="330.0" y="97.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="330" cy="226" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="330.0" y="229.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="716" cy="109" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="716.0" y="112.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="716" cy="141" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="716.0" y="144.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="236" cy="127" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="236.0" y="130.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="140.0" y="440.0" font-size="11.5" font-weight="600" fill="#0077b6" text-anchor="start" text-decoration="underline">Select all lunches</text>
+<text x="427.0" y="440.0" font-size="11.5" font-weight="600" fill="#0077b6" text-anchor="start" text-decoration="underline">Select all dinners</text>
+<line x1="44" y1="472" x2="716" y2="472" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="498.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Change 2 selected meals</text>
+<rect x="44.0" y="510.0" width="336.0" height="96.0" rx="0" fill="#a7e8f5" stroke="none" stroke-width="1.2"/>
+<text x="60.0" y="532.0" font-size="12" font-weight="600" fill="#03045e" text-anchor="start">This week only</text>
+<rect x="380.0" y="510.0" width="336.0" height="96.0" rx="0" fill="#ff7f50" stroke="none" stroke-width="1.2"/>
+<text x="396.0" y="532.0" font-size="12" font-weight="600" fill="#03045e" text-anchor="start">Always avoid</text>
+<rect x="60.0" y="542.0" width="304.0" height="48.0" rx="8" fill="#e3f8fc" stroke="#457b9d" stroke-width="1"/>
+<text x="70.0" y="560.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">something quicker</text>
+<rect x="396.0" y="542.0" width="304.0" height="48.0" rx="8" fill="#ffe3d8" stroke="#457b9d" stroke-width="1"/>
+<text x="406.0" y="560.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Person B does not like aubergine</text>
+<circle cx="44" cy="510" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="44.0" y="513.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="44.0" y="618.0" width="116.2" height="26.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="102.1" y="635.1" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Change 2 meals</text>
+<rect x="168.2" y="618.0" width="122.9" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="229.6" y="635.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Clear selection</text>
+<circle cx="305.09749999999997" cy="631" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="305.1" y="634.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="24.0" y="678.0" width="712.0" height="132.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="710.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start">Ingredients</text>
+<circle cx="142" cy="705" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="142.0" y="708.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="613.3" y="692.0" width="102.7" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="664.6" y="709.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Copy as text</text>
+<text x="44.0" y="742.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Chicken, rice and broccoli</text>
+<text x="44.0" y="758.0" font-size="10.5" font-weight="400" fill="#35607f" text-anchor="start">Monday lunch, Tuesday lunch</text>
+<rect x="44.0" y="768.0" width="124.1" height="26.0" rx="13" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="57.0" y="785.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">Serves</text>
+<text x="100.9" y="785.0" font-size="11.5" font-weight="700" fill="#03045e" text-anchor="start">5</text>
+<circle cx="131.1" cy="781" r="10" fill="#ffffff"/>
+<text x="131.1" y="785.5" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">−</text>
+<circle cx="155.1" cy="781" r="10" fill="#ffffff"/>
+<text x="155.1" y="785.5" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">+</text>
+<text x="330.0" y="742.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">750 g chicken thighs</text>
+<text x="330.0" y="759.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">375 g rice</text>
+<text x="330.0" y="776.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">500 g broccoli</text>
+<text x="530.0" y="742.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">2 tbsp soy sauce</text>
+<text x="530.0" y="759.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">2 cloves garlic</text>
+<text x="530.0" y="776.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">1 lemon</text>
+<text x="330.0" y="796.0" font-size="11.5" font-weight="600" fill="#35607f" text-anchor="start">▸ Recipe</text>
+<rect x="24.0" y="826.0" width="712.0" height="162.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="858.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start">Shopping list</text>
+<circle cx="168" cy="853" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="168.0" y="856.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="44.0" y="884.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Item</text>
+<text x="246.0" y="884.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="start">Amount</text>
+<rect x="44.0" y="890.0" width="194.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<rect x="246.0" y="890.0" width="62.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<rect x="316.0" y="891.0" width="42.2" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="337.1" y="908.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Add</text>
+<rect x="400.0" y="852.0" width="13.0" height="13.0" rx="3.5" fill="#ffffff" stroke="#457b9d" stroke-width="1.2"/>
+<text x="424.0" y="863.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Broccoli</text>
+<text x="684.0" y="863.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="end">500 g</text>
+<text x="704.0" y="863.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="400" y1="873.5" x2="716" y2="873.5" stroke="#c3e6f1" stroke-width="1"/>
+<rect x="400.0" y="882.0" width="13.0" height="13.0" rx="3.5" fill="#0077b6" stroke="#0077b6" stroke-width="1.2"/>
+<path d="M403,888.8 l2.6,2.6 l4.6,-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="424.0" y="893.0" font-size="12.5" font-weight="400" fill="#8fa9b9" text-anchor="start" text-decoration="line-through">Lemons</text>
+<text x="684.0" y="893.0" font-size="11.5" font-weight="400" fill="#8fa9b9" text-anchor="end" text-decoration="line-through">2</text>
+<text x="704.0" y="893.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="400" y1="903.5" x2="716" y2="903.5" stroke="#c3e6f1" stroke-width="1"/>
+<rect x="400.0" y="912.0" width="13.0" height="13.0" rx="3.5" fill="#ffffff" stroke="#457b9d" stroke-width="1.2"/>
+<text x="424.0" y="923.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Rice</text>
+<text x="684.0" y="923.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="end">1 kg</text>
+<text x="704.0" y="923.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="400.0" y="962.0" font-size="11.5" font-weight="600" fill="#0077b6" text-anchor="start" text-decoration="underline">Clear ticked</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 106,
+  "name": "Chocolate Banana Bread",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 12,
+  "prep_minutes": 10,
+  "cook_minutes": 40,
+  "total_minutes": 50,
+  "ingredients": "3 overripe bananas, mashed\n2 tbsp flax seed meal mixed with 4 tbsp hot water\n120 ml melted vegan butter\n120 ml maple syrup\n120 ml oat or almond milk leave out for a fudgier loaf\n120 ml cocoa powder\n½ tsp baking soda\n2 tsp baking powder\n1 tsp vanilla\n360 ml oat flour\n120 ml vegan chocolate chips",
+  "recipe": "1. To make the gluten free chocolate banana bread, preheat oven to 190°C.\n2. Begin by preparing your flax eggs. In a small bowl, mix 2 tablespoon of flaxseed meal with 4 tablespoon of warm water. Set aside\n3. In a medium mixing bowl, mash the ripe bananas. Then, mix with maple syrup, melted vegan butter, almond or oat milk (if using), and vanilla. Then, add in the flax eggs, baking soda, and baking powder. Mix well.\n4. Add cocoa powder, mix until smooth. Then, add oat flour and mix until combined. Fold in chocolate chips and pour the batter into a 9x5 loaf pan sprayed with baking spray. Option to top the loaf with more chocolate chips!\n5. Bake in the oven for about 40-50 minutes (depending on heat of the oven). Poke the gluten free chocolate banana bread with a toothpick to make sure it's done.",
+  "nutrition": {
+    "kcal": 240,
+    "fat_g": 11,
+    "saturated_fat_g": 4,
+    "carbs_g": 34,
+    "sugar_g": 15,
+    "fibre_g": 4,
+    "protein_g": 4,
+    "salt_g": null
+  },
+  "active": true
+}

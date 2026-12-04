@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 168,
+  "name": "Fried Pizza with Burrata, Parmesan Sauce and Crisp Sage",
+  "tags": [
+    "pizza"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 120,
+  "cook_minutes": 10,
+  "total_minutes": 130,
+  "ingredients": "For the pizza dough:\n8g fresh yeast\n250g 00 flour, plus extra for dusting\n8g salt\n150ml warm water\nvegetable oil, for frying\nFor the topping:\n100ml double cream\n50g Parmesan, grated, plus extra to serve\n20g unsalted butter\n2 garlic cloves, crushed\n4 fresh sage leaves\n1 burrata\nfreshly ground black pepper",
+  "recipe": "1. To make the dough, place the yeast, flour and salt into a bowl then pour in the warm water. Use your hands or the dough hook of a stand mixer to bring everything together into a dough. Turn out onto a lightly floured work surface and knead well for 5–10 minutes (this can also be done in the stand mixer).\n2. Put the dough in a clean bowl, cover with clingfilm or a clean, damp tea towel and leave to rise for at least an hour.\n3. Tip the dough onto your work surface and gently knock it back. Divide the dough into four equal pieces and roll each into a ball. Cover with a tea towel and leave for 20 minutes.\n4. When ready to cook, roll out each ball and stretch into a disc about 15–20cm wide.\n5. Heat some oil in a non-stick frying pan over a medium heat and cook one pizza base at a time, shallow frying until crisp and cooked through, about 3–4 minutes.\n6. To make the topping, place the cream and Parmesan in a saucepan and heat gently over a low heat until the cheese is melted. Keep warm.\n7. Melt the butter in a frying pan over a medium heat, then add the garlic and sage leaves. Cook until the sage leaves are crisp and the butter turns brown, then remove from the heat.\n8. Spoon the Parmesan cream over the hot fried dough. Tear over some burrata and spoon the brown butter and sage over the top. Finish with extra grated Parmesan and freshly ground black pepper, and serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

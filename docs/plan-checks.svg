@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" width="760" height="252" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The checks of a plan</title>
+<desc id="d">The code tests each dish, one at a time: no disliked food, not a one-star dish, not cooked in the last two weeks, cooked one time and eaten two times. Then it compares each dish with each other dish. Two dishes that share three ingredients are too similar.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#517664"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d3319"/></marker></defs>
+<rect width="760" height="252" fill="#ffffff"/>
+<rect x="10" y="10" width="355" height="232" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="26" y="36" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Each dish, one at a time</text>
+<rect x="44" y="56" width="66" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1.2"/>
+<text x="77" y="71" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">dish 1</text>
+<rect x="44" y="86" width="66" height="22" rx="5" fill="#2d3319" stroke="#1f2311" stroke-width="1.2"/>
+<text x="77" y="101" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">dish 2</text>
+<rect x="44" y="116" width="66" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1.2"/>
+<text x="77" y="131" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">dish 3</text>
+<rect x="44" y="146" width="66" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1.2"/>
+<text x="77" y="161" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">dish 4</text>
+<rect x="44" y="176" width="66" height="22" rx="5" fill="#ffffff" stroke="#517664" stroke-width="1.2"/>
+<text x="77" y="191" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">dish 5</text>
+<path d="M40,97 C22,97 22,127 38,127" fill="none" stroke="#517664" stroke-width="1.6" marker-end="url(#a0)"/>
+<text x="77" y="222" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">then the next dish</text>
+<path d="M110,97 H130 M130,62 V180" fill="none" stroke="#517664" stroke-width="1.6"/>
+<path d="M142,71 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="76" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">No food that an eater dislikes</text>
+<path d="M142,104 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="109" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not a dish with one star</text>
+<path d="M142,137 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="142" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Not cooked in the last 2 weeks</text>
+<path d="M142,170 l4,4 l8,-9" fill="none" stroke="#2d3319" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="164" y="175" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">Cooked 1 time, eaten 2 times</text>
+<rect x="395" y="10" width="355" height="232" rx="8" fill="#e6efee" stroke="#9ca3a2" stroke-width="1.5"/>
+<text x="411" y="36" font-size="14" font-weight="700" fill="#2d3319" text-anchor="start">Each dish against each other dish</text>
+<rect x="411" y="52" width="323" height="56" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="423" y="69" font-size="11.5" font-weight="700" fill="#2d3319" text-anchor="start">Dish A</text>
+<rect x="423" y="78" width="64.19999999999999" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="455.1" y="93" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">chicken</text>
+<rect x="493.2" y="78" width="44.4" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="515.4" y="93" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">rice</text>
+<rect x="543.6" y="78" width="70.8" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="579.0" y="93" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">broccoli</text>
+<rect x="620.4" y="78" width="51.0" height="21" rx="10.5" fill="#ffffff" stroke="#cacfd6" stroke-width="1.2"/>
+<text x="645.9" y="93" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">lemon</text>
+<rect x="411" y="118" width="323" height="56" rx="8" fill="#ffffff" stroke="#517664" stroke-width="1.5"/>
+<text x="423" y="135" font-size="11.5" font-weight="700" fill="#2d3319" text-anchor="start">Dish B</text>
+<rect x="423" y="144" width="64.19999999999999" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="455.1" y="159" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">chicken</text>
+<rect x="493.2" y="144" width="44.4" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="515.4" y="159" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">rice</text>
+<rect x="543.6" y="144" width="70.8" height="21" rx="10.5" fill="#d6e5e3" stroke="#929c9a" stroke-width="1.2"/>
+<text x="579.0" y="159" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">broccoli</text>
+<rect x="620.4" y="144" width="37.8" height="21" rx="10.5" fill="#ffffff" stroke="#cacfd6" stroke-width="1.2"/>
+<text x="639.3" y="159" font-size="11.5" font-weight="400" fill="#2d3319" text-anchor="middle">soy</text>
+<text x="411" y="200" font-size="12.5" font-weight="700" fill="#517664" text-anchor="start">3 shared ingredients: too similar. This is a fault.</text>
+<text x="411" y="222" font-size="12.5" font-weight="400" fill="#2d3319" text-anchor="start">2 shared, for example chicken and rice: permitted.</text>
+</svg>

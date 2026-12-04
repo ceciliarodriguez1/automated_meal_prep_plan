@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 308,
+  "name": "Philly Cheesesteak",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 1,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the cheesesteak\n1 rib-eye steak (about 450g)\n2 tbsp vegetable oil\n½ onion, thinly sliced\n½ red pepper, cut into 1cm strips\n½ green pepper, cut into 1cm strips\nhandful button mushrooms, thinly sliced\npaprika, chilli powder, garlic or herb mix\n2 slices Monterey Jack cheese\n2 slices American cheese or burger cheese\n30cm sub roll or hoagie-style roll\nFor the cheese sauce:\n125g unsalted butter\n¾ tbsp plain flour\n500ml semi-skimmed milk\n75g Parmesan, grated\n150g mature cheddar, grated\n75g mozzarella, grated\npaprika, chilli powder, garlic or herb mix",
+  "recipe": "1. For the Philly cheesesteak, cut the steak into 1–2mm-thick slices. This is most easily done by freezing the meat, thawing halfway and then slicing by knife or machine.\n2. Heat the oil in a frying pan or a griddle and season the onion, peppers and mushrooms with a mix of paprika, chilli powder and dried herbs. Add the peppers and onions to the pan and fry over a medium heat for 10 minutes. Add the mushrooms and cook for another 20 minutes, or until the onion and peppers are caramelised.\n3. Preheat a griddle until very hot and cook the steak on one side. Season the steak, flip it over, and fry for a further few minutes.\n4. To make the cheese sauce, place the butter and flour in a saucepan and cook for 1–2 minutes, and cook out to a paste. Gradually add the milk to the saucepan and roux sauce over a low heat. Add the cheeses and stir in until melted. Season with the paprika, chilli powder, garlic and herb mix to taste.\n5. To serve, mix the vegetables with the steak. Place in the roll and add the cheese sauce on top.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,27 @@
+{
+  "source": "",
+  "id": 481,
+  "name": "Easy Pork Belly Tacos",
+  "tags": [
+    "pork",
+    "mexican"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "total_minutes": 45,
+  "ingredients": "500 g (1lb) pork belly slices\n3 tbsp taco seasoning\n8 corn tortillas\n3 cups shredded cabbage\n2 limes\n1 tsp olive oil\nsalt and pepper (to taste)\nfresh jalapeños\nfresh cilantro/coriander\n1 cup sour cream\n2 tsp lime juice\n1-2 tsp chopped jalapeños\n2 tbsp fresh cilantro/coriander\nsalt and pepper (to taste)",
+  "recipe": "1. Cook the pork belly: Use pork belly slices seasoned with taco seasoning and roasted in the oven until caramelized, crisp and juicy. You could also use a whole pork belly if you can't find pork belly slices; simply season the pork belly with the taco seasoning and roast using the method for the perfect roast pork belly.\n2. Preheat the oven to 180°C/350°F.\n3. If you're using slices, season each piece generously on both sides with the taco seasoning then place on a foil-lined baking sheet or sheet pan.\n4. Place the pork into a preheated oven and allow to roast for 20-30 minutes, turning half-way, until the pork is caramelized, tender and cooked through.\n5. Prepare the toppings: With a sharp knife, shred the cabbage and add to a mixing bowl.\n6. Season the cabbage with a teaspoon of olive oil, a few tablespoons of fresh lime juice and a generous pinch of salt.\n7. Blend together sour cream, a splash of water, lime juice, jalapeños, fresh cilantro, garlic, salt and pepper in a food processor or with an immersion blender until smooth. Taste and adjust seasoning, if necessary.\n8. Assemble the tacos: Char the corn tortillas in a hot pan or over a direct flame until the edges start to char.\n9. Add a spoonful of cabbage to the tortillas then a slice of pork belly.\n10. Top with fresh jalapeño slices and a drizzle of sour cream sauce.\n11. Serve with lime wedges and fresh cilantro.",
+  "nutrition": {
+    "kcal": 616,
+    "fat_g": 48,
+    "saturated_fat_g": 19,
+    "carbs_g": 35,
+    "sugar_g": 3,
+    "fibre_g": 6,
+    "protein_g": 13,
+    "salt_g": null
+  },
+  "active": true
+}

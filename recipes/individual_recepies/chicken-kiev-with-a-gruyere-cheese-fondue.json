@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 90,
+  "name": "Chicken Kiev with a Gruyère Cheese Fondue",
+  "tags": [
+    "chicken"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "total_minutes": 40,
+  "ingredients": "For the chicken kiev\n60g salted butter\n4 garlic cloves, minced\n2 tbsp chopped fresh flatleaf parsley\n2 chicken breasts, skin removed\n100g plain flour\n2 free-range eggs, beaten\n100g panko breadcrumbs\nvegetable oil, for deep frying\nFor the cheese fondue:\n300g gruyère cheese, grated\n150g emmental cheese, grated\n2 tsp cornflour\n150ml dry white wine, such as Riesling\nFor the sourdough croutons:\n2 tbsp olive oil\n1 small handful sourdough croutons, fried and toasted\nTo serve:\n1 head red endive, leaves separated\n1 head white endive, leaves separated\n6 cornichons, chopped\n8 slices cured ham slices, chopped\nthinly cut salami slices, chopped\n3 tbsp olive oil\n1 tbsp white wine vinegar",
+  "recipe": "1. To make the chicken kiev, mix the butter, garlic and parsley together in a bowl and then roll into a log. Wrap in kitchen foil and chill in the fridge for at least an hour until firm.\n2. Cut 2 discs of butter from the log and store the rest in the freezer for another dish. Turn the chicken breasts over and cut slits into the underside of the thickest part of the breasts. Slip the butter discs evenly inside each breast and press the flesh back together. Place the flour, egg and breadcrumbs into wide, shallow bowls. Dip the breasts in the flour, then the egg and then the breadcrumbs, folding the thin end of the breast under to make an oval shape.\n3. Preheat a deep fat fryer to 180C. Deep-fry the kievs for around 10 minutes, depending on the size of the chicken breasts, until golden and cooked through.\n4. To make the cheese fondue, place the cheeses and the cornflour in a large saucepan and heat until melted. Pour in the wine and simmer for a couple of minutes, stirring all the time.\n5. To make the croutons, put a frying pan over a medium heat and add the olive oil. Fry the sourdough croutons for 2–3 minutes until crispy.\n6. To serve, toss the croûtons with the endive leaves, cornichons, ham and salami in a salad bowl. Dress with the oil and vinegar and transfer to two plates. Add the chicken kievs to the plates. Transfer the fondue to two bowls and serve alongside.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

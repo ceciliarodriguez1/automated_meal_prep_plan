@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 326,
+  "name": "Pork Tenderloin with Honey Garlic Sauce",
+  "tags": [
+    "pork"
+  ],
+  "category": null,
+  "serves": 5,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "2 pork tenderloin (pork fillet), 500g each (Note 1)\n1 1/2 tbsp olive oil (or butter)\n3 garlic cloves , very finely chopped\nPORK TENDERLOIN RUB:\n1/2 tsp garlic powder\n1/2 tsp paprika\n1/2 tsp salt\n1/2 tsp black pepper\nHONEY GARLIC SAUCE:\n3 tbsp cider vinegar (Note 2)\n1 1/2 tbsp soy sauce, light or all purpose (Note 2)\n120 ml honey (or maple syrup)",
+  "recipe": "1. Preheat oven to 180C.\n2. Mix Sauce ingredients together.\n3. Mix Rub ingredients then sprinkle over the pork.\n4. Heat oil in a large oven proof skillet (Note 3) over high heat. Add pork and sear until golden all over.\n5. When pork is almost seared, push to the side, add garlic and cook until golden.\n6. Pour sauce in. Turn pork once, then immediately transfer to the oven.\n7. Roast 15 - 18 minutes or until the internal temperature is 68C (Note 4).\n8. Remove pork onto plate, cover loosely with foil and rest 5 minutes.\n9. Place skillet with sauce on stove over medium high heat, simmer rapidly for 3 minutes until liquid reduces down to thin syrup.\n10. Remove from stove, put pork in and turn to coat in sauce.\n11. Cut pork into thick slices and serve with sauce!",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

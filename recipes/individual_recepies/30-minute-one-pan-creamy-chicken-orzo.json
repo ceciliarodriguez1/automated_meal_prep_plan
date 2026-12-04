@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 1,
+  "name": "30-Minute, One-Pan Creamy Chicken Orzo",
+  "tags": [
+    "Pasta",
+    "Chicken"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "ingredients": "Chicken\n675 g chicken breasts skinless, boneless\n1 tsp smoked paprika\n1 tsp Italian seasoning\nsalt and freshly ground black pepper\n2 tbsp olive oil\nOrzo\n240 ml orzo uncooked\n5 cloves garlic minced\n1 tbsp olive oil\n280 g cherry tomatoes sliced in half\n480 ml chicken stock\n¼ tsp salt\n140 g fresh spinach\n120 ml heavy cream\n60 ml basil pesto",
+  "recipe": "1. Sear chicken\n2. Slice chicken breasts into thinner strips. Generously season the chicken with smoked paprika, Italian seasoning, salt, and pepper.\n3. Heat a large, high-sided, heavy-bottomed skillet over medium heat. Add 2 tablespoons of olive oil. Add chicken. Cook the chicken on medium heat for about 3 minutes per side. Remove chicken to a plate.\n4. Cook orzo\n5. To the same, now empty, skillet, add 240 ml of uncooked orzo, 5 cloves of minced garlic, and 1 tablespoon of olive oil. Cook the orzo on medium heat, stirring, for about 2 minutes until browned.\n6. Add 480 ml of chicken stock, half of the cherry tomatoes, and ¼ teaspoon of salt. Bring to a boil, then reduce to a simmer and cook for about 5 or 10 minutes, occasionally stirring to prevent the orzo from sticking to the bottom of the pan, until the orzo is cooked through.\n7. Add spinach and the remaining cherry tomatoes. Stir everything on low-medium heat until the spinach wilts.\n8. Add heavy cream and basil pesto to the skillet with orzo and veggies and stir to combine. Season with salt and pepper, if desired.\n9. Return the chicken to the skillet. Allow the chicken to simmer in the sauce to heat through and until the chicken is completely cooked through.",
+  "nutrition": {
+    "kcal": 659,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

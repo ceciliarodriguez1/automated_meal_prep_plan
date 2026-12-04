@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 186,
+  "name": "Hairy Bikers' Cornish Pasty",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 6,
+  "prep_minutes": 20,
+  "cook_minutes": 50,
+  "total_minutes": 70,
+  "ingredients": "Pasty:\n450g plain flour\n2tsp baking powder\n1tsp salt\n125g unsalted butter\n2 egg yolks\n125ml cold water\nCornish pasty filling:\n450g potato, finely diced\n150g swede, finely diced\n150g onion, finely chopped\n300g beef skirt, finely chopped\nSalt and black pepper\n1tbsp plain flour\n40g butter\n1 egg, beaten",
+  "recipe": "1. To make the pastry: Place the flour, baking powder, salt, butter and egg yolks into a food processor and blitz until the mixture forms crumbs. Slowly add the water until a ball of pastry miraculously appears - you may not need all the water. Wrap the pastry in clingfilm and leave it to chill in the fridge for an hour.\n2. To prepare the Cornish pasty filling: Preheat the oven to 180°C (gas mark 4). Roll out the pastry to the thickness you like, but be careful not to tear it. Using a dinner plate as a template, cut out 6 discs of pastry.\n3. Season the vegetables separately with salt and black pepper. Put the beef into a bowl and mix with the flour and some salt and pepper. Place some potatoes, swede, onions and beef on one half of the circle, leaving a gap round the edge. Dot with butter. Brush around the perimeter of the pastry circle with the beaten egg, then fold the pastry over the vegetables and meat and seal firmly. Starting at one side, crimp the edges over to form a sealed D-shaped pasty. Brush the whole pasty with beaten egg, then make a steam hole in the centre with a sharp knife.\n4. Repeat to make the other pasties. Put the pasties in the oven and cook for 50 mins until they are crispy and golden and the filling is cooked through. Leave them to rest for 5-10 mins before eating.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

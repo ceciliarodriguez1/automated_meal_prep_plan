@@ -1,0 +1,448 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. See STYLE_GUIDE.md and the /style-guide page.
+ * Every colour, font, text size and radius used in the app comes from here.
+ * Colours are named by the job they do, and each has a light and a dark value.
+ * The palette is ocean blue (#03045e to #caf0f8) with touches of "summer ocean breeze".
+ */
+@theme {
+  /* Only the colours below exist: Tailwind's own palette is switched off. */
+  --color-*: initial;
+
+  /* Surfaces. */
+  --color-canvas: #eef8fb; /* the page, and the inset behind the plan */
+  --color-surface: #ffffff; /* cards, fields, meal boxes */
+  --color-fill: #dcecf3; /* grey buttons, labels, message boxes */
+  --color-fill-hover: #cbe2ec;
+  --color-fill-press: #b7d5e2;
+
+  /* Lines. */
+  --color-separator: #c3e6f1; /* dividers, table rows, box outlines */
+  --color-control: #457b9d; /* field outlines, dashed "Nobody home" box */
+
+  /* Text. */
+  --color-ink: #03045e;
+  --color-ink-2: #35607f; /* secondary: help text, captions, table headers */
+
+  /* Accent (ocean blue): the main action, selection and links. Text on a tint uses accent-hover. */
+  --color-accent: #0077b6;
+  --color-accent-hover: #023e8a;
+  --color-accent-press: #03045e;
+  --color-on-accent: #ffffff; /* text on an accent fill */
+  --color-tint: #caf0f8; /* ticked meal, tinted button, current page */
+  --color-tint-hover: #ade8f4;
+  --color-tint-press: #90e0ef;
+
+  /* Signals. Each means one thing. */
+  --color-positive: #14665a; /* accepted */
+  --color-positive-tint: #d5f0ea;
+  --color-danger: #b00f1c; /* rejected, deleting, errors */
+  --color-danger-tint: #fde8ea;
+  --color-caution: #7a5208; /* a warning to check */
+  --color-caution-tint: #fdf3d7;
+  --color-edited: #dccbaa; /* sandy beige: the line round a meal written by hand */
+  --color-edited-tint: #f3ecdc; /* that meal when selected */
+  --color-edited-tint-hover: #eadfc7;
+
+  /* What lies behind a picture shown large or being edited: the page, dimmed. */
+  --color-scrim: rgb(3 4 94 / 0.5);
+
+  /* The two feedback boxes under the plan. Square corners, the only ones on the site. */
+  --color-box-week: #a7e8f5; /* "This week only" */
+  --color-box-avoid: #ff7f50; /* "Always avoid": coral */
+  --color-box-week-field: #e3f8fc; /* the field inside each box: a lighter shade of the box */
+  --color-box-avoid-field: #ffe3d8;
+
+  /* "Who is home?": one ocean blue at three strengths, pale (lunch), bright (dinner), deep (both).
+     Text on "both" is the on-accent colour, because that fill is the strongest.
+     The word is always written in the box too. */
+  --color-home-lunch: #caf0f8;
+  --color-home-dinner: #00b4d8;
+  --color-home-both: #023e8a;
+
+  /* The plate on the Guidance page: the same three strengths, deep (vegetables),
+     bright (protein), pale (starchy carbohydrate). The share is written on each part. */
+  --color-plate-veg: #023e8a;
+  --color-plate-protein: #00b4d8;
+  --color-plate-starch: #caf0f8;
+
+  /* Star ratings. A chosen star is yellow with a darker yellow outline; one that is not
+     chosen has the Fill grey inside and a yellow outline (deep enough to show on white, 3.2:1). */
+  --color-star: #f5c518;
+  --color-star-line: #8a6100;
+  --color-star-off-line: #b98900;
+
+  /* The mix bar: one blue at two strengths, previous meals (strong) and new meals (soft).
+     The same two are the line round a meal box: a previous meal, or a new dish. */
+  --color-mix-1: #023e8a;
+  --color-mix-2: #90e0ef;
+
+  /* The round knob of a switch: white in light and in dark, as on Apple's switches. */
+  --color-switch-thumb: #ffffff;
+
+  /* The serif is for the page title and the day names of the plan only. */
+  --font-heading: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Text sizes, in rem so they follow the browser's text-size setting. */
+  --text-title: 2rem; /* 32 */
+  --text-title--line-height: 2.375rem;
+  --text-meal: 1.0625rem; /* 17 */
+  --text-meal--line-height: 1.5rem;
+  --text-body: 0.9375rem; /* 15 */
+  --text-body--line-height: 1.375rem;
+  --text-caption: 0.8125rem; /* 13 */
+  --text-caption--line-height: 1.125rem;
+  --text-small: 0.6875rem; /* 11: the Move button only */
+  --text-small--line-height: 0.875rem;
+
+  --radius-tag: 0.375rem; /* 6: labels */
+  --radius-control: 0.625rem; /* 10: buttons, fields, meal boxes, message boxes */
+  --radius-card: 1rem; /* 16: cards */
+}
+
+/* The colour of a tag (lib/tag-colour.ts): twelve hues in two tones. The two tones (--tag-l,
+   --tag-l-2) and the strength (--tag-c) are set here. On Surface the light tone is about 3.1:1
+   and the dark tone about 7:1 in light appearance (6:1 and 12:1 in dark). */
+:root {
+  --tag-l: 0.46;
+  --tag-l-2: 0.66;
+  --tag-c: 0.16;
+  /* Glass: the bar of the tag filter and the menu under the header, which float over the page. */
+  --color-glass: rgb(255 255 255 / 0.8);
+}
+
+/* Dark appearance: follows the system setting. There is no switch in the app. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tag-l: 0.86;
+    --tag-l-2: 0.66;
+    --tag-c: 0.13;
+    --color-glass: rgb(10 23 64 / 0.8);
+    --color-canvas: #030a26;
+    --color-surface: #0a1740;
+    --color-fill: #13265c;
+    --color-fill-hover: #1b3274;
+    --color-fill-press: #24408c;
+    --color-separator: #1f3570;
+    --color-control: #5f8fc0;
+    --color-ink: #f1faee;
+    --color-ink-2: #a8dadc;
+    --color-accent: #48cae4;
+    --color-accent-hover: #90e0ef;
+    --color-accent-press: #ade8f4;
+    --color-on-accent: #03045e;
+    --color-tint: #0b3d73;
+    --color-tint-hover: #0e4a8a;
+    --color-tint-press: #1158a3;
+    --color-positive: #7fe0c4;
+    --color-positive-tint: #0d3b3a;
+    --color-danger: #ff9aa2;
+    --color-danger-tint: #4a1320;
+    --color-caution: #f2c55c;
+    --color-caution-tint: #3a2e0e;
+    --color-edited: #dccbaa;
+    --color-edited-tint: #3d3523;
+    --color-edited-tint-hover: #4a4029;
+    --color-scrim: rgb(0 0 0 / 0.65);
+    --color-box-week: #0f4c5c;
+    --color-box-avoid: #8a3a22;
+    --color-box-week-field: #155868;
+    --color-box-avoid-field: #903f26;
+    --color-home-lunch: #16356f;
+    --color-home-dinner: #006da8;
+    --color-home-both: #90e0ef;
+    --color-plate-veg: #90e0ef;
+    --color-plate-protein: #006da8;
+    --color-plate-starch: #16356f;
+    --color-star: #f5c518;
+    --color-star-line: #b98900;
+    --color-star-off-line: #d9a400;
+    --color-mix-1: #90e0ef;
+    --color-mix-2: #0353a4;
+  }
+}
+
+/* "Increase contrast": stronger secondary text and lines. */
+@media (prefers-contrast: more) {
+  :root {
+    --tag-l: 0.38;
+    --tag-l-2: 0.58;
+    --tag-c: 0.17;
+    --color-glass: var(--color-surface);
+    --color-ink-2: #1d3557;
+    --color-separator: #457b9d;
+    --color-control: #1d3557;
+  }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --tag-l: 0.9;
+    --tag-l-2: 0.72;
+    --tag-c: 0.13;
+    --color-glass: var(--color-surface);
+    --color-ink-2: #d6eef0;
+    --color-separator: #5f8fc0;
+    --color-control: #a8dadc;
+  }
+}
+
+:root {
+  /* Lets the browser draw its own controls (tick boxes, sliders, scrollbars) to match. */
+  color-scheme: light dark;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+  font-optical-sizing: auto;
+  letter-spacing: 0;
+}
+
+/* Let multi-line fields grow with their text where the browser supports it. */
+@layer base {
+  textarea {
+    field-sizing: content;
+    min-height: 2.75rem;
+  }
+}
+
+/* One visible focus style for everything you can tab to. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Buttons, links and boxes change colour smoothly on hover. */
+button,
+a,
+label,
+summary {
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+/* "Reduce motion": no animation at all. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+button:not(:disabled),
+summary {
+  cursor: pointer;
+}
+
+/*
+ * The mix slider ("Where should the meals come from?"). The track is the mix:
+ * previous meals (strong) up to the thumb, new meals (soft) after it.
+ * --mix-split is the share of previous meals, 0 to 100, set on the element.
+ */
+.mix-slider {
+  --thumb: 1.75rem; /* 28 */
+  /* Where the middle of the thumb is, so the two colours meet exactly under it. */
+  --mix-at: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--mix-split, 55) / 100);
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  height: 2.75rem; /* a 44px target, though the track is slim */
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 9999px;
+}
+.mix-slider::-webkit-slider-runnable-track {
+  height: 0.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--color-mix-1) 0 var(--mix-at), var(--color-mix-2) var(--mix-at) 100%);
+}
+.mix-slider::-moz-range-track {
+  height: 0.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--color-mix-1) 0 var(--mix-at), var(--color-mix-2) var(--mix-at) 100%);
+}
+.mix-slider::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: -0.5rem; /* centres the thumb on the track */
+  border: 2px solid var(--color-accent);
+  border-radius: 9999px;
+  background: var(--color-surface);
+}
+.mix-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--thumb);
+  height: var(--thumb);
+  border: 2px solid var(--color-accent);
+  border-radius: 9999px;
+  background: var(--color-surface);
+}
+.mix-slider:hover:not(:disabled)::-webkit-slider-thumb {
+  border-color: var(--color-accent-hover);
+}
+.mix-slider:hover:not(:disabled)::-moz-range-thumb {
+  border-color: var(--color-accent-hover);
+}
+.mix-slider:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/*
+ * A switch (Apple's switch toggle): a 51 x 31px track with fully rounded ends and a 27px
+ * round knob, 2px from the edge. Off: the knob is on the left and the track is grey.
+ * On: the knob is on the right and the track is the accent colour. It is a real tick box
+ * underneath, so the keyboard and screen readers work without more code.
+ * There is no shadow under the knob, because the site has none.
+ */
+.switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 3.1875rem; /* 51 */
+  height: 1.9375rem; /* 31 */
+  margin: 0;
+  border-radius: 9999px;
+  background: var(--color-fill-press);
+  cursor: pointer;
+  transition: background-color 200ms ease;
+}
+.switch::before {
+  content: "";
+  position: absolute;
+  top: 0.125rem; /* 2 */
+  left: 0.125rem;
+  width: 1.6875rem; /* 27 */
+  height: 1.6875rem;
+  border-radius: 9999px;
+  background: var(--color-switch-thumb);
+  transition: transform 200ms ease;
+}
+.switch:checked {
+  background: var(--color-accent);
+}
+.switch:checked::before {
+  transform: translateX(1.25rem); /* 20: to the other end of the track */
+}
+.switch:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+/* "Increase contrast": the track that is off is as strong as a field outline. */
+@media (prefers-contrast: more) {
+  .switch:not(:checked) {
+    background: var(--color-control);
+  }
+}
+/* "Reduce motion": the knob does not slide. (The rule for * above does not reach ::before.) */
+@media (prefers-reduced-motion: reduce) {
+  .switch::before {
+    transition: none;
+  }
+}
+
+/*
+ * The card of the dish picker, which has two sides. It turns round its upright axis in 400ms:
+ * the front shows a dish, the reverse a tick list. Each side hides its back, so only the side
+ * facing the reader is seen. With "Reduce motion" the sides change places at once (the rule
+ * for * above takes the transition away). There is no shadow, because the site has none.
+ */
+.flip-card {
+  perspective: 60rem;
+}
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 400ms ease;
+}
+.flip-card[data-side="back"] .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/*
+ * The loading circle: a ring of Fill press with one quarter in Accent, turning once a second.
+ * It is shown only while the app waits for something slow, always beside words that say what.
+ * With "Reduce motion" the ring stands still; the words and the seconds counted beside it
+ * still show that the app is working.
+ */
+.spinner {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.25rem; /* 20 */
+  height: 1.25rem;
+  border: 3px solid var(--color-fill-press);
+  border-top-color: var(--color-accent);
+  border-radius: 9999px;
+  animation: spinner-turn 1s linear infinite;
+}
+@keyframes spinner-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+/* Glass (Apple: Liquid Glass, regular). Only for controls that float over the page: the bar of
+   the tag filter and the menus. The fill is Surface at 80% and the page under it is blurred by
+   32px, so text under the glass is a soft shape and not words. With "Reduce transparency" or
+   "Increase contrast", or in a browser with no backdrop blur, it is the plain Surface. */
+@utility glass {
+  background: var(--color-glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+:root {
+  --glass-blur: blur(32px) saturate(1.4);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --color-glass: var(--color-surface);
+  }
+}
+/* The page behind a sheet: dimmed with Scrim and blurred, so the sheet is the one thing to read. */
+dialog::backdrop {
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  backdrop-filter: blur(12px) saturate(1.2);
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root {
+    --color-glass: var(--color-surface);
+    --glass-blur: none;
+  }
+  dialog::backdrop {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+/* While a sheet is open the page behind it does not scroll. */
+html:has(dialog:modal) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}

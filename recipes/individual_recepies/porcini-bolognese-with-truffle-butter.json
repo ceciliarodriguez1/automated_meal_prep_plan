@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 317,
+  "name": "Porcini Bolognese with Truffle Butter",
+  "tags": [
+    "veg"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the bolognese sauce:\n1 onion, diced\n4 garlic cloves, finely chopped\n1 carrot, peeled and roughly chopped\n2 celery sticks, roughly chopped\n2 tbsp olive oil\n50g dried porcini, soaked in water and drained\n100g chestnut mushrooms, chopped\n2 Portobello mushrooms, chopped\n2 tbsp tomato purée\n400g tin chopped tomatoes\n1 tbsp chopped fresh thyme\n1 bay leaf\n50ml red wine\n25g parmesan, grated\n1 tbsp yeast extract\nFor the truffle butter:\n1 banana shallot, diced\n100ml port\n100g salted butter, softened\n1 small jarred black truffle, chopped\ntruffle oil, to taste\nsalt and freshly ground black pepper\nTo serve:\nfresh tagliatelle\nfreshly grated parmesan",
+  "recipe": "1. To make the sauce, blitz the onion, garlic, carrot and celery together in a blender or food processor, to a paste texture.\n2. Heat the oil in a large saucepan and sweat the onion mixture for 10 minutes, or until softened.\n3. Blitz the porcini, chestnut and portobello mushrooms in a blender or food processor, until coarse. Add the mushrooms to the pan and cook for 10 minutes before adding the tomato purée, tomatoes, thyme, bay leaf, red wine, parmesan and yeast extract. Cook for 20 minutes until thickened. Add a splash of water if needed.\n4. To make the truffle butter, place the shallot and port in a saucepan and boil until reduced. Remove from the heat and whisk in the butter and chopped truffle. Season with salt and pepper. Keep warm or wrap into a log and chill in the fridge to keep for later.\n5. To serve, cook the tagliatelle in a saucepan of boiling water according to packet instructions. Drain and toss the tagliatelle with the truffle butter. Add the bolognese and mix through. Serve with the parmesan.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

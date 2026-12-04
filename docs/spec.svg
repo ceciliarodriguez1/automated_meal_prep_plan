@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" width="760" height="332" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The two main rules of the specification</title>
+<desc id="d">The batch rule: Monday and Tuesday share one lunch and one dinner, Wednesday and Thursday share one lunch and one dinner, Friday has its own. Feedback uses two calls to Claude: step A finds the meals to change and the dislikes, the app saves the dislikes, step B changes only those meals, and the code checks the result.</desc>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#03045e"/></marker><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0077b6"/></marker><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14665a"/></marker><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b00f1c"/></marker><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a5208"/></marker></defs>
+<rect width="760" height="332" fill="#ffffff"/>
+<text x="10" y="20" font-size="12" font-weight="700" fill="#0077b6" text-anchor="start" letter-spacing="0.08em">THE BATCH RULE: COOK ONE TIME, EAT TWO TIMES</text>
+<text x="148" y="46" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">Monday</text>
+<text x="272" y="46" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">Tuesday</text>
+<text x="396" y="46" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">Wednesday</text>
+<text x="520" y="46" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">Thursday</text>
+<text x="644" y="46" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">Friday</text>
+<text x="10" y="82" font-size="13" font-weight="700" fill="#35607f" text-anchor="start">Lunch</text>
+<rect x="90" y="56" width="240" height="42" rx="8" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+<text x="210.0" y="82" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 1, for 2 days</text>
+<rect x="338" y="56" width="240" height="42" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="458.0" y="82" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 2, for 2 days</text>
+<rect x="586" y="56" width="116" height="42" rx="8" fill="#f3ecdc" stroke="#7a5208" stroke-width="1.5"/>
+<text x="644.0" y="82" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 3</text>
+<text x="10" y="134" font-size="13" font-weight="700" fill="#35607f" text-anchor="start">Dinner</text>
+<rect x="90" y="108" width="240" height="42" rx="8" fill="#caf0f8" stroke="#0077b6" stroke-width="1.5"/>
+<text x="210.0" y="134" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 4, for 2 days</text>
+<rect x="338" y="108" width="240" height="42" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="458.0" y="134" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 5, for 2 days</text>
+<rect x="586" y="108" width="116" height="42" rx="8" fill="#f3ecdc" stroke="#7a5208" stroke-width="1.5"/>
+<text x="644.0" y="134" font-size="13" font-weight="600" fill="#03045e" text-anchor="middle">dish 6</text>
+<text x="10" y="196" font-size="12" font-weight="700" fill="#0077b6" text-anchor="start" letter-spacing="0.08em">FEEDBACK: TWO CALLS TO CLAUDE</text>
+<rect x="10" y="210" width="105" height="66" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1.5"/>
+<text x="62.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Your message</text>
+<text x="62.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">plain words</text>
+<polyline points="115,243 135,243" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="137" y="210" width="105" height="66" rx="8" fill="#caf0f8" stroke="#457b9d" stroke-width="1.5"/>
+<text x="189.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Step A</text>
+<text x="189.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">Claude finds the</text>
+<text x="189.5" y="264" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">meals and dislikes</text>
+<polyline points="242,243 262,243" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="264" y="210" width="105" height="66" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1.5"/>
+<text x="316.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Save</text>
+<text x="316.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">the new dislikes</text>
+<text x="316.5" y="264" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">in the database</text>
+<polyline points="369,243 389,243" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="391" y="210" width="105" height="66" rx="8" fill="#caf0f8" stroke="#457b9d" stroke-width="1.5"/>
+<text x="443.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Step B</text>
+<text x="443.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">Claude changes</text>
+<text x="443.5" y="264" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">only those meals</text>
+<polyline points="496,243 516,243" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="518" y="210" width="105" height="66" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1.5"/>
+<text x="570.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">Checks</text>
+<text x="570.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">the code tests</text>
+<text x="570.5" y="264" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">each meal</text>
+<polyline points="623,243 643,243" fill="none" stroke="#457b9d" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a0)"/>
+<rect x="645" y="210" width="105" height="66" rx="8" fill="#d5f0ea" stroke="#14665a" stroke-width="1.5"/>
+<text x="697.5" y="232" font-size="14" font-weight="700" fill="#03045e" text-anchor="middle">New plan</text>
+<text x="697.5" y="249" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">with a note of</text>
+<text x="697.5" y="264" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">what was learned</text>
+<polyline points="443.5,276 443.5,304" fill="none" stroke="#7a5208" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a5)" marker-start="url(#a5)"/>
+<text x="443.5" y="320" font-size="12" font-weight="600" fill="#7a5208" text-anchor="middle">the code puts back each meal that was not in the request</text>
+</svg>

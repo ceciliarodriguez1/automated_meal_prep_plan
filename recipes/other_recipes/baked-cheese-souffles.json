@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 22,
+  "name": "Baked Cheese Soufflés",
+  "tags": [],
+  "category": "Starters",
+  "serves": 3,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the soufflé:\n425ml milk\n1 garlic clove, smashed\n½ onion, cut into wedges\nsmall bunch fresh thyme, roughly chopped\n1 bay leaf\n85g butter, plus extra for greasing\n85g plain flour\n55g mature cheddar, grated\n55g Gruyère, grated\n110g fontina, grated\n1 tbsp Dijon mustard\n6 free-range eggs, separated\nfine semolina, for lining the ramekins\nFor the cheese cream:\n200ml double cream\n100g fontina, grated\n50g Parmesan, grated\nwilted spinach, to serve (optional)",
+  "recipe": "1. To make the soufflé, preheat the oven to 210C/190C Fan/Gas 6½.\n2. Heat the milk, garlic, onion, thyme and bay in a saucepan and then strain the infused milk, discarding the garlic, onion and herbs.\n3. Make a roux by dissolve the butter in a pan and add the flour. Stir until the mixture forms a smooth paste which leaves the sides and base of pan cleanly. Cook for a minimum of 2 minutes to cook out the taste of the flour. Then gradually whisk in the warmed milk, simmer and stir for 5 minutes.\n4. Add the grated cheeses and mustard and stir until the cheeses are melted. Remove from the heat and beat in the egg yolks.\n5. Whisk the egg whites in a clean bowl to stiff peaks and fold into the soufflé mixture.\n6. Line 3 ramekins with butter, a circle of parchment paper and a coating of fine semolina, shaking off the excess. Half-fill a roasting tin with boiling water to make a bain-marie. Spoon the mixture into the ramekins and sit the ramekins in the bain marie. Bake for 25 minutes or until risen.\n7. Meanwhile, to make the cheese sauce, heat the cream in a small saucepan and add the cheeses. Stir until the cheeses are melted and keep warm.\n8. To serve, turn the soufflés out and spoon over the cheese cream. Serve with wilted spinach.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

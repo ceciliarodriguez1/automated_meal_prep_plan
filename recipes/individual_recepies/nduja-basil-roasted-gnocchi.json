@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 277,
+  "name": "'Nduja & Basil Roasted Gnocchi",
+  "tags": [
+    "Pasta"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "total_minutes": 40,
+  "ingredients": "500 g gnocchi\n400 cherry vine tomatoes, halved\n2 clove/s garlic, crushed\n½ unwaxed lemon, zest\n¼ tsp caster sugar\n1 Cooks’ Ingredients Medium Basil Pot, leaves picked\n40 g Cooks’ Ingredients ’Nduja Paste\n3 tbsp olive oil\n4 tbsp double cream\n40 g Parmigiano Reggiano, finely grated",
+  "recipe": "1. Preheat the oven to 200°C, gas mark 6, and bring a kettle of water to the boil. Put the gnocchi in a large bowl and cover with just-boiled water and a pinch of salt. Set aside for 5 minutes.\n2. Meanwhile, put the tomatoes, garlic, lemon zest and sugar in a large roasting tin and tear in ¼ of the basil leaves. Break in the ’nduja in small nuggets, then drain the gnocchi and add to the tin. Season, toss together with the oil and roast for 25-30 minutes. Stir halfway through, adding a splash of water if needed. To serve, stir through the cream and cheese until combined, then grind over black pepper and tear over the remaining basil.",
+  "nutrition": {
+    "kcal": 981,
+    "fat_g": 52,
+    "saturated_fat_g": 20,
+    "carbs_g": 100,
+    "sugar_g": 9.8,
+    "fibre_g": 7.7,
+    "protein_g": 22,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 208,
+  "name": "James Martin's Yorkshire Puds",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 12,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "total_minutes": 40,
+  "ingredients": "200g plain flour\n3 eggs\n300ml milk\n4 tbsp vegetable oil\n200g plain flour\n3 eggs\n300ml milk\n4 tbsp vegetable oil",
+  "recipe": "1. Put 200g plain flour and some seasoning into a large bowl, stir in 3 eggs, one at a time, then slowly whisk in 300ml milk until you have a smooth batter.\n2. Carefully ladle the batter mix into the tin, then bake for 30 mins until well browned and risen.\n3. Chill in the fridge for at least 30 mins or up to a day.\n4. Heat oven to 220C/180C fan/gas 7. Pour 4 tbsp vegetable oil into the holes of a 12-hole muffin tin, then heat the tin in the oven for 5 mins.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

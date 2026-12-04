@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The colour tokens</title>
+<desc id="d">Each colour token of the site as a swatch, with its light value and its dark value.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker></defs>
+<rect width="760" height="580" fill="#ffffff"/>
+<text x="744" y="16" font-size="11" font-weight="400" fill="#35607f" text-anchor="end">left half: light appearance   right half: dark appearance</text>
+<text x="12" y="36" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">SURFACES AND LINES</text>
+<rect x="12" y="44" width="43" height="38" fill="#eef8fb"/><rect x="55" y="44" width="43" height="38" fill="#030a26"/>
+<rect x="12" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="12" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Canvas</text>
+<text x="12" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#EEF8FB</text>
+<text x="12" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#030A26</text>
+<rect x="106" y="44" width="43" height="38" fill="#ffffff"/><rect x="149" y="44" width="43" height="38" fill="#0a1740"/>
+<rect x="106" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="106" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Surface</text>
+<text x="106" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FFFFFF</text>
+<text x="106" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0A1740</text>
+<rect x="200" y="44" width="43" height="38" fill="#dcecf3"/><rect x="243" y="44" width="43" height="38" fill="#13265c"/>
+<rect x="200" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="200" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Fill</text>
+<text x="200" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#DCECF3</text>
+<text x="200" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#13265C</text>
+<rect x="294" y="44" width="43" height="38" fill="#cbe2ec"/><rect x="337" y="44" width="43" height="38" fill="#1b3274"/>
+<rect x="294" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="294" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Fill hover</text>
+<text x="294" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#CBE2EC</text>
+<text x="294" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#1B3274</text>
+<rect x="388" y="44" width="43" height="38" fill="#b7d5e2"/><rect x="431" y="44" width="43" height="38" fill="#24408c"/>
+<rect x="388" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="388" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Fill press</text>
+<text x="388" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#B7D5E2</text>
+<text x="388" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#24408C</text>
+<rect x="482" y="44" width="43" height="38" fill="#c3e6f1"/><rect x="525" y="44" width="43" height="38" fill="#1f3570"/>
+<rect x="482" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="482" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Separator</text>
+<text x="482" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#C3E6F1</text>
+<text x="482" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#1F3570</text>
+<rect x="576" y="44" width="43" height="38" fill="#457b9d"/><rect x="619" y="44" width="43" height="38" fill="#5f8fc0"/>
+<rect x="576" y="44" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="576" y="97" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Control</text>
+<text x="576" y="110" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#457B9D</text>
+<text x="576" y="122" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#5F8FC0</text>
+<text x="12" y="148" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">TEXT</text>
+<rect x="12" y="156" width="43" height="38" fill="#03045e"/><rect x="55" y="156" width="43" height="38" fill="#f1faee"/>
+<rect x="12" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="12" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Ink</text>
+<text x="12" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#03045E</text>
+<text x="12" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#F1FAEE</text>
+<rect x="106" y="156" width="43" height="38" fill="#35607f"/><rect x="149" y="156" width="43" height="38" fill="#a8dadc"/>
+<rect x="106" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="106" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Ink 2</text>
+<text x="106" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#35607F</text>
+<text x="106" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#A8DADC</text>
+<text x="200" y="148" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">SIGNALS</text>
+<rect x="200" y="156" width="43" height="38" fill="#14665a"/><rect x="243" y="156" width="43" height="38" fill="#7fe0c4"/>
+<rect x="200" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="200" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Positive</text>
+<text x="200" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#14665A</text>
+<text x="200" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#7FE0C4</text>
+<rect x="294" y="156" width="43" height="38" fill="#d5f0ea"/><rect x="337" y="156" width="43" height="38" fill="#0d3b3a"/>
+<rect x="294" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="294" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Positive tint</text>
+<text x="294" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#D5F0EA</text>
+<text x="294" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0D3B3A</text>
+<rect x="388" y="156" width="43" height="38" fill="#b00f1c"/><rect x="431" y="156" width="43" height="38" fill="#ff9aa2"/>
+<rect x="388" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="388" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Danger</text>
+<text x="388" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#B00F1C</text>
+<text x="388" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FF9AA2</text>
+<rect x="482" y="156" width="43" height="38" fill="#fde8ea"/><rect x="525" y="156" width="43" height="38" fill="#4a1320"/>
+<rect x="482" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="482" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Danger tint</text>
+<text x="482" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FDE8EA</text>
+<text x="482" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#4A1320</text>
+<rect x="576" y="156" width="43" height="38" fill="#7a5208"/><rect x="619" y="156" width="43" height="38" fill="#f2c55c"/>
+<rect x="576" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="576" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Caution</text>
+<text x="576" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#7A5208</text>
+<text x="576" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#F2C55C</text>
+<rect x="670" y="156" width="43" height="38" fill="#fdf3d7"/><rect x="713" y="156" width="43" height="38" fill="#3a2e0e"/>
+<rect x="670" y="156" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="670" y="209" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Caution tint</text>
+<text x="670" y="222" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FDF3D7</text>
+<text x="670" y="234" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#3A2E0E</text>
+<text x="12" y="260" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">ACCENT</text>
+<rect x="12" y="268" width="43" height="38" fill="#0077b6"/><rect x="55" y="268" width="43" height="38" fill="#48cae4"/>
+<rect x="12" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="12" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Accent</text>
+<text x="12" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0077B6</text>
+<text x="12" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#48CAE4</text>
+<rect x="106" y="268" width="43" height="38" fill="#023e8a"/><rect x="149" y="268" width="43" height="38" fill="#90e0ef"/>
+<rect x="106" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="106" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Accent hover</text>
+<text x="106" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#023E8A</text>
+<text x="106" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#90E0EF</text>
+<rect x="200" y="268" width="43" height="38" fill="#03045e"/><rect x="243" y="268" width="43" height="38" fill="#ade8f4"/>
+<rect x="200" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="200" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Accent press</text>
+<text x="200" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#03045E</text>
+<text x="200" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#ADE8F4</text>
+<rect x="294" y="268" width="43" height="38" fill="#ffffff"/><rect x="337" y="268" width="43" height="38" fill="#03045e"/>
+<rect x="294" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="294" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">On accent</text>
+<text x="294" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FFFFFF</text>
+<text x="294" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#03045E</text>
+<rect x="388" y="268" width="43" height="38" fill="#caf0f8"/><rect x="431" y="268" width="43" height="38" fill="#0b3d73"/>
+<rect x="388" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="388" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Tint</text>
+<text x="388" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#CAF0F8</text>
+<text x="388" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0B3D73</text>
+<rect x="482" y="268" width="43" height="38" fill="#ade8f4"/><rect x="525" y="268" width="43" height="38" fill="#0e4a8a"/>
+<rect x="482" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="482" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Tint hover</text>
+<text x="482" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#ADE8F4</text>
+<text x="482" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0E4A8A</text>
+<rect x="576" y="268" width="43" height="38" fill="#90e0ef"/><rect x="619" y="268" width="43" height="38" fill="#1158a3"/>
+<rect x="576" y="268" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="576" y="321" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Tint press</text>
+<text x="576" y="334" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#90E0EF</text>
+<text x="576" y="346" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#1158A3</text>
+<text x="12" y="372" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">WRITTEN BY HAND</text>
+<rect x="12" y="380" width="43" height="38" fill="#dccbaa"/><rect x="55" y="380" width="43" height="38" fill="#dccbaa"/>
+<rect x="12" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="12" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Edited</text>
+<text x="12" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#DCCBAA</text>
+<text x="12" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#DCCBAA</text>
+<rect x="106" y="380" width="43" height="38" fill="#f3ecdc"/><rect x="149" y="380" width="43" height="38" fill="#3d3523"/>
+<rect x="106" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="106" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Edited tint</text>
+<text x="106" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#F3ECDC</text>
+<text x="106" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#3D3523</text>
+<rect x="200" y="380" width="43" height="38" fill="#eadfc7"/><rect x="243" y="380" width="43" height="38" fill="#4a4029"/>
+<rect x="200" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="200" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Edited hover</text>
+<text x="200" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#EADFC7</text>
+<text x="200" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#4A4029</text>
+<text x="294" y="372" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">FEEDBACK BOXES</text>
+<rect x="294" y="380" width="43" height="38" fill="#a7e8f5"/><rect x="337" y="380" width="43" height="38" fill="#0f4c5c"/>
+<rect x="294" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="294" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Box week</text>
+<text x="294" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#A7E8F5</text>
+<text x="294" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0F4C5C</text>
+<rect x="388" y="380" width="43" height="38" fill="#e3f8fc"/><rect x="431" y="380" width="43" height="38" fill="#155868"/>
+<rect x="388" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="388" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Box week field</text>
+<text x="388" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#E3F8FC</text>
+<text x="388" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#155868</text>
+<rect x="482" y="380" width="43" height="38" fill="#ff7f50"/><rect x="525" y="380" width="43" height="38" fill="#8a3a22"/>
+<rect x="482" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="482" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Box avoid</text>
+<text x="482" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FF7F50</text>
+<text x="482" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#8A3A22</text>
+<rect x="576" y="380" width="43" height="38" fill="#ffe3d8"/><rect x="619" y="380" width="43" height="38" fill="#903f26"/>
+<rect x="576" y="380" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="576" y="433" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Box avoid field</text>
+<text x="576" y="446" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FFE3D8</text>
+<text x="576" y="458" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#903F26</text>
+<text x="12" y="484" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">WHO IS HOME, PLATE</text>
+<rect x="12" y="492" width="43" height="38" fill="#caf0f8"/><rect x="55" y="492" width="43" height="38" fill="#16356f"/>
+<rect x="12" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="12" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Lunch, starch</text>
+<text x="12" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#CAF0F8</text>
+<text x="12" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#16356F</text>
+<rect x="106" y="492" width="43" height="38" fill="#00b4d8"/><rect x="149" y="492" width="43" height="38" fill="#006da8"/>
+<rect x="106" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="106" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Dinner, protein</text>
+<text x="106" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#00B4D8</text>
+<text x="106" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#006DA8</text>
+<rect x="200" y="492" width="43" height="38" fill="#023e8a"/><rect x="243" y="492" width="43" height="38" fill="#90e0ef"/>
+<rect x="200" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="200" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Both, veg</text>
+<text x="200" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#023E8A</text>
+<text x="200" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#90E0EF</text>
+<text x="294" y="484" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">STARS</text>
+<rect x="294" y="492" width="43" height="38" fill="#f5c518"/><rect x="337" y="492" width="43" height="38" fill="#f5c518"/>
+<rect x="294" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="294" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Star</text>
+<text x="294" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#F5C518</text>
+<text x="294" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#F5C518</text>
+<rect x="388" y="492" width="43" height="38" fill="#8a6100"/><rect x="431" y="492" width="43" height="38" fill="#b98900"/>
+<rect x="388" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="388" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Star line</text>
+<text x="388" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#8A6100</text>
+<text x="388" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#B98900</text>
+<rect x="482" y="492" width="43" height="38" fill="#b98900"/><rect x="525" y="492" width="43" height="38" fill="#d9a400"/>
+<rect x="482" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="482" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Star off line</text>
+<text x="482" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#B98900</text>
+<text x="482" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#D9A400</text>
+<text x="576" y="484" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">MIX</text>
+<rect x="576" y="492" width="43" height="38" fill="#023e8a"/><rect x="619" y="492" width="43" height="38" fill="#90e0ef"/>
+<rect x="576" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="576" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Mix 1</text>
+<text x="576" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#023E8A</text>
+<text x="576" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#90E0EF</text>
+<rect x="670" y="492" width="43" height="38" fill="#90e0ef"/><rect x="713" y="492" width="43" height="38" fill="#0353a4"/>
+<rect x="670" y="492" width="86" height="38" rx="6" fill="none" stroke="#457b9d" stroke-width="1"/>
+<text x="670" y="545" font-size="11" font-weight="700" fill="#03045e" text-anchor="start">Mix 2</text>
+<text x="670" y="558" font-size="10" font-weight="400" fill="#03045e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#90E0EF</text>
+<text x="670" y="570" font-size="10" font-weight="400" fill="#35607f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0353A4</text>
+</svg>

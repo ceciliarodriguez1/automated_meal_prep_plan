@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 203,
+  "name": "Instant Coffee Banana Bread",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 6,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "3 very ripe bananas, peeled and roughly chopped\n110g caster sugar (or soft light or dark brown sugar)\n2 free-range eggs, beaten\n1 tbsp instant coffee, dissolved in small amount boiling water, or 1 espresso shot\npinch nutmeg (or cinnamon or 1 tbsp finely chopped stem ginger)\npinch salt\n85g unsalted butter, melted, plus extra for greasing\n225g self-raising flour (or use 225g plain flour and 1 tbsp baking powder)\n100g chocolate, broken into small pieces (optional)",
+  "recipe": "1. Preheat the oven to 190C/170C Fan/Gas 5 and grease a 1 litre loaf tin (or similar-sized round or square cake tin).\n2. Mash the bananas in a bowl with the sugar, eggs, coffee, nutmeg and salt until everything is thoroughly combined. Stir in the butter, flour and chocolate, if using. Pour into the tin and bake for 50 minutes.\n3. Remove from the oven and leave to cool slightly in the tin. Turn out onto a wire rack to cool completely and then serve in slices.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

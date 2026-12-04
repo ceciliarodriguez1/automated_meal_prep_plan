@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 21,
+  "name": "Baked Camembert with garlic bread",
+  "tags": [
+    "starter/snack"
+  ],
+  "category": "Starters",
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "1 whole Camembert, in its box\n1 garlic clove, sliced\n3-4 sprigs fresh thyme\n1 tsp olive oil\nFor the garlic bread\n1 small ciabatta loaf, cut in half\n1 tbsp olive oil\n1 garlic clove, peeled",
+  "recipe": "1. Preheat the oven to 200C/Gas 6.\n2. Remove any plastic packaging from the cheese and place back in its box, leaving the lid off.\n3. Pierce the top of the cheese in several places with a sharp knife and insert pieces of garlic and sprigs of thyme into the slits.\n4. Drizzle the cheese with olive oil and place on a baking sheet, leaving the cheese in its box. Bake in the oven for ten minutes, or until the centre of the cheese is melted.\n5. For the garlic bread, drizzle the cut side of the bread with olive oil and place cut-side down in a hot griddle pan until toasted. Rub the toasted side of the bread with the garlic clove.\n6. Serve the garlic bread with the warm cheese for dipping.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

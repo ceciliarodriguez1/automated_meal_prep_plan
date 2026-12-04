@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 42,
+  "name": "Benjamina's Lemon Drizzle Yoghurt Loaf",
+  "tags": [
+    "cake"
+  ],
+  "category": "Desserts",
+  "serves": null,
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "total_minutes": 60,
+  "ingredients": "175g caster sugar\nZest of 1 lemon\n120ml sunflower oil\n3 medium eggs\n220g plain flour\n2 tsp baking powder\nPinch of salt\n185g plain yoghurt\nLemon glaze:\n150g icing sugar\nJuice of 1 lemon",
+  "recipe": "1. Preheat the oven to 170C fan/gas 3. Grease and line a 900 g loaf tin.\n2. In a large bowl, mix together the sugar and lemon zest. Use your fingertips to rub the zest into the sugar until it resembles wet sand. Pour in the oil and stir to combine.\n3. Beat in the eggs followed by the flour, baking powder and salt. Mix briefly until smooth before stirring in the yoghurt.\n4. Pour into the prepared tin and bake for 45-50 minutes until the cake is a deep golden brown and a skewer inserted into the centre comes out clean. Let the cake cool completely on a wire rack.\n5. To make the glaze: Mix together the icing sugar and lemon juice to get a very thick pourable glaze. If it is too thin, add a little more icing sugar. Pour the glaze on the cake letting it drip down the sides. Let the glaze set a little before slicing.\nNote: This cake is so simple to make it is an easy bake for children to get involved.If you are lucky enough to have any leftover lemon loaf. Slice and layer between sheets of greaseproof paper. Store in an airtight container or freezer bag in the freezer.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

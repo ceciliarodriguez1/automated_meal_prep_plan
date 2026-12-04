@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 572" width="760" height="572" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Rules page</title>
+<desc id="d">The rules are in cards, one card for each category, in two columns. Each rule has a number, its text, the word Move, a pill that shows On or Off, and a cross. A card at the bottom has a box for a new rule and the button Add rule.</desc>
+<rect width="760" height="572" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="570.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="465.4" y="10.0" width="87.9" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="570.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Rules</text>
+<rect x="24.0" y="98.0" width="348.0" height="178.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="130.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Dietary needs</text>
+<text x="350.0" y="128.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="44.0" y="172.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">1</text>
+<text x="66.0" y="172.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">One portion is gluten-free</text>
+<text x="66.0" y="188.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">for pasta and bread.</text>
+<text x="264.0" y="172.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="290.0" y="157.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="312.0" y="172.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="350.0" y="172.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="44" y1="210" x2="352" y2="210" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="234.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">2</text>
+<text x="66.0" y="234.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Do not use a food that a</text>
+<text x="66.0" y="250.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">person at the meal dislikes.</text>
+<text x="264.0" y="234.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="290.0" y="219.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="312.0" y="234.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="350.0" y="234.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="24.0" y="292.0" width="348.0" height="178.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="324.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Nutrition</text>
+<text x="350.0" y="322.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="44.0" y="366.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">3</text>
+<text x="66.0" y="366.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Each meal has vegetables, a</text>
+<text x="66.0" y="382.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">protein and a carbohydrate.</text>
+<text x="264.0" y="366.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="290.0" y="351.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="312.0" y="366.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="350.0" y="366.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="44" y1="404" x2="352" y2="404" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="428.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">4</text>
+<text x="66.0" y="428.0" font-size="12.5" font-weight="400" fill="#35607f" text-anchor="start">No deep-fried food.</text>
+<text x="264.0" y="428.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="290.0" y="413.0" width="34.0" height="22.0" rx="11" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="307.0" y="428.0" font-size="10.5" font-weight="600" fill="#35607f" text-anchor="middle">Off</text>
+<text x="350.0" y="428.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="388.0" y="98.0" width="348.0" height="178.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="408.0" y="130.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Planning the week</text>
+<text x="714.0" y="128.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="408.0" y="172.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">5</text>
+<text x="430.0" y="172.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Cook each dish one time and</text>
+<text x="430.0" y="188.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">eat it two times.</text>
+<text x="628.0" y="172.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="654.0" y="157.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="676.0" y="172.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="714.0" y="172.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<line x1="408" y1="210" x2="716" y2="210" stroke="#c3e6f1" stroke-width="1"/>
+<text x="408.0" y="234.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">6</text>
+<text x="430.0" y="234.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Friday dinner is quick.</text>
+<text x="628.0" y="234.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="654.0" y="219.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="676.0" y="234.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="714.0" y="234.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<rect x="388.0" y="292.0" width="348.0" height="116.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="408.0" y="324.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Cooking</text>
+<text x="714.0" y="322.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<text x="408.0" y="366.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">7</text>
+<text x="430.0" y="366.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">Most dishes take 40 minutes</text>
+<text x="430.0" y="382.0" font-size="12.5" font-weight="400" fill="#03045e" text-anchor="start">or less.</text>
+<text x="628.0" y="366.0" font-size="9" font-weight="600" fill="#03045e" text-anchor="start">Move</text>
+<rect x="654.0" y="351.0" width="44.0" height="22.0" rx="11" fill="#a6bbd6" stroke="none" stroke-width="1.2"/>
+<text x="676.0" y="366.0" font-size="10.5" font-weight="600" fill="#03045e" text-anchor="middle">✓ On</text>
+<text x="714.0" y="366.8" font-size="14" font-weight="400" fill="#35607f" text-anchor="middle">×</text>
+<circle cx="176" cy="124" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="176.0" y="127.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="350" cy="108" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="350.0" y="111.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="34" cy="170" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="34.0" y="173.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="254" cy="156" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="254.0" y="159.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="302" cy="143" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="302.0" y="146.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="350" cy="152" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="350.0" y="155.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="24.0" y="486.0" width="712.0" height="64.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="523.0" font-size="13.5" font-weight="600" fill="#35607f" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">8</text>
+<rect x="66.0" y="504.0" width="552.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<rect x="640.2" y="505.0" width="75.8" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="678.1" y="522.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Add rule</text>
+<circle cx="24" cy="518" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="24.0" y="521.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 80,
+  "name": "Cheesy Garlic Bread with Red Onion Chutney",
+  "tags": [],
+  "category": "Bread",
+  "serves": 16,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "ingredients": "1 olive oil and garlic flatbread\n5 slices taleggio\n16 walnut halves\n4 tsp caramelised red onion chutney\n5 rosemary sprigs",
+  "recipe": "1. Top the flatbread with the taleggio, walnut halves, chutney and rosemary sprigs, then bake as per the pack instructions, until crisp and the cheese is bubbling.\n2. Cut into 16 bite-sized pieces and serve immediately. Store any leftovers chilled for 1 day; reheat until hot.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 47,
+  "name": "Blueberry Tart",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 8,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the tart:\n1kg fresh blueberries\n50ml crème de cassis\n100g ground almonds\n1 blind-baked 25cm tart case\nFor the custard:\n150ml crème fraîche\n2 free-range eggs\n1 vanilla pod, split\n70g icing sugar",
+  "recipe": "1. Preheat the oven to 200C/180C Fan/Gas 6. Tip the blueberries and cassis into a wide pan set over a medium heat. Heat until the blueberries start to pop, then transfer everything to a bowl.\n2. Sprinkle the almonds over the base of the tart shell. Add the warm blueberries, reserving some to decorate.\n3. Combine all the custard ingredients together in a large jug. Mix well, then pour the custard over the blueberries in the tart shell. Bake in the oven for 25 minutes.\n4. Serve the tart in slices with the reserved warm blueberries.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

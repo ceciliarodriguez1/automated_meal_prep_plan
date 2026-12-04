@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 7,
+  "name": "Apple Crumble and Caramel Tart",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 6,
+  "prep_minutes": 120,
+  "cook_minutes": 120,
+  "total_minutes": 240,
+  "ingredients": "For the pastry:\n280g plain flour\n230g unsalted butter\n2 free-range egg yolks\n115g icing sugar\n1 lemon, zest only\npinch salt\nFor the filling:\n200g caster sugar\n6 Braeburn apples, peeled, cored and cut into 6 or 8 pieces\n1 vanilla pod, split\n400ml dulce de leche\nFor the topping:\n50g blanched almonds\n60g plain flour\n40g fine polenta\n50g caster sugar\n75g cold butter, grated\n2 drops vanilla extract\nTo serve:\nicing sugar, to dust\nclotted cream",
+  "recipe": "1. To make the pastry, add all the ingredients to a food processor and blend until it comes to a dough, wrap in cling film and rest in the fridge for at least an hour. Remove from the fridge and roll out to 1cm thickness on a lightly floured surface and then line a 30cm tart tin, chill in the fridge then blind bake for 20 minutes until pale golden in colour. Allow to cool.\n2. To make the filling, heat a large sauté pan to hot and add the sugar to the dry pan, cook until you have a dark caramel. (CAUTION: boiling sugar is extremely hot. Handle very carefully. Use a deep pan to avoid bubbling over.)\n3. Add the apples and vanilla and salt to the pan. Allow to stew a bit in the caramel to soften, around 10 minutes.\n4. To assemble, fill the bottom of the baked tart shell with the dulce de leche followed by the caramel apples.\n5. To make the topping, preheat the oven to 200C/180C Fan/Gas 6.\n6. Place the almonds in a small frying pan over a medium heat and toast until fragrant, then use a food processor to blend into a coarse crumb. Add to a bowl and mix with the flour, polenta and sugar. Use your fingertips to gently rub in the butter.\n7. Spread over a baking tray and chill in the fridge until firm.\n8. Break up the crumble, then bake for 30 minutes or so until golden brown. Crumble with your fingers and set aside.\n9. When ready to serve, sprinkle the crumble topping over the assembled tart. Dust with icing sugar and serve with the clotted cream.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

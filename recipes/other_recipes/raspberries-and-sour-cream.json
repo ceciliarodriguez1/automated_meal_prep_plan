@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 346,
+  "name": "Raspberries and Sour Cream",
+  "tags": [],
+  "category": "Desserts",
+  "serves": null,
+  "prep_minutes": 30,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "400g raspberries (fresh or frozen)\n50g caster sugar\n400g sour cream",
+  "recipe": "1. Put the raspberries in a bowl and sprinkle them with the sugar. Use a fork and smash them, not until they're an unrecognizable mash, just gently broken down and crushed. Wait a few minutes for them to release their juicy potential.\n2. Spoon a little bit of sour cream into a serving mug, cup, glass, or bowl. Top with a little bit of the crushed raspberries.\n3. Repeat this one or two times, depending on how large your vessel is. You can swirl this together after it’s been layered or leave it parfait style.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

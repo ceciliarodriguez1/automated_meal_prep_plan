@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 99,
+  "name": "Chili Lime Chicken",
+  "tags": [
+    "chicken",
+    "chili"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": "2 large chicken breast (450-550 g)\n1 tbsp olive oil\n1 tbsp chili lime marinade\n1/2 tsp cumin\n1/2 tsp paprika\n1/4 tsp salt\n1/4 tsp black pepper\nChili Lime Marinade\n60 ml olive oil\n120 ml cilantro, chopped\nJuice from 1 lime\n1 tbsp honey\n2 cloves garlic, minced\n1/2 tsp red chili flakes\n1 red chili pepper, thinly sliced\nPinch salt",
+  "recipe": "1. Prepare the chili lime marinade by combining all of the ingredients together in a bowl. Mix together well.\n2. Slice your chicken breast in half, lengthwise, then cut into smaller pieces. Add the chicken to a large bowl and mix with 1 tbsp olive oil, 1 tbsp chili lime marinade and the listed spices. Toss to combine. You can marinate the chicken until ready to grill, or cook right away.\n3. Heat a large skillet on medium heat then drizzle lightly with olive oil. Cook the chicken on medium heat for about 10-12 minutes total, flipping halfway through. Near the end of cook time, spoon some of the marinade over the chicken while still in the pan.\n4. Transfer the chicken to a plate and top with remaining marinade.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

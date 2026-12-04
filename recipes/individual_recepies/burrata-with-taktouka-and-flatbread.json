@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 63,
+  "name": "Burrata with Taktouka and Flatbread",
+  "tags": [
+    "taktouka"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 120,
+  "total_minutes": 150,
+  "ingredients": "2 green peppers\n4 tbsp olive oil, plus extra for frying\n2 x 400g tins whole plum tomatoes, drained and juice reserved\n4 garlic cloves, sliced\n½ tsp sweet smoked paprika\n½ tsp Aleppo pepper (pul biber)\n½ tsp tsp ground coriander\n½ tsp tsp ground cumin\nchopped flatleaf parsley\nchopped fresh coriander\n2 balls burrata\npitta breads or flatbreads, to serve\nsalt and freshly ground black pepper",
+  "recipe": "1. Preheat the oven to 220C/200C Fan/Gas 7. Rub the peppers with half the olive oil and place in a roasting tin. Place the drained tomatoes in a separate wide pan, add the remaining olive oil and season with salt and freshly ground black pepper.\n2. Transfer both tins to the oven and roast for 1 hour, allowing the peppers and tomatoes to blacken and blister.\n3. Remove and allow to cool, then skin and de-seed the peppers. Chop the flesh into medium-sized dice and set aside.\n4. Heat a little oil in a frying pan over a medium heat and fry the sliced garlic until golden. Add the spices and then the diced peppers and blackened tomatoes. Add the reserved tomato juice, and cook on a high heat for 5 minutes until reduce to a thick consistency. Taste and season with salt and freshly ground black pepper.\n5. Stir in the fresh herbs then pour into 2 large serving bowls. Place the burrata in the middle of each bowl. Serve with pitta or flatbreads.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

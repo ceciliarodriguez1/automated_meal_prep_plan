@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 333,
+  "name": "Potato, Comté and Lobster Gratin",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the potato, Comté and lobster gratin\n2 tbsp olive oil\n30g salted butter\n2 shallots, finely chopped\n3 garlic cloves, minced\n2 tbsp vermouth\n3 Maris Piper potatoes, peeled and diced\n1 tbsp roughly chopped tarragon\n1 tsp roughly chopped thyme\n200ml double cream\n200ml full-fat milk\n1 bay leaf\n150g Comté, grated\n150g Parmesan, grated\n1 cooked lobster, meat cut into 3cm, shells reserved and cut in half lengthways\nhandful stale breadcrumbs\nsalt and freshly ground black pepper\nFor the salad:\n2 tbsp roughly chopped chives\n2 tbsp tarragon leaves\n2 tbsp parsley leaves\n2 tbsp dill fronds\n3 tbsp olive oil\n1 tbsp Chardonnay vinegar\n1 tsp Dijon mustard",
+  "recipe": "1. Heat a large saucepan over a medium heat. Add the olive oil and butter and fry the shallots and garlic for about 10 minutes, until softened but without any colour. Add the vermouth and reduce to almost nothing, then add the potatoes, tarragon and thyme and cook for another 5 minutes, without any of the ingredients taking on any colour. Add the cream, milk and bay leaf and simmer for 3–4 minutes. Stir in the cheeses, reserving 50g of Parmesan for later. Taste and season.\n2. Preheat the grill to high.\n3. Stir in the cooked lobster meat and allow the gratin mixture to cool a little before piling it back into the lobster shells. Top with the rest of the Parmesan and the breadcrumbs. Grill until golden and crisp, taking care not to burn the top.\n4. To make the salad, mix all the herbs in a bowl. Mix together the oil, vinegar and mustard in another bowl, and season with salt and pepper.\n5. Dress the salad with the dressing and serve alongside the gratin.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

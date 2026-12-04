@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 262,
+  "name": "Meltin' Mustardy Beef",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 8,
+  "prep_minutes": null,
+  "cook_minutes": 248,
+  "total_minutes": null,
+  "ingredients": "900 g shin of beef , bone out (ask your butcher for the bone)\n500 g carrots\n2 onions\n120 ml Worcestershire sauce\n2 heaped tsp wholegrain mustard",
+  "recipe": "1. Preheat the oven to 160ºC/gas 3. Place a large shallow casserole pan on a high heat, with a large non-stick frying pan on a high heat alongside. Dice the beef into 5cm chunks and toss with a generous amount of black pepper and a pinch of sea salt, then dry fry in the hot frying pan with the bone for 8 minutes.\n2. Meanwhile, wash and trim the carrots, chop into 5cm chunks, and place in the casserole pan with 1 tablespoon of olive oil. Peel and quarter the onions and break apart into petals, straight into the pan, stirring regularly. When the meat is nicely coloured, tip it into the casserole pan, then stir in the Worcestershire sauce and mustard, and cover with 800ml of boiling kettle water.\n3. Cover, then cook in the oven for 4 hours, or until the beef is meltingly tender. Loosen with a splash of water, if needed. Taste, season to perfection, and serve.",
+  "nutrition": {
+    "kcal": 348,
+    "fat_g": 18,
+    "saturated_fat_g": 6.4,
+    "carbs_g": 13.4,
+    "sugar_g": 11.8,
+    "fibre_g": 1.6,
+    "protein_g": 34,
+    "salt_g": 1.5
+  },
+  "active": true
+}

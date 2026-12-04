@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 56,
+  "name": "Broccoli and Stilton Soup",
+  "tags": [
+    "soup"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "total_minutes": 40,
+  "ingredients": "350g broccoli, florets and stalks cut into small pieces\n400ml vegetable stock\n25g butter\n4 spring onions, finely sliced\n50g Stilton, crumbled, or to taste\n100ml double cream\nsalt and freshly ground black pepper\npinch freshly grated nutmeg\nFor the croûtons\n4 slices French bread\n100g Stilton, sliced",
+  "recipe": "1. For the soup, place the pieces of broccoli into a glass bowl. Pour over the vegetable stock.\n2. Cover the bowl with cling film and place in the microwave. Cook on full power for four minutes, or until tender.\n3. Meanwhile, heat a frying pan until hot then add the butter. When it starts to foam, add the spring onions and cook for one minute.\n4. Transfer the cooked broccoli and stock to a food processor. Add the fried spring onions, Stilton and cream and blend until smooth.\n5. Transfer the blended mixture to a pan and bring gently to a simmer.\n6. Meanwhile, for the croûtons, toast the French bread under a grill until golden-brown on each side.\n7. Top the grilled bread with the slices of Stilton and return to the grill until golden-brown and bubbling.\n8. Season the soup with salt, freshly ground black pepper and a pinch of nutmeg.\n9. Divide the soup equally among four warm bowls and top each with a Stilton croûton. Serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

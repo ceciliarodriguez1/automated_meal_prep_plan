@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 309,
+  "name": "Piadina with Crispy Lamb",
+  "tags": [
+    "Lamb",
+    "flatbread/roll"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 60,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "For the crispy lamb:\n1 rack of lamb breast or belly\n1 onion, roughly chopped\n1 rosemary sprig\n1 celery stick, roughly chopped\n6 garlic cloves, chopped\n600ml chicken or lamb stock\n2 tbsp olive oil\n6 sage leaves\n1 tbsp capers, chopped\n4 large spinach leaves, roughly chopped\n1 lemon, halved\nfew mint sprigs, chopped\nsalt and freshly ground black pepper\nFor the piadina\n250g plain flour, plus extra for dusting\n15g lard\n1 tsp salt",
+  "recipe": "1. To make the crispy lamb, preheat the oven to 150C/130C Fan/Gas 2. Place the lamb in a deep roasting tin with the onion, rosemary, celery, half of the garlic and the stock. Season well with salt and pepper. Cover with kitchen foil and roast for 2 hours until tender. Leave to rest.\n2. Cut the lamb into 1cm cubes. Heat the oil in a frying pan and fry the lamb with the sage leaves until crisp. Add the remaining garlic, capers and spinach. Cook until the spinach is just wilted and immediately remove from the heat. Squeeze over the lemon and scatter over the mint. Season generously with salt and pepper.\n3. Meanwhile, to make the piadina, mix all of the ingredients together in a large bowl to form a dough. Knead the dough for 10 minutes. Place in a bowl, cover and leave to rest for 30 minutes at room temperature. Divide the dough into balls (about the size of golf balls), then roll out very thinly into flatbreads on a floured surface. Place a large frying pan over a high heat and dry fry the flatbreads on both sides until slightly blackened and crisp. Keep warm.\n4. Fill the piadina with the lamb mixture. Fold over and serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

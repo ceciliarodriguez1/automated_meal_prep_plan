@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 196,
+  "name": "Homemade Baked Greek Fries Recipe with Feta Cheese",
+  "tags": [],
+  "category": "Sides",
+  "serves": 6,
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "total_minutes": 60,
+  "ingredients": "5 Russet potatoes, cut into strips\n150g feta cheese\n1/2 red onion, chopped\n1 tomato, diced\njuice of half a lemon\n1 tsp dried oregano\nchopped parsley for garnish\nsalt\nolive oil\nvegetable oil for frying (optional)",
+  "recipe": "1. To make this super easy Greek fries recipe, start by preparing the potatoes. Wash and peel the potatoes and cut into strips. At first slice the potatoes lengthwise into 1/2 cm slices and then cut each slice into strips. Place the potatoes in a large bowl with plenty of water to cover them.\n2. Now it’s time to make a decision. Greek fries can be either fried or baked (for a healthier version).\n3. If you choose to bake your Greek fries, then layer a large baking tray with parchment paper and pour in 2-3 tbsps of olive oil. Place the tray in the oven and preheat at 200C.\n4. As soon as your oven is well preheated, drain and dry the potatoes and remove the baking tray from the oven. Place the potatoes on the baking sheet and season with salt and dried oregano. Toss the potatoes around to get them coated with the oil (add some more oil if necessary) and layer them evenly on the baking sheet.\n5. Bake the potatoes for about 45 minutes to 1 hour, depending on size, until golden and crispy.\n6. For the topping of the Greek fries use crumbled feta cheese, chopped red onions, and chopped tomatoes. Sprinkle with dried oregano and chopped parsley and squeeze over just a little bit lemon juice.\n7. Enjoy your Greek fries while still warm with some gyros and tzatziki sauce!",
+  "nutrition": {
+    "kcal": 255,
+    "fat_g": 10.2,
+    "saturated_fat_g": 4.5,
+    "carbs_g": 35.1,
+    "sugar_g": 3.2,
+    "fibre_g": 2.8,
+    "protein_g": 7.7,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 409,
+  "name": "Spaghetti Alle Vongole",
+  "tags": [
+    "pasta"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "1kg clams\n350g of spaghetti\n3 tbsp of extra virgin olive oil\n3 garlic cloves, sliced\n1/2 red chilli, deseeded and finely diced\n80ml of white wine\n1 handful of parsley, chopped\nsalt",
+  "recipe": "1. Clean the clams by leaving to soak in heavily salted water (it should be salty enough to taste like sea water) for 20 minutes. The clams will naturally filter out any grit and sand. If they are particularly sandy, repeat the process with a fresh batch of salted water. After this process, leave to soak in unsalted cold water for 10 minutes to rinse off any excess salt they have absorbed\n2. Cook the spaghetti in salted boiling water until very al dente – about 2 minutes under the recommended cooking instructions\n3. Heat the olive oil in a large frying pan with a lid. Gently sauté the garlic slices and fresh chilli until soft but not coloured\n4. Add the clams to the pan followed by the white wine. Turn up the heat and cover with a lid\n5. Give the pan a shake every 20 seconds, the clams should be cooked after 2 minutes or so. Take the pan off the heat and discard any clams which haven’t opened, and any empty shells\n6. When ready, drain the pasta, reserving 240 ml of the cooking water. Toss the spaghetti through the white wine and clam sauce until well-coated, adding some of the reserved cooking water if needed\n7. Stir through the fresh parsley and leave for a minute or two for the pasta to absorb the flavours. Serve with a crisp glass of white wine",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

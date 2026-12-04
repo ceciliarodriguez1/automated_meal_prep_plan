@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 355,
+  "name": "Ribollita Tuscan Soup",
+  "tags": [
+    "soup"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 720,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "For the beans:\n200g dried broad beans, soaked overnight\n200g dried borlotti beans, soaked overnight\n1 onion, chopped\n1 carrot, peeled and chopped\n1 celery stick, chopped\n300g unsmoked pancetta with rind\n1 rosemary sprig\n2 garlic cloves, left whole\nFor the sofrito:\n2 tbsp olive oil, plus extra for drizzling\n1 onion, diced\n1 carrot, peeled and diced\n2 celery sticks, diced\n3 garlic cloves, minced\n1 rosemary sprig\n2 bay leaves\n1 potato, peeled and diced\n½ turnip, peeled and diced\n500ml vegetable stock\nFor the ribollita\n1 head cavolo nero, roughly chopped and blanched\n4 slices day-old sourdough bread\n50g Parmesan, grated",
+  "recipe": "1. To make the beans, place the beans in a large casserole or saucepan with the onion, carrot, celery, pancetta, rosemary and garlic and cover with water. Cook for around 1½–2 hours or until the beans are soft. Leave to cool in the cooking liquid. Sieve the beans into a bowl, reserving the cooking liquid and pick out the pancetta to shred. Discard the cooked veg and herbs.\n2. Preheat the oven to 180C/160C Fan/Gas 4.\n3. To make the sofrito, heat the oil in a large ovenproof casserole and sweat the onion, carrot, celery and garlic for 10 minutes. Add the rosemary, bay leaves, potato and turnip to the casserole and fry for a couple of minutes. Tip the beans, pancetta and their cooking liquid into the casserole. Add enough of the vegetable stock to just cover the soup. Cover with a lid and cook in the oven for 1 hour. Top up with more stock if needed during cooking. Remove the casserole from the oven but leave the oven on.\n4. To make the ribollita, pick out the herbs from the soup and purée half of it in a blender or food processor, then mix with the unblended half. Stir in the cavolo nero. Ladle a third of the soup into a large, ovenproof dish and top with half of the bread. Ladle over more soup, then the remaining bread. Ladle over the rest of the soup, grate over the Parmesan and drizzle over a generous glug of olive oil. Bake for 30–40 minutes or until it forms a crust. Serve in warm soup bowls.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

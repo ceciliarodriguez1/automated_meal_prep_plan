@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 291,
+  "name": "One-Step No-Churn Coffee Ice Cream",
+  "tags": [
+    "pud"
+  ],
+  "category": "Desserts",
+  "serves": null,
+  "prep_minutes": null,
+  "cook_minutes": null,
+  "total_minutes": null,
+  "ingredients": "300 ml double cream\n175 g condensed milk\n2 tbsp instant espresso powder\n2 tbsp espresso liqueur",
+  "recipe": "1. Whisk all the ingredients together until soft peaks form, and you have a gorgeous, caffe-latte-coloured airy mixture, and then fill 2 x 500ml airtight containers, and freeze for 6 hours or overnight. Serve straight from the freezer.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

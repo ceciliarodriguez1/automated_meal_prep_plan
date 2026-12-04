@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 103,
+  "name": "Chilli & Turmeric Chicken",
+  "tags": [
+    "chicken",
+    "chili"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "total_minutes": 35,
+  "ingredients": "550 g chicken thigh fillets\n1 tbsp ground turmeric\n5 tbsp vegetable oil\n½ tbsp cornflour\n2 tsp fine salt\n1 small onion, roughly chopped\n3 clove/s garlic, peeled\n30 g ginger, peeled and roughly chopped\n5 mixed Thai chillies, stems removed\n160 ml cans coconut cream\n2 tbsp tamarind paste\n260 g fresh spinach\n1 lime, juice of ½, rest in wedges\nSteamed jasmine rice, to serve (optional)",
+  "recipe": "1. Cut the chicken thigh fillets into roughly 2.5cm chunks and put in a large bowl. Add the turmeric, 1 tbsp oil, the cornflour and 1 tsp salt. Mix together thoroughly, making sure the fillets are as evenly coated as possible. Cover and marinate in the fridge for at least 30 minutes (up to 24 hours), until you are ready to use.\n2. Put the onion, garlic and ginger into a food processor; pulse until finely chopped. Drizzle the remaining 4 tbsp oil into a large nonstick wok or frying pan and add the onion mixture and ½ tsp salt. Set over a medium heat and fry for 10 minutes, stirring frequently, until softened. Meanwhile, finely chop the chillies in the same processor bowl (no need to wash it).\n3. Add the marinated chicken and chopped chillies to the pan. Stir fry over a medium heat for 8 minutes, until the chicken is cooked through, no pink meat remains and the juices run clear. Pour over the coconut cream, tamarind paste and remaining ½ tsp salt and bring to the boil. As soon as it comes to the boil, turn off the heat, add the spinach and stir through until it wilts. Add the lime juice before serving with rice, if liked.",
+  "nutrition": {
+    "kcal": 612,
+    "fat_g": 45,
+    "saturated_fat_g": 19.1,
+    "carbs_g": 11,
+    "sugar_g": 5.6,
+    "fibre_g": 2.1,
+    "protein_g": 39,
+    "salt_g": null
+  },
+  "active": true
+}

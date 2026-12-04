@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 276,
+  "name": "Mouth-Numbing Noodles",
+  "tags": [
+    "noodles"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "total_minutes": 40,
+  "ingredients": "For the noodles:\n200g wheat udon noodles\n3 tbsp crunchy peanut butter\n3 tbsp toasted sesame oil\nsalt and freshly ground black pepper\nFor the cabbage pickle:\n150g red cabbage (about ⅓ red cabbage), shredded\n¼ cucumber, deseeded and chopped\nhandful mint leaves, roughly chopped\n2 tbsp rice vinegar\n2 tbsp toasted sesame oil\n½ tbsp white sesame seeds, plus extra to garnish\n½ tbsp black sesame seeds, plus extra to garnish\nFor the mouth-numbing chilli oil\n1 tbsp Sichuan peppercorns\n1½ tbsp dried chilli flakes\n5 tbsp rapeseed oil\n2 garlic cloves, minced\n1 tsp caster sugar\n⅓ tsp salt",
+  "recipe": "1. To make the noodles, bring a saucepan of water to the boil and cook the noodles according to the packet instructions. Drain, rinse under cold water and drain again. Set aside.\n2. To make the cabbage pickle, put the cabbage, cucumber and mint in a bowl. Add the vinegar, sesame oil and a large pinch of salt, and mix with your hands. Scatter with the sesame seeds and set aside.\n3. To make the mouth-numbing chilli oil, place the peppercorns and chilli flakes in a blender or spice grinder and blitz to a rough powder. Heat the oil in a frying pan over a medium heat and add the garlic, sugar, salt and the peppercorns and chilli mixture. Bubble gently for a couple of minutes then take off the heat.\n4. In a large bowl, mix the peanut butter, sesame oil and a third of a teaspoon of salt. Add a couple of tablespoons of the mouth-numbing chilli oil, mix again and add the noodles. Toss with your hands and season to taste.\n5. To serve, transfer the noodles to a serving platter (or four shallow bowls) and top with a handful of the cabbage pickle. Add a drizzle of the mouth-numbing chilli oil, depending on how much heat you like, and scatter with more sesame seeds.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

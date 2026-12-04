@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 354,
+  "name": "Rib of Beef with Red Wine Sauce",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 6,
+  "prep_minutes": null,
+  "cook_minutes": 150,
+  "total_minutes": null,
+  "ingredients": "For the beef:\n1 (3kg) 3-bone rib of Aberdeen Angus beef\n1 Carrot, roughly chopped\n1 Onion, peeled and roughly chopped\nA pinch Salt and freshly-ground black pepper\n800ml Water\nFor the red wine sauce:\n2 tbsp Butter, unsalted\n2 Small shallots, finely-sliced\n100g Button mushrooms, finely-sliced\n250ml Red wine\n350ml Brown chicken stock\n1 Tarragon leaf",
+  "recipe": "For the beef:\n1. Preheat the oven to 170°C.\n2. Scatter the chopped carrot and onion over the bottom of the roasting tray with any beef trimmings. Season the beef with salt and pepper. Rub this in well.\n3. Place the beef on top of the vegetables and cook in the preheated oven for 30 minutes.\n4. Pour in 600ml of the water and continue to cook for 1.5 hours.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

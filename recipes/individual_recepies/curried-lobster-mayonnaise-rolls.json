@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 142,
+  "name": "Curried Lobster Mayonnaise Rolls",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the pickled cucumber:\n120ml cider vinegar\n80g caster sugar\n1 tsp salt\n1 star anise\n1 tsp black onion seeds\n1 tsp mustard seeds\n1 tsp chopped fresh dill\n1 cucumber, seeds removed and diced\nFor the lobster:\n1 whole cooked lobster (about 700g), claws left whole, meat removed from the tail\n2 tbsp chopped fresh dill\n2 brioche sub rolls, split, to serve\nFor the curried mayonnaise:\n100ml vegetable oil, plus 1 tbsp for frying and extra if needed\n½ banana shallot, peeled and very finely chopped\n1 tsp mild curry powder\n2 free-range egg yolks\n1 tsp Dijon mustard\nsplash white wine vinegar\nsalt\nFor the garlic butter:\nlarge knob butter\n1 garlic clove, minced\nfreshly ground black pepper\nFor the fries:\n2 potatoes, peeled, cut into shoestring fries and soaked in cold water\nvegetable oil, for deep frying",
+  "recipe": "1. To make the pickled cucumber, place all of the ingredients, except the cucumber, in a saucepan with 150ml water. Simmer for 2–3 minutes. Leave to cool slightly, then put the cucumber in a large bowl and pour the liquid over. Chill in the fridge for at least an hour.\n2. To make the curried mayonnaise, heat 1 tablespoon oil in a frying pan and softly fry the shallots until soft. Add the curry powder and cook for a further 2 minutes. Leave the shallot mixture to cool, then transfer to a bowl with the egg yolks, mustard, vinegar and a pinch of salt. Gradually whisk in the oil to make a mayonnaise, ensuring each drop of oil is fully incorporated before adding more.\n3. To make the garlic butter, mix the butter and garlic together and season with salt and pepper.\n4. To prepare the lobster, keep the claws whole and cut the lobster tail into big chunks. Heat half the garlic butter in a frying pan and gently cook the lobster for less than 1 minute, just to heat through. Add some of the dill and remove from the heat. Drain away any excess butter.\n5. To make the fries, preheat a deep fat fryer to 180C. (CAUTION: hot oil can be dangerous. Do not leave unattended.) Drain the potatoes and drop into the hot oil, cooking for 2–3 minutes until golden, then carefully remove and transfer to kitchen paper to drain. Toss the fries in the remaining garlic butter and season with salt and plenty of black pepper.\n6. Fold the lobster tail meat into the curried mayonnaise. Fill the sub rolls with the curried lobster, with a lobster claw at one end, topped with pickled cucumber, more dill and fries (or serve the fries on the side).",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

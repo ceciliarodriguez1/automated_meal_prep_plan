@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 304,
+  "name": "Peach, Manchego and Serrano Ham Salad",
+  "tags": [
+    "salad"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "ingredients": "3 tbsp light olive oil\n3 slices serrano ham, roughly chopped\n2 tbsp pine nuts\n½ red onion, sliced\n3 tbsp sherry vinegar\n1 tbsp runny honey\n4 tbsp spanish extra-virgin olive oil\n6 (approx.) peaches, destoned and cut into wedges\n50g manchego, shaved with a vegetable peeler",
+  "recipe": "1. Heat the light olive oil in a frying pan over a low heat. Fry the ham and pine nuts for 5 mins or until crispy and golden. Remove from the heat.\n2. Stir in the onion, vinegar and honey. Cool, then stir in the extra-virgin olive oil with a pinch of salt.\n3. Spread out the peaches on a serving platter and spoon over the serrano and onion mixture. Scatter over the manchego and serve.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

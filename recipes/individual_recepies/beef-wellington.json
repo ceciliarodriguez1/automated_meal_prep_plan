@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 40,
+  "name": "Beef Wellington",
+  "tags": [
+    "beef"
+  ],
+  "category": null,
+  "serves": 10,
+  "prep_minutes": null,
+  "cook_minutes": 40,
+  "total_minutes": null,
+  "ingredients": "1 White onion, finely-chopped\n1 Sprig of thyme\n1 leaf Bay\n30g Unsalted butter\n2 pinches Sea salt\n2 pinches Pepper, ground black\n2 cloves Garlic, finely-chopped\n500g Flat mushrooms, chopped finely in a food processor\n10g Flat leaf parsley, finely-chopped\n2g Tarragon leaves, finely-chopped\n1kg Beef fillet\n2 pinches Sea salt\n2 pinches Pepper, ground black\n30ml Vegetable oil\n6 slices Parma ham\n500g Puff pastry, all butter, rolled to 15cm x 30cm and ½ cm thick\n2 Egg yolks\n1 pinch Salt\nFor the red wine sauce:\n2 tbsp Butter, unsalted\n2 small Shallots, finely-sliced\n100g Button mushrooms, finely sliced\n250ml Red wine\n350ml Brown chicken stock\n1 Tarragon leaf",
+  "recipe": "1. In a large sauté pan, on a medium heat, gentle sweeten the onions and herbs in the butter with a couple of pinches of salt and pepper for 5 minutes covered with a lid.\n2. Once they are translucent and soft, remove the lid, increase the heat to high, add the garlic and cook for 20 seconds, constantly stirring to reduce the liquid from the onions and cook out the raw garlic.\n3. Add the finely chopped mushrooms and cook for 10 minutes stirring all the time until they are cooked through, and all the moisture has evaporated.\n4. Add the chopped herbs and spoon the mixture onto a tray and leave to cool before placing in the fridge to firm up.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

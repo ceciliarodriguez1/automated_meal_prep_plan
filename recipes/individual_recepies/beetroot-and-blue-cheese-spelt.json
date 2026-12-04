@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 41,
+  "name": "Beetroot and Blue Cheese Spelt",
+  "tags": [],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "200g pearled spelt\n300g vacuum-packed beetroot, steamed, ready-to-eat and chopped into small chunks\n3 tbsp live plain yoghurt\n20g fresh dill, finely chopped, plus a few sprigs to garnish\n1 lemon, juice only\n1 tbsp extra virgin olive oil\nhandful walnuts, roughly chopped and toasted\n100g blue cheese, such as gorgonzola or creamy Irish blue cheese, crumbled\nsalt and freshly ground black pepper",
+  "recipe": "1. Cook the spelt according to the packet instructions. It usually needs to be boiled for just under 30 minutes, or until tender. Drain and set aside.\n2. Place the beetroot in a bowl. Mix the spelt with the beetroot, then add the yoghurt, dill, lemon juice and oil. Season with about 15 twists of a pepper mill and add salt to taste.\n3. Toss the walnuts and blue cheese over the spelt and garnish with a few dill sprigs.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": false
+}

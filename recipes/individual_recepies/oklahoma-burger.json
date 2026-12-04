@@ -1,0 +1,27 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 286,
+  "name": "Oklahoma Burger",
+  "tags": [
+    "beef",
+    "burger"
+  ],
+  "category": null,
+  "serves": 1,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "2 tbsp beef fat/animal fat\n3 x 85g beef patty balls (or 4 x 85g beef patty balls if really hungry)\n2 onion, very thinly sliced (as thinly sliced as possible, ideally 1mm on a mandolin)\n1 tbsp American-style mustard (optional)\n3 American or burger cheese slices\n1 burger bun, split\nburger seasoning (garlic powder, onion powder, pepper and salt)\nsalt and freshly ground black pepper",
+  "recipe": "1. Place the patty balls on a grill and top with a silly amount of the sliced onions. You want almost 50/50 in quantity so the onions are spread all over the patty balls and hang over the sides. (If you're using the mustard add it to the burger at the point)\n2. Smash the onions into the patties on the grill with a spatula or burger smasher. Season with salt and pepper and cook for 3 minutes.\n3. Flip the patties and cook for a further 3 minutes. Add the cheese and bun lids and leave to steam slightly.\n4. Serve and enjoy – you might want to give them a few minutes to cool down as these burgers hold the heat like crazy and you will burn the roof of your mouth off. Although they are so tasty, it’s worth the pain if you can’t wait!",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

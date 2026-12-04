@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 368,
+  "name": "Roasted Scallops, White Beans and Chorizo Broth",
+  "tags": [
+    "fish"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "ingredients": "For the chorizo broth:\n2 tbsp olive oil\n100g Iberico ham, shredded\n2 shallots, diced\n2 garlic cloves, chopped\n100g cooking chorizo, cut into small chunks\n1 ripe beef tomato, chopped\n1 tsp hot smoked paprika\n300ml chicken stock\nFor the white beans:\n400g tin cannellini beans, drained\n100g Iberico ham, chopped\n1 tbsp roughly chopped dill\n1 garlic clove, minced\n1 tbsp sherry vinegar\n3 tbsp olive oil\nFor the roasted scallops:\n6 king scallops, cleaned and coral removed\n50g unsalted butter\n½ lemon, juice only",
+  "recipe": "1. Start by making the broth. Heat the oil in a large pan over a medium heat. Add the ham, shallots and garlic and cook gently until the shallots are soft and translucent, then add the chorizo and cook for 2 minutes, allowing the natural oils to render out. Add the tomato and paprika, then the stock. Bring to a boil and simmer for 5–8 minutes, then taste, season with salt and pepper and strain. Discard the chorizo mix and keep the liquid.\n2. Mix all the ingredients for the white beans in a large bowl and set aside.\n3. Put a frying pan over a high heat and let the pan get hot. Season the scallops and add to the pan, cooking on one side for 2 minutes until a nice golden crust forms. Gently turn the scallops over, then add the butter and lemon juice. Cook for another 1–2 minutes, then remove from the pan.\n4. Spoon the marinated beans into a serving dish. Ladle some chorizo broth over the top, then finish with the scallops on top.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

@@ -1,0 +1,24 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 435,
+  "name": "Student Cookbook: Flaming Rum Bananas",
+  "tags": [],
+  "category": "Desserts",
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 10,
+  "total_minutes": null,
+  "ingredients": "4 large, ripe – but not overripe – bananas\n40g butter, cubed\n2 tbsp brown sugar\nA pinch of cinnamon\n25-50ml rum (a couple of shots)\n1 tub cream or vanilla ice-cream",
+  "recipe": "1. Cut the bananas in half, then in half again lengthwise. Heat a large frying pan or wok and melt the cubed butter. Once the butter is foaming, add the bananas and sprinkle the sugar and a good pinch of cinnamon into the pan. Fry the banana pieces for a couple of minutes on each side until they begin to caramelise then take the pan off the heat. Stand back and carefully add a couple of shots of rum which will most likely flare up (use a ladle if you have one, otherwise pour it from a saucepan). Leave the pan until the flames die down. Serve with cream or vanilla ice-cream.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

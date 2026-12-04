@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 44,
+  "name": "Blood Orange and Grapefruit Daiquiri",
+  "tags": [
+    "cocktail"
+  ],
+  "category": "Cocktails",
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 10,
+  "total_minutes": 40,
+  "ingredients": "For the red wine syrup:\n100g caster sugar\n100ml red wine\nFor the daiquiri\n60ml aged rum\n22.5ml freshly squeezed blood orange juice\n22.5ml freshly squeezed grapefruit juice\n7.5ml red wine syrup\n1 tsp soft brown sugar\n1 orange peel, twisted",
+  "recipe": "1. To make the red wine syrup, add the red wine and sugar to a pan and stir well. Heat gently to a simmer and stir until until the sugar has fully dissolved. Remove from the heat. Leave to cool before using a funnel to pour the mixture into a clean glass bottle. You can store the syrup in the fridge for up to a month.\n2. To make the daiquiri, fill a shaker with ice cubes. Add all the ingredients. Shake vigorously until the shaker is frosted. Strain into a chilled glass and garnish with an orange twist.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

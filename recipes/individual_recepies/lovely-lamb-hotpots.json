@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 242,
+  "name": "Lovely Lamb Hotpots",
+  "tags": [
+    "lamb"
+  ],
+  "category": null,
+  "serves": 4,
+  "prep_minutes": null,
+  "cook_minutes": 130,
+  "total_minutes": null,
+  "ingredients": "3 red onions\n400g lamb neck fillet\n6 tsp mint sauce\n4 tsp umami paste\n500g potatoes",
+  "recipe": "1. Preheat the oven to 170ºC/gas 3.\n2. Peel and roughly chop the onions, dice the lamb into 3cm chunks, then divide both between four 15cm ovenproof bowls, placing the bowls on a large oven tray.\n3. Add 1 teaspoon each of mint sauce and umami paste to each of the bowls, followed by 150ml of water and a little pinch of sea salt and black pepper. Stir well.\n4. Quickly scrub the potatoes and rattle them through the thick slicer attachment of a food processor so they’re just under ½cm thick.\n5. Divide between the bowls, overlapping them slightly to cover. Press down on the potato layer to compact everything, then cover with tin foil and bake for 2 hours, removing the foil for the last 30 minutes.\n6. Spoon over the remaining mint sauce, and tuck in.",
+  "nutrition": {
+    "kcal": 383,
+    "fat_g": 18.4,
+    "saturated_fat_g": 8.4,
+    "carbs_g": 33.4,
+    "sugar_g": 10.4,
+    "fibre_g": 4.4,
+    "protein_g": 22.6,
+    "salt_g": 1.2
+  },
+  "active": true
+}

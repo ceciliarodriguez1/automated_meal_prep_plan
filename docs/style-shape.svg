@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Corners and lines</title>
+<desc id="d">The five corner sizes and the six kinds of line of the site. There are no shadows.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#457b9d"/></marker></defs>
+<rect width="760" height="292" fill="#ffffff"/>
+<rect x="0" y="0" width="760" height="292" rx="0" fill="#eef8fb" stroke="none" stroke-width="0"/>
+<text x="16" y="24" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">CORNERS</text>
+<rect x="16" y="36" width="136" height="60" rx="16" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="84" y="114" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">16px</text>
+<text x="84" y="130" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">cards</text>
+<rect x="164" y="36" width="136" height="60" rx="10" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="232" y="114" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">10px</text>
+<text x="232" y="130" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">buttons, fields, meal boxes</text>
+<rect x="312" y="36" width="136" height="60" rx="6" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="380" y="114" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">6px</text>
+<text x="380" y="130" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">labels</text>
+<rect x="460" y="36" width="136" height="60" rx="0" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="528" y="114" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">0px</text>
+<text x="528" y="130" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">the two feedback boxes</text>
+<rect x="608" y="36" width="136" height="60" rx="30" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="676" y="114" font-size="13" font-weight="700" fill="#03045e" text-anchor="middle">full</text>
+<text x="676" y="130" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">chips, pills, switch</text>
+<text x="16" y="168" font-size="11" font-weight="700" fill="#35607f" text-anchor="start" letter-spacing="0.08em">LINES</text>
+<g transform="translate(20,184)"><rect x="0" y="0" width="108" height="44" rx="10" fill="#ffffff" stroke="#c3e6f1" stroke-width="1"/></g>
+<text x="74" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">1px Separator</text>
+<text x="74" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">meal box, card, divider</text>
+<g transform="translate(143,184)"><rect x="0" y="0" width="108" height="44" rx="10" fill="#ffffff" stroke="#457b9d" stroke-width="1"/></g>
+<text x="197" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">1px Control</text>
+<text x="197" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">field, hover</text>
+<g transform="translate(266,184)"><rect x="-1.5" y="-1.5" width="111" height="47" rx="11" fill="none" stroke="#0077b6" stroke-width="1" opacity="0.45"/><rect x="0" y="0" width="108" height="44" rx="10" fill="#ffffff" stroke="#0077b6" stroke-width="1"/></g>
+<text x="320" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">Accent + ring</text>
+<text x="320" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">selected, open</text>
+<g transform="translate(389,184)"><rect x="0" y="0" width="108" height="44" rx="10" fill="none" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/></g>
+<text x="443" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">1px dashed Control</text>
+<text x="443" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">nobody home, add</text>
+<g transform="translate(512,184)"><rect x="0" y="0" width="108" height="44" rx="10" fill="#d5f0ea" stroke="#14665a" stroke-width="2"/></g>
+<text x="566" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">2px Positive</text>
+<text x="566" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">accepted plan</text>
+<g transform="translate(635,184)"><rect x="-4" y="-4" width="116" height="52" rx="13" fill="none" stroke="#0077b6" stroke-width="2"/><rect x="0" y="0" width="108" height="44" rx="10" fill="#dcecf3" stroke="none" stroke-width="0"/></g>
+<text x="689" y="252" font-size="12" font-weight="700" fill="#03045e" text-anchor="middle">Focus</text>
+<text x="689" y="268" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">2px Accent, 2px away</text>
+</svg>

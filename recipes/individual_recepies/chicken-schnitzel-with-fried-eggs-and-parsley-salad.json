@@ -1,0 +1,26 @@
+{
+  "source": "paprika_2_dec_26",
+  "id": 95,
+  "name": "Chicken Schnitzel with Fried Eggs and Parsley Salad",
+  "tags": [
+    "chicken"
+  ],
+  "category": null,
+  "serves": 2,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "ingredients": "For the chicken schnitzel:\n2 chicken breasts, boneless and skin removed\n2 tbsp plain flour\n2 free-range eggs, beaten\n30g fresh breadcrumbs\n40g Parmesan, grated\n50g clarified butter or ghee\n1 garlic clove, peeled and left whole\nfew thyme sprigs\nsalt and freshly ground black pepper\nFor the parsley salad:\n1 bunch flatleaf parsley, leaves picked\n2 tbsp red wine vinegar\n1 tbsp caster sugar\n½ cucumber, thinly sliced\n1 banana shallot, peeled and thinly sliced\n1 tbsp chopped fresh dill\n2 tbsp olive oil\n1 large dill pickle, thinly sliced\nTo serve:\n2 free-range eggs\n2 tbsp vegetable oil\n40g clarified butter or ghee\n2 lemons, cut into wedges",
+  "recipe": "1. To make the chicken schnitzel, lay the chicken between 2 sheets of greaseproof paper and use a rolling pin to flatten them to around 0.5cm thickness.\n2. Put the flour in a wide, shallow bowl and season with salt and pepper. Put the beaten egg into a second bowl. Combine the breadcrumbs and grated parmesan together in a third bowl too. Dip the chicken breasts in the flour, then the egg and then the breadcrumbs.\n3. Heat the clarified butter in a frying pan and fry the chicken breasts on both sides until golden. Add the garlic and thyme once the chicken breasts are turned over in the pan and baste. Remove the breasts from the pan, set aside to drain on kitchen paper and keep warm.\n4. To make the parsley salad, mix together the all the ingredients in a bowl and set aside.\n5. Fry the eggs to your liking in a combination of oil and more clarified butter or ghee.\n6. Put the schnitzel on plates, top with the fried eggs and serve with the parsley salad and lemon wedges.",
+  "nutrition": {
+    "kcal": null,
+    "fat_g": null,
+    "saturated_fat_g": null,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fibre_g": null,
+    "protein_g": null,
+    "salt_g": null
+  },
+  "active": true
+}

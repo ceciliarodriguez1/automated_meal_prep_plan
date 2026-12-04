@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 744" width="760" height="744" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The Plan page: the choices of the week</title>
+<desc id="d">The header has eight page links. Below the title are the buttons to change the week. The card Who is home has a table with one box for each person and day, a slider for previous meals and new meals, the Solver switch, the goal, the exercise, a box for food to use up and the button Generate plan.</desc>
+<rect width="760" height="744" fill="#ffffff"/>
+<rect x="0.8" y="0.8" width="758.5" height="742.5" rx="12" fill="#eef8fb" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="0.8" width="758.5" height="40.0" rx="12" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<rect x="0.8" y="20.0" width="758.5" height="21.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<line x1="0" y1="41" x2="760" y2="41" stroke="#c3e6f1" stroke-width="1"/>
+<text x="24.0" y="26.0" font-size="12.5" font-weight="600" fill="#03045e" text-anchor="start">Weekly Meal Planner</text>
+<text x="644.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Find a recipe</text>
+<text x="565.3" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Recipes</text>
+<path d="M616.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="473.4" y="25.0" font-size="11" font-weight="600" fill="#35607f" text-anchor="start">Household</text>
+<path d="M537.3,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#35607f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405.6" y="10.0" width="55.7" height="22.0" rx="7" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="413.6" y="25.0" font-size="11" font-weight="600" fill="#023e8a" text-anchor="start">Plan</text>
+<path d="M445.4,19.5 l3.5,3.5 l3.5,-3.5" fill="none" stroke="#023e8a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.8" y="0.8" width="758.5" height="742.5" rx="12" fill="none" stroke="#c3e6f1" stroke-width="1.5"/>
+<text x="24.0" y="82.0" font-size="25" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Week of 7 December 2026</text>
+<rect x="606.0" y="58.0" width="96.0" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="654.0" y="75.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Following →</text>
+<rect x="503.0" y="58.0" width="96.0" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="551.0" y="75.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Next Monday</text>
+<rect x="406.7" y="58.0" width="89.3" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="451.4" y="75.1" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">← Previous</text>
+<rect x="710.0" y="58.0" width="26.0" height="26.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<rect x="717.0" y="66.0" width="12.0" height="11.0" rx="2" fill="none" stroke="#03045e" stroke-width="1.2"/>
+<line x1="717" y1="70" x2="729" y2="70" stroke="#03045e" stroke-width="1.2"/>
+<line x1="720.5" y1="63.5" x2="720.5" y2="66.5" stroke="#03045e" stroke-width="1.2"/>
+<line x1="725.5" y1="63.5" x2="725.5" y2="66.5" stroke="#03045e" stroke-width="1.2"/>
+<circle cx="393.71999999999997" cy="71" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="393.7" y="74.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="24.0" y="98.0" width="712.0" height="624.0" rx="14" fill="#ffffff" stroke="none" stroke-width="1.2"/>
+<text x="44.0" y="128.0" font-size="16" font-weight="600" fill="#03045e" text-anchor="start">Who is home?</text>
+<circle cx="233" cy="158" r="17" fill="#dcecf3"/>
+<text x="233.0" y="164.1" font-size="17" font-weight="600" fill="#03045e" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">A</text>
+<circle cx="427" cy="158" r="17" fill="#dcecf3"/>
+<text x="427.0" y="164.1" font-size="17" font-weight="600" fill="#03045e" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">B</text>
+<circle cx="621" cy="158" r="17" fill="#dcecf3"/>
+<text x="621.0" y="164.1" font-size="17" font-weight="600" fill="#03045e" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">C</text>
+<text x="44.0" y="205.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Monday</text>
+<rect x="140.0" y="186.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="233.0" y="204.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="334.0" y="186.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="427.0" y="204.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="528.0" y="186.0" width="186.0" height="28.0" rx="8" fill="#00b4d8" stroke="none" stroke-width="1"/>
+<text x="621.0" y="204.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Dinner</text>
+<text x="44.0" y="239.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Tuesday</text>
+<rect x="140.0" y="220.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="233.0" y="238.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="334.0" y="220.0" width="186.0" height="28.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1"/>
+<text x="427.0" y="238.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Lunch</text>
+<rect x="528.0" y="220.0" width="186.0" height="28.0" rx="8" fill="#00b4d8" stroke="none" stroke-width="1"/>
+<text x="621.0" y="238.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Dinner</text>
+<text x="44.0" y="273.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Wednesday</text>
+<rect x="140.0" y="254.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="233.0" y="272.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="334.0" y="254.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="427.0" y="272.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="528.0" y="254.0" width="186.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="621.0" y="272.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">Not home</text>
+<text x="44.0" y="307.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Thursday</text>
+<rect x="140.0" y="288.0" width="186.0" height="28.0" rx="8" fill="#caf0f8" stroke="none" stroke-width="1"/>
+<text x="233.0" y="306.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Lunch</text>
+<rect x="334.0" y="288.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="427.0" y="306.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="528.0" y="288.0" width="186.0" height="28.0" rx="8" fill="#00b4d8" stroke="none" stroke-width="1"/>
+<text x="621.0" y="306.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Dinner</text>
+<text x="44.0" y="341.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif">Friday</text>
+<rect x="140.0" y="322.0" width="186.0" height="28.0" rx="8" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="233.0" y="340.0" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Both</text>
+<rect x="334.0" y="322.0" width="186.0" height="28.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="427.0" y="340.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="middle">Not home</text>
+<rect x="528.0" y="322.0" width="186.0" height="28.0" rx="8" fill="#00b4d8" stroke="none" stroke-width="1"/>
+<text x="621.0" y="340.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="middle">Dinner</text>
+<circle cx="130" cy="200" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="130.0" y="203.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="44.0" y="376.0" font-size="11.5" font-weight="600" fill="#0077b6" text-anchor="start" text-decoration="underline">Reset</text>
+<circle cx="88" cy="372" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="88.0" y="375.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="634.5" y="376.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Home for both</text>
+<rect x="616.5" y="365.0" width="12.0" height="12.0" rx="3.5" fill="#023e8a" stroke="none" stroke-width="1"/>
+<text x="506.5" y="376.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Home for dinner</text>
+<rect x="488.5" y="365.0" width="12.0" height="12.0" rx="3.5" fill="#00b4d8" stroke="none" stroke-width="1"/>
+<text x="384.8" y="376.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Home for lunch</text>
+<rect x="366.8" y="365.0" width="12.0" height="12.0" rx="3.5" fill="#caf0f8" stroke="none" stroke-width="1"/>
+<text x="300.6" y="376.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">Not home</text>
+<rect x="282.6" y="365.0" width="12.0" height="12.0" rx="3.5" fill="#ffffff" stroke="#457b9d" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="44" y1="394" x2="716" y2="394" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="420.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">Where should the meals come from?</text>
+<text x="674.0" y="420.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="end">Solver</text>
+<rect x="682.0" y="407.0" width="34.0" height="19.0" rx="9.5" fill="#b7d5e2" stroke="none" stroke-width="1.2"/>
+<circle cx="691.5" cy="416.5" r="7.5" fill="#ffffff"/>
+<circle cx="626" cy="416" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="626.0" y="419.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="49" cy="443" r="4" fill="#023e8a"/>
+<text x="59.0" y="447.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="start">Previous meals</text>
+<text x="152.0" y="447.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="start">55%</text>
+<circle cx="711" cy="443" r="4" fill="#90e0ef"/>
+<text x="701.0" y="447.0" font-size="11.5" font-weight="600" fill="#03045e" text-anchor="end">New meals</text>
+<text x="634.0" y="447.0" font-size="11.5" font-weight="400" fill="#35607f" text-anchor="end">45%</text>
+<rect x="44.0" y="457.0" width="672.0" height="10.0" rx="5" fill="#90e0ef" stroke="none" stroke-width="1.2"/>
+<rect x="44.0" y="457.0" width="370.0" height="10.0" rx="5" fill="#023e8a" stroke="none" stroke-width="1.2"/>
+<rect x="404.0" y="457.0" width="10.0" height="10.0" rx="0" fill="#023e8a" stroke="none" stroke-width="1.2"/>
+<circle cx="414" cy="462" r="9" fill="#ffffff" stroke="#457b9d" stroke-width="1.2"/>
+<circle cx="414" cy="440" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="414.0" y="443.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<line x1="44" y1="484" x2="716" y2="484" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="510.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">What is the goal this week?</text>
+<text x="392.0" y="510.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">How much exercise this week?</text>
+<rect x="44.0" y="520.0" width="324.0" height="40.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<rect x="47.0" y="523.0" width="106.0" height="34.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="100.0" y="544.0" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Maintain</text>
+<text x="206.0" y="544.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Lose gently</text>
+<text x="312.0" y="544.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Lose steadily</text>
+<rect x="392.0" y="520.0" width="324.0" height="40.0" rx="8" fill="#dcecf3" stroke="none" stroke-width="1.2"/>
+<text x="448.0" y="538.5" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">Little</text>
+<text x="448.0" y="551.0" font-size="9.5" font-weight="400" fill="#35607f" text-anchor="middle">under 2½ hours</text>
+<rect x="501.0" y="523.0" width="106.0" height="34.0" rx="5" fill="#caf0f8" stroke="none" stroke-width="1.2"/>
+<text x="554.0" y="538.5" font-size="11.5" font-weight="600" fill="#023e8a" text-anchor="middle">Moderate</text>
+<text x="554.0" y="551.0" font-size="9.5" font-weight="400" fill="#023e8a" text-anchor="middle">2½ to 5 hours</text>
+<text x="660.0" y="538.5" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="middle">A lot</text>
+<text x="660.0" y="551.0" font-size="9.5" font-weight="400" fill="#35607f" text-anchor="middle">over 5 hours</text>
+<circle cx="380" cy="505" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="380.0" y="508.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<line x1="44" y1="578" x2="716" y2="578" stroke="#c3e6f1" stroke-width="1"/>
+<text x="44.0" y="604.0" font-size="13.5" font-weight="600" fill="#03045e" text-anchor="start">What do you want to use up?</text>
+<rect x="44.0" y="614.0" width="672.0" height="54.0" rx="8" fill="#ffffff" stroke="#457b9d" stroke-width="1"/>
+<text x="54.0" y="632.0" font-size="11.5" font-weight="400" fill="#03045e" text-anchor="start">chicken thighs, spinach, a tin of sweetcorn</text>
+<circle cx="252" cy="600" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="252.0" y="603.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="44.0" y="680.0" width="109.5" height="28.0" rx="8" fill="#0077b6" stroke="none" stroke-width="1.2"/>
+<text x="98.7" y="698.1" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">Generate plan</text>
+<circle cx="167.45749999999998" cy="694" r="8.5" fill="#b74b21" stroke="#ffffff" stroke-width="1.5"/>
+<text x="167.5" y="697.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+</svg>
