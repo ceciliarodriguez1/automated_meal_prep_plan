@@ -8,6 +8,7 @@ import { api } from "@/lib/client";
 import { computedPlate, samePlate } from "@/lib/plate";
 import { NUTRITION_FIELDS, PLATE_PARTS, isAccompaniment, formatMinutes, totalMinutes, type NutritionKey, type PlatePart, type Recipe } from "@/lib/types";
 import { useRatings } from "@/components/ratings";
+import { RecipeDeck } from "@/components/recipe-deck";
 import type { ImportResult, ImportedRecipe } from "@/lib/import-recipe";
 import { KIND_WORDS, linkKind } from "@/lib/link-kind";
 import { colourOf, tagColours, tagOutline } from "@/lib/tag-colour";
@@ -1458,7 +1459,7 @@ export function RecipesView({ other = false }: { other?: boolean }) {
       <ErrorBox message={error ?? ratings.error} />
       {recipes === null && !error && <p className={helpText}>Loading…</p>}
 
-      {recipes !== null && adding && (
+      {recipes !== null && adding && found === null && (
         <NewRecipeSheet onClose={() => setAdding(false)}>
           <div className="space-y-1">
             <p className={eyebrow}>{other ? "Other recipes" : "Lunch and dinner"}</p>
@@ -1467,8 +1468,6 @@ export function RecipesView({ other = false }: { other?: boolean }) {
           <form className="space-y-6"
             onSubmit={async (e) => {
               e.preventDefault();
-              // With the recipes of a PDF in the sheet, each has its own button: Enter in a box adds nothing.
-              if (found !== null) return;
               const category = other ? (categories.find((name) => sameWords(name, typedCategory)) ?? typedCategory) : null;
               if (await write("POST", null, { ...toBody(newRecipe), category })) {
                 // The new recipe is in sight: its category is opened.
@@ -1498,54 +1497,49 @@ export function RecipesView({ other = false }: { other?: boolean }) {
                 </datalist>
               </label>
             )}
-            {found === null ? (
-              <>
-                <RecipeFields value={newRecipe} onChange={setNewRecipe} idPrefix="new-recipe" tags={!other} />
-                <div className="space-y-2 border-t border-separator pt-5">
-                  <span className={`${subTitle} block`}>Rating</span>
-                  <Stars name="New recipe" value={newStars} onChange={setNewStars} />
-                </div>
-                <div className="flex flex-wrap items-center justify-end gap-2">
-                  <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
-                  <button className={btn} disabled={!newRecipe.name.trim() || (other && !typedCategory)}>Add recipe</button>
-                </div>
-              </>
-            ) : (
-              <>
-                {/* Each recipe of the PDF: its own boxes and its own buttons. The sheet scrolls. */}
-                {found.map((item, index) => {
-                  // The recipe leaves the list when it is added or removed. The last one gives the one form back.
-                  const drop = () => setFound((list) => {
-                    const rest = (list ?? []).filter((other) => other.key !== item.key);
-                    return rest.length > 0 ? rest : null;
-                  });
-                  return (
-                    <section key={item.key} aria-label={`Recipe ${index + 1} of ${found.length}`} className="space-y-6 border-t border-separator pt-5">
-                      <p className={eyebrow}>Recipe {index + 1} of {found.length}</p>
-                      <RecipeFields idPrefix={`found-${item.key}`} tags={!other} value={item.fields}
-                        onChange={(fields) => setFound((list) => (list ?? []).map((other) => (other.key === item.key ? { ...other, fields } : other)))} />
-                      <div className="flex flex-wrap items-center justify-end gap-2">
-                        <button type="button" className={btnQuiet} onClick={drop}>Remove</button>
-                        <button type="button" className={btn} disabled={!item.fields.name.trim() || (other && !typedCategory)}
-                          onClick={async () => {
-                            const category = other ? (categories.find((name) => sameWords(name, typedCategory)) ?? typedCategory) : null;
-                            if (!(await write("POST", null, { ...toBody(item.fields), category }))) return;
-                            if (category) setOpen([category], true);
-                            setNotice(null);
-                            drop();
-                            if (found.length === 1) setAdding(false);
-                          }}>Add recipe</button>
-                      </div>
-                    </section>
-                  );
-                })}
-                <div className="flex justify-end border-t border-separator pt-5">
-                  <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
-                </div>
-              </>
-            )}
+            <RecipeFields value={newRecipe} onChange={setNewRecipe} idPrefix="new-recipe" tags={!other} />
+            <div className="space-y-2 border-t border-separator pt-5">
+              <span className={`${subTitle} block`}>Rating</span>
+              <Stars name="New recipe" value={newStars} onChange={setNewStars} />
+            </div>
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
+              <button className={btn} disabled={!newRecipe.name.trim() || (other && !typedCategory)}>Add recipe</button>
+            </div>
           </form>
         </NewRecipeSheet>
+      )}
+
+      {/* A PDF with more than one recipe: one card for each, in the style of the dish picker. */}
+      {recipes !== null && adding && found !== null && (
+        <RecipeDeck items={found} canAdd={!other || !!typedCategory} onClose={() => setAdding(false)}
+          extra={other ? (
+            <label className={`${labelSmall} text-ink-2!`}>
+              Category
+              <input className={`${input} font-normal`} list="deck-categories" maxLength={40} value={newCategory} onChange={(e) => setNewCategory(e.target.value)} />
+              <datalist id="deck-categories">
+                {categories.map((name) => <option key={name} value={name} />)}
+              </datalist>
+            </label>
+          ) : undefined}
+          onRemove={(key) => setFound((list) => {
+            const rest = (list ?? []).filter((each) => each.key !== key);
+            return rest.length > 0 ? rest : null;
+          })}
+          onAdd={async (key) => {
+            const item = found.find((each) => each.key === key);
+            if (!item) return false;
+            const category = other ? (categories.find((name) => sameWords(name, typedCategory)) ?? typedCategory) : null;
+            if (!(await write("POST", null, { ...toBody(item.fields), category }))) return false;
+            if (category) setOpen([category], true);
+            setNotice(null);
+            // The last recipe of the PDF closes the card.
+            if (found.length === 1) {
+              setFound(null);
+              setAdding(false);
+            } else setFound(found.filter((each) => each.key !== key));
+            return true;
+          }} />
       )}
 
       {menuRecipe && menu && (

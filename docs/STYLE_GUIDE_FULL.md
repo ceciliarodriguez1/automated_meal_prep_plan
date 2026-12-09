@@ -373,7 +373,7 @@ The one material of the site, after Apple's Liquid Glass (regular). It is only f
 
 A sheet is the "New recipe" form, an opened recipe, the picture editor or the dish picker: the browser's own dialog. Behind every sheet the page is dimmed with Scrim **and blurred** (12px), cannot be pressed, and **does not scroll**: not with the wheel, a trackpad, a finger or the keys. Only the sheet scrolls, and a scroll that reaches the end of the sheet stops there (`useLockPageScroll` in `components/ui.tsx`). With "Reduce transparency" or "Increase contrast" it is dimmed and not blurred. The sheet itself is plain Surface, not glass, because it is full of text.
 
-**"New recipe" is a sheet** (it was a card in the page): 768px wide at most, never taller than the window less 16px at top and bottom, scrolling inside itself. Escape, "Close" and a press on the dimmed page close it; what was typed is kept. A PDF with two or more recipes puts each recipe in the sheet, one below the other: an Eyebrow ("Recipe 1 of 3"), the same boxes, then a Quiet "Remove" and a Filled "Add recipe" at the right. A 1px Separator line is above each recipe. A recipe leaves the sheet when it is added or removed.
+**"New recipe" is a sheet** (it was a card in the page): 768px wide at most, never taller than the window less 16px at top and bottom, scrolling inside itself. Escape, "Close" and a press on the dimmed page close it; what was typed is kept. A PDF with two or more recipes opens the recipe cards in place of the sheet (see Recipe cards of a PDF).
 
 ### Message boxes
 
@@ -443,6 +443,16 @@ The card that opens when the same meal is asked to change a third time (`MealPic
 - **Swipe:** the front follows the finger sideways and tilts a little (1° for every 30px). Past 80px the outline turns Positive (right) or Danger (left), and letting go there counts as the button on that side. Let go sooner and the card glides back in 150ms. The ← and → keys do the same as the buttons.
 - **The turn:** the card turns round its upright axis in 400ms. This is the only thing on the site that turns. With "reduce motion" the sides change places at once and the card does not glide.
 - **The dimmed page is Scrim**, the same as behind the picture editor (deep navy at 50%, black at 65% in dark), not a separate grey.
+
+### Recipe cards of a PDF
+
+The cards that open when a PDF has two or more recipes (`RecipeDeck` in `components/recipe-deck.tsx`). They use the style of the dish picker: a modal dialog on Scrim, one upright card, and a round button at each side.
+
+- **The card:** 416 × 576px at most (narrower and shorter on a small screen), Surface with a 1px Control outline and the 16px card radius. No shadow. From the top: the Eyebrow "Recipe 2 of 5", a Quiet button "All 5" and the round "×"; the recipe name in the serif at 20px semibold with one Caption line ("Serves 4 · 40 min"); the ingredients and the steps in Caption size, which scroll in the card; then a Quiet "Remove" and a Filled "Add recipe" at the right. On Other recipes, a "Category" box is above the two buttons.
+- **The two round buttons:** the 56px circles of the dish picker, with a 2px Control outline on Surface and an Ink 2 sign (`pickMove`). Left: "‹" with the word "Previous". Right: "›" with the word "Next". They have no red and no green, because they choose nothing. A button is off at the first or the last recipe.
+- **Swipe:** the card follows the finger and tilts as in the dish picker. Past 80px to the left, the next recipe shows. Past 80px to the right, the previous recipe shows. The ← and → keys do the same as the buttons.
+- **All recipes:** the button "All 5" shows each recipe as a small card (`cardButton` with 12px padding) in a grid of two columns, three from 640px: a number in the Eyebrow style and the name in the serif at 16px semibold. The card of the recipe that was open has a Control outline. A press on a small card opens that recipe. A pinch does the same as the button: two fingers that come together show all recipes, and two fingers that go apart show the one recipe again.
+- **A recipe leaves the cards** when it is added or removed. The cards close after the last one.
 
 ---
 

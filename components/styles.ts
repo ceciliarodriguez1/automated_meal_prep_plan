@@ -121,3 +121,5 @@ export const pickFace = "flex flex-col rounded-card border bg-surface p-5";
 const pickRound = "inline-flex h-14 w-14 items-center justify-center rounded-full border-2 text-2xl font-semibold disabled:cursor-not-allowed disabled:opacity-40";
 export const pickNo = `${pickRound} border-danger bg-danger-tint text-danger`;
 export const pickYes = `${pickRound} border-positive bg-positive-tint text-positive`;
+/** The same round button with no meaning of yes or no: the previous or the next recipe of a PDF. */
+export const pickMove = `${pickRound} border-control bg-surface text-ink-2 hover:text-ink`;

@@ -2,7 +2,7 @@ import { Avatar, Badge, Check, Chip, Monogram, MixBar, Segmented, Stars, Stepper
 import { TAG_PLACES, colourOf, placeColour, tagColours, tagOutline } from "@/lib/tag-colour";
 
 const EXAMPLE_TAGS = tagColours(["fish", "chicken", "soup"]);
-import { btn, btnDanger, btnInline, btnMove, pillAdd, pillOff, pillOn, btnQuiet, btnReject, btnTinted, caption, card, cardButton, eyebrow, helpText, homeAway, homeBoth, homeDinner, homeLunch, homeSwatch, input, pageTitle, sectionTitle, subTitle, tag, textLink, originCard, pickFace, pickNo, pickYes } from "@/components/styles";
+import { btn, btnDanger, btnInline, btnMove, pillAdd, pillOff, pillOn, btnQuiet, btnReject, btnTinted, caption, card, cardButton, eyebrow, helpText, homeAway, homeBoth, homeDinner, homeLunch, homeSwatch, input, pageTitle, sectionTitle, subTitle, tag, textLink, originCard, pickFace, pickMove, pickNo, pickYes } from "@/components/styles";
 
 export const metadata = { title: "Style guide · Weekly Meal Planner" };
 
@@ -521,6 +521,57 @@ export default function StyleGuidePage() {
                 <div><Check label="Eggs" checked={false}>Eggs</Check></div>
               </div>
               <span className={`${btn} w-full`}>✓&nbsp;Show dishes</span>
+            </div>
+          </div>
+        </div>
+        <div className="space-y-2">
+          <h3 className={subTitle}>Recipe cards of a PDF</h3>
+          <p className={helpText}>
+            Open in place of the New recipe sheet when a PDF has two or more recipes. The style is that of the dish
+            picker. The round buttons, a swipe and the arrow keys change the recipe. &quot;All&quot; or a pinch shows
+            each recipe as a small card.
+          </p>
+          <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-col items-center gap-1">
+              <span className={pickMove} aria-hidden="true">‹</span>
+              <span className={caption}>Previous</span>
+            </div>
+            <div className={`${pickFace} h-[26rem] w-80 gap-3 border-control`}>
+              <div className="flex items-start justify-between gap-2">
+                <p className={eyebrow}>Recipe 2 of 5</p>
+                <span className={btnQuiet}>All 5</span>
+              </div>
+              <div className="space-y-1">
+                <p className="font-heading text-xl font-semibold text-ink">Lemon chicken</p>
+                <p className={caption}>Serves 2 · 25 min</p>
+              </div>
+              <div className="flex-1 space-y-1">
+                <h4 className={subTitle}>Ingredients</h4>
+                <ul className="space-y-0.5 text-caption text-ink">
+                  <li>2 chicken breasts</li>
+                  <li>1 lemon</li>
+                  <li>1 tbsp olive oil</li>
+                </ul>
+              </div>
+              <div className="flex flex-wrap items-center justify-end gap-2">
+                <span className={btnQuiet}>Remove</span>
+                <span className={btn}>Add recipe</span>
+              </div>
+            </div>
+            <div className="flex flex-col items-center gap-1">
+              <span className={pickMove} aria-hidden="true">›</span>
+              <span className={caption}>Next</span>
+            </div>
+            <div className={`${pickFace} w-80 gap-4 border-control`}>
+              <h4 className={subTitle}>5 recipes</h4>
+              <div className="grid grid-cols-2 gap-3">
+                {["Lentil soup", "Lemon chicken", "Tomato rice", "Baked cod"].map((name, n) => (
+                  <div key={name} className={`${cardButton} flex min-h-24 flex-col gap-1 p-3! ${n === 1 ? "border-control!" : ""}`}>
+                    <span className={eyebrow}>{n + 1}</span>
+                    <span className="font-heading text-base font-semibold text-ink">{name}</span>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
