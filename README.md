@@ -8,7 +8,7 @@
 <p align="center">
   <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-black">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-blue">
-  <img alt="242 tests" src="https://img.shields.io/badge/tests-242%20passing-brightgreen">
+  <img alt="243 tests" src="https://img.shields.io/badge/tests-243%20passing-brightgreen">
   <img alt="No API key" src="https://img.shields.io/badge/API%20key-not%20needed-brightgreen">
   <img alt="Runs on your computer" src="https://img.shields.io/badge/hosting-none-informational">
 </p>

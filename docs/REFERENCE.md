@@ -144,7 +144,7 @@ The third change of a meal opens this card.
 |:-:|:--|:--|
 | 1 | Top line | The page of the new recipe |
 | 2 | Link and **Import** | Reads a video, a web page or a PDF |
-| 3 | PDF box | A PDF of 50 MB at most |
+| 3 | PDF box | A PDF of 50 MB at most. A PDF with two or more recipes shows each recipe, with its own **Add recipe** and **Remove** |
 | 4 | **Add recipe** | Saves the recipe. Only the name is necessary |
 
 ### An opened recipe

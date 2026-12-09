@@ -40,7 +40,12 @@ export interface ImportedRecipe {
 
 /** What the page gets: a recipe, or why there is none. */
 export type ImportResult =
-  | { recipe: ImportedRecipe; source_url: string; text_sources: string[]; kind?: LinkKind; warnings?: string[] }
+  | {
+      recipe: ImportedRecipe;
+      /** Only for a PDF with more than one recipe: each recipe, in the order of the PDF. `recipe` is the first. */
+      recipes?: ImportedRecipe[];
+      source_url: string; text_sources: string[]; kind?: LinkKind; warnings?: string[];
+    }
   | { recipe: null; problem: string; needs_login: boolean; kind?: LinkKind };
 
 /** What the command gave back. */
@@ -128,8 +133,9 @@ const runImporter: RunCommand = async (url, browser, kind) => {
   const dir = toolDir(kind);
   // A dropped PDF comes as a file made by this app. All else is a link, and must be public.
   if (/^https?:/i.test(url)) await assertPublicLink(url);
-  // Only the video tool can use the login of a browser.
-  const args = ["run", "--project", dir, TOOLS[kind].command, ...(kind === "video" && browser ? ["--cookies-from-browser", browser] : []), "--", url];
+  // Only the video tool can use the login of a browser. The PDF tool reads each recipe of a PDF.
+  const options = kind === "video" && browser ? ["--cookies-from-browser", browser] : kind === "pdf" ? ["--all"] : [];
+  const args = ["run", "--project", dir, TOOLS[kind].command, ...options, "--", url];
   return new Promise((resolve, reject) => {
     const child = spawn(process.env.UV_BIN || "uv", args, { cwd: dir, stdio: ["ignore", "pipe", "pipe"] });
     let stdout = "";
@@ -264,6 +270,25 @@ export function toImportedFile(json: unknown): ImportedRecipe | null {
   };
 }
 
+/** The most recipes that one PDF gives: the same limit as pdf-parser has. */
+export const MAX_PDF_RECIPES = 40;
+
+/**
+ * The answer of the web page tool (one recipe) or of the PDF tool (a list of recipes) as the
+ * result for the page, or null when no recipe in it can be read.
+ */
+function fileRecipes(stdout: string): Pick<Extract<ImportResult, { recipe: ImportedRecipe }>, "recipe" | "recipes"> | null {
+  let json: unknown = null;
+  try {
+    json = JSON.parse(stdout);
+  } catch {
+    return null;
+  }
+  const found = (Array.isArray(json) ? json.slice(0, MAX_PDF_RECIPES) : [json]).map(toImportedFile).filter((recipe) => recipe !== null);
+  if (found.length === 0) return null;
+  return found.length > 1 ? { recipe: found[0], recipes: found } : { recipe: found[0] };
+}
+
 /** What a tool said on the way to a recipe that it did give: shown under the boxes. */
 const warningsOf = (result: CommandResult): string[] =>
   result.stderr.split("\n").map((line) => line.trim()).filter((line) => /^WARNING:/i.test(line)).map((line) => line.replace(/^WARNING:\s*/i, "").slice(0, 300)).slice(0, 5);
@@ -288,15 +313,9 @@ export async function importRecipe(urlInput: unknown, useLogin = false, run: Run
 
   if (kind !== "video") {
     if (result.code !== 0) return { recipe: null, kind, needs_login: false, problem: problemText(result) || "The importer stopped without saying why." };
-    let json: unknown = null;
-    try {
-      json = JSON.parse(result.stdout);
-    } catch {
-      /* handled below */
-    }
-    const recipe = toImportedFile(json);
-    if (!recipe) return { recipe: null, kind, needs_login: false, problem: "The importer did not return a recipe that can be read." };
-    return { recipe, kind, source_url: url, text_sources: [], warnings: warningsOf(result) };
+    const found = fileRecipes(result.stdout);
+    if (!found) return { recipe: null, kind, needs_login: false, problem: "The importer did not return a recipe that can be read." };
+    return { ...found, kind, source_url: url, text_sources: [], warnings: warningsOf(result) };
   }
 
   if (result.code === 0) {
@@ -327,7 +346,7 @@ export async function importRecipe(urlInput: unknown, useLogin = false, run: Run
 export const MAX_PDF_BYTES = 50 * 1024 * 1024;
 
 /**
- * Read the recipe of a PDF that was dropped on the page. The file is written to a folder of its
+ * Read each recipe of a PDF that was dropped on the page. The file is written to a folder of its
  * own in the system's temporary folder, under a name made here (never the name it came with),
  * read by pdf-parser, and removed again, whatever the outcome. pdf-parser refuses a PDF that is
  * damaged, encrypted, or that holds scripts or attached files.
@@ -345,15 +364,9 @@ export async function importPdfFile(bytes: Uint8Array, run: RunCommand = runImpo
     await writeFile(path, bytes, { mode: 0o600 });
     const result = await run(path, null, kind);
     if (result.code !== 0) return { recipe: null, kind, needs_login: false, problem: problemText(result) || "The importer stopped without saying why." };
-    let json: unknown = null;
-    try {
-      json = JSON.parse(result.stdout);
-    } catch {
-      /* handled below */
-    }
-    const recipe = toImportedFile(json);
-    if (!recipe) return { recipe: null, kind, needs_login: false, problem: "The importer did not return a recipe that can be read." };
-    return { recipe, kind, source_url: "", text_sources: [], warnings: warningsOf(result) };
+    const found = fileRecipes(result.stdout);
+    if (!found) return { recipe: null, kind, needs_login: false, problem: "The importer did not return a recipe that can be read." };
+    return { ...found, kind, source_url: "", text_sources: [], warnings: warningsOf(result) };
   } finally {
     await rm(folder, { recursive: true, force: true });
   }

@@ -155,6 +155,23 @@ describe("importing a recipe from a video link", () => {
     expect(existsSync(seen)).toBe(false);
   });
 
+  it("gives each recipe of a PDF that has more than one", async () => {
+    const pdf = new TextEncoder().encode("%PDF-1.7\nnot really a pdf");
+    const second = { ...file, name: "Lemon Chicken" };
+    const list = [file, second, { name: "" }];
+    const many = await importPdfFile(pdf, async () => ok(list));
+    expect(many.recipe?.name).toBe("Creamy Orzo");
+    expect(many).toMatchObject({ recipes: [{ name: "Creamy Orzo" }, { name: "Lemon Chicken" }] });
+    expect((many as { recipes: unknown[] }).recipes).toHaveLength(2);
+    // A list with one recipe fills the boxes as before.
+    const one = await importPdfFile(pdf, async () => ok([file]));
+    expect(one).toMatchObject({ recipe: { name: "Creamy Orzo" } });
+    expect(one).not.toHaveProperty("recipes");
+    const linked = await importRecipe("https://food.example/book.pdf", false, async () => ok(list));
+    expect(linked).toMatchObject({ kind: "pdf", recipes: [{ name: "Creamy Orzo" }, { name: "Lemon Chicken" }] });
+    expect(await importPdfFile(pdf, async () => ok([]))).toMatchObject({ recipe: null });
+  });
+
   it("refuses a dropped file that is empty or not a PDF before any tool runs", async () => {
     const never = async () => {
       throw new Error("the tool must not run");

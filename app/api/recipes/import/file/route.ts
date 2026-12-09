@@ -5,7 +5,7 @@ export const maxDuration = 600;
 
 // POST /api/recipes/import/file   multipart form with one part, "file": a PDF from this computer.
 // Runs the pdf-parser project on it and returns one recipe for the boxes of the "New recipe"
-// form, or { recipe: null, problem, needs_login: false }. The file is kept only while it is
+// form (with `recipes` when the PDF has more than one), or { recipe: null, problem, needs_login: false }. The file is kept only while it is
 // read. Nothing is saved.
 export async function POST(req: Request) {
   try {

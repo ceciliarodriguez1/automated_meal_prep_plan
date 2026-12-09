@@ -72,7 +72,11 @@ const SOURCE_WORDS: Record<string, string> = { caption: "the caption", subtitles
  * the recipe goes into the boxes below. The kind is read from the link (lib/link-kind.ts). Nothing is saved until
  * "Add recipe" is pressed.
  */
-function ImportFromLink({ onRecipe }: { onRecipe: (fields: Fields) => void }) {
+function ImportFromLink({ onRecipe, onRecipes }: {
+  onRecipe: (fields: Fields) => void;
+  /** A PDF with more than one recipe: each recipe gets its own boxes and its own "Add recipe". */
+  onRecipes: (found: Fields[]) => void;
+}) {
   const [url, setUrl] = useState("");
   // When the reading began; null when nothing is being read.
   const [since, setSince] = useState<number | null>(null);
@@ -95,11 +99,16 @@ function ImportFromLink({ onRecipe }: { onRecipe: (fields: Fields) => void }) {
       setNeedsLogin(result.needs_login);
       return false;
     }
+    const warnings = (result.warnings ?? []).map((warning) => ` Note: ${warning}`).join("");
+    if (result.recipes && result.recipes.length > 1) {
+      onRecipes(result.recipes.map(fieldsOfImport));
+      setDone(`The PDF has ${result.recipes.length} recipes.${warnings}`);
+      return true;
+    }
     onRecipe(fieldsOfImport(result.recipe));
     const what = KIND_WORDS[result.kind ?? "video"];
     const from = result.text_sources.map((source) => SOURCE_WORDS[source] ?? source).join(" and ");
     const noSteps = result.recipe.recipe.trim() === "" ? ` ${what.charAt(0).toUpperCase()}${what.slice(1)} gives the ingredients but no steps, so the Recipe box is empty: you can save it like this or write the steps yourself.` : "";
-    const warnings = (result.warnings ?? []).map((warning) => ` Note: ${warning}`).join("");
     setDone(`The boxes are filled in from ${from ? `${from} of ` : ""}${what}.${noSteps}${warnings} Change anything you like, then press Add recipe: nothing is saved before that. A box is empty where ${what} does not say.`);
     return true;
   }
@@ -1099,6 +1108,9 @@ export function RecipesView({ other = false }: { other?: boolean }) {
   const [adding, setAdding] = useState(false);
   // The rating given while adding a recipe. null means not rated, which is not a low rating.
   const [newStars, setNewStars] = useState<number | null>(null);
+  // The recipes of a PDF that has more than one, each with a key that stays its own. null: the one form.
+  const [found, setFound] = useState<{ key: number; fields: Fields }[] | null>(null);
+  const foundKey = useRef(0);
   const [openId, setOpenId] = useState<number | null>(null);
   // The arrow of the sheet that brought the opened recipe, if one did.
   const [cameBy, setCameBy] = useState<"previous" | "next" | null>(null);
@@ -1455,6 +1467,8 @@ export function RecipesView({ other = false }: { other?: boolean }) {
           <form className="space-y-6"
             onSubmit={async (e) => {
               e.preventDefault();
+              // With the recipes of a PDF in the sheet, each has its own button: Enter in a box adds nothing.
+              if (found !== null) return;
               const category = other ? (categories.find((name) => sameWords(name, typedCategory)) ?? typedCategory) : null;
               if (await write("POST", null, { ...toBody(newRecipe), category })) {
                 // The new recipe is in sight: its category is opened.
@@ -1467,7 +1481,12 @@ export function RecipesView({ other = false }: { other?: boolean }) {
                 setAdding(false);
               }
             }}>
-            <ImportFromLink onRecipe={setNewRecipe} />
+            <ImportFromLink
+              onRecipe={(fields) => {
+                setFound(null);
+                setNewRecipe(fields);
+              }}
+              onRecipes={(list) => setFound(list.map((fields) => ({ key: (foundKey.current += 1), fields })))} />
             {other && (
               <label className="flex flex-wrap items-center gap-x-4 gap-y-1 text-meal font-semibold text-ink">
                 Category
@@ -1479,15 +1498,52 @@ export function RecipesView({ other = false }: { other?: boolean }) {
                 </datalist>
               </label>
             )}
-            <RecipeFields value={newRecipe} onChange={setNewRecipe} idPrefix="new-recipe" tags={!other} />
-            <div className="space-y-2 border-t border-separator pt-5">
-              <span className={`${subTitle} block`}>Rating</span>
-              <Stars name="New recipe" value={newStars} onChange={setNewStars} />
-            </div>
-            <div className="flex flex-wrap items-center justify-end gap-2">
-              <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
-              <button className={btn} disabled={!newRecipe.name.trim() || (other && !typedCategory)}>Add recipe</button>
-            </div>
+            {found === null ? (
+              <>
+                <RecipeFields value={newRecipe} onChange={setNewRecipe} idPrefix="new-recipe" tags={!other} />
+                <div className="space-y-2 border-t border-separator pt-5">
+                  <span className={`${subTitle} block`}>Rating</span>
+                  <Stars name="New recipe" value={newStars} onChange={setNewStars} />
+                </div>
+                <div className="flex flex-wrap items-center justify-end gap-2">
+                  <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
+                  <button className={btn} disabled={!newRecipe.name.trim() || (other && !typedCategory)}>Add recipe</button>
+                </div>
+              </>
+            ) : (
+              <>
+                {/* Each recipe of the PDF: its own boxes and its own buttons. The sheet scrolls. */}
+                {found.map((item, index) => {
+                  // The recipe leaves the list when it is added or removed. The last one gives the one form back.
+                  const drop = () => setFound((list) => {
+                    const rest = (list ?? []).filter((other) => other.key !== item.key);
+                    return rest.length > 0 ? rest : null;
+                  });
+                  return (
+                    <section key={item.key} aria-label={`Recipe ${index + 1} of ${found.length}`} className="space-y-6 border-t border-separator pt-5">
+                      <p className={eyebrow}>Recipe {index + 1} of {found.length}</p>
+                      <RecipeFields idPrefix={`found-${item.key}`} tags={!other} value={item.fields}
+                        onChange={(fields) => setFound((list) => (list ?? []).map((other) => (other.key === item.key ? { ...other, fields } : other)))} />
+                      <div className="flex flex-wrap items-center justify-end gap-2">
+                        <button type="button" className={btnQuiet} onClick={drop}>Remove</button>
+                        <button type="button" className={btn} disabled={!item.fields.name.trim() || (other && !typedCategory)}
+                          onClick={async () => {
+                            const category = other ? (categories.find((name) => sameWords(name, typedCategory)) ?? typedCategory) : null;
+                            if (!(await write("POST", null, { ...toBody(item.fields), category }))) return;
+                            if (category) setOpen([category], true);
+                            setNotice(null);
+                            drop();
+                            if (found.length === 1) setAdding(false);
+                          }}>Add recipe</button>
+                      </div>
+                    </section>
+                  );
+                })}
+                <div className="flex justify-end border-t border-separator pt-5">
+                  <button type="button" className={btnQuiet} onClick={() => setAdding(false)}>Close</button>
+                </div>
+              </>
+            )}
           </form>
         </NewRecipeSheet>
       )}

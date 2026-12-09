@@ -373,7 +373,7 @@ The one material of the site, after Apple's Liquid Glass (regular). It is only f
 
 A sheet is the "New recipe" form, an opened recipe, the picture editor or the dish picker: the browser's own dialog. Behind every sheet the page is dimmed with Scrim **and blurred** (12px), cannot be pressed, and **does not scroll**: not with the wheel, a trackpad, a finger or the keys. Only the sheet scrolls, and a scroll that reaches the end of the sheet stops there (`useLockPageScroll` in `components/ui.tsx`). With "Reduce transparency" or "Increase contrast" it is dimmed and not blurred. The sheet itself is plain Surface, not glass, because it is full of text.
 
-**"New recipe" is a sheet** (it was a card in the page): 768px wide at most, never taller than the window less 16px at top and bottom, scrolling inside itself. Escape, "Close" and a press on the dimmed page close it; what was typed is kept.
+**"New recipe" is a sheet** (it was a card in the page): 768px wide at most, never taller than the window less 16px at top and bottom, scrolling inside itself. Escape, "Close" and a press on the dimmed page close it; what was typed is kept. A PDF with two or more recipes puts each recipe in the sheet, one below the other: an Eyebrow ("Recipe 1 of 3"), the same boxes, then a Quiet "Remove" and a Filled "Add recipe" at the right. A 1px Separator line is above each recipe. A recipe leaves the sheet when it is added or removed.
 
 ### Message boxes
 
